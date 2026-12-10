@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Moon, Sun } from "lucide-react";
+import { LegalNav } from "@/components/legal-nav";
 import { copy, detectLang, isLang, languageOptions, RTL, type Lang } from "@/lib/messages";
 import { tosDocs } from "@/lib/tos-copy";
 
@@ -134,11 +135,7 @@ export function TosPage() {
               {t.supportLabel}: support@consolecheat.com
             </a>
           </p>
-          <p>
-            <a href="/tos" className="text-steel underline-offset-4 hover:underline">
-              {t.tosLink}
-            </a>
-          </p>
+          <LegalNav t={t} />
         </div>
       </footer>
     </div>

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, BadgePercent, Gift, Mail, Moon, Save, Search, Sun, Ticket, UserRound } from "lucide-react";
 import { AVATAR_URL, CODES_URL, FREE_URL, normalizeMailbox, TITLE_URL, tools, type ToolId, type ToolStatus } from "@/lib/hub-copy";
+import { LegalNav } from "@/components/legal-nav";
 import { listInbox, readMail, type MailHeader } from "@/lib/mail";
 import { copy, detectLang, isLang, languageOptions, RTL, type Lang } from "@/lib/messages";
 
@@ -371,9 +372,7 @@ export function HomeHub() {
               </a>
             </p>
           </div>
-          <a href="/tos" className="text-steel underline-offset-4 hover:underline">
-            {t.tosLink}
-          </a>
+          <LegalNav t={t} />
         </div>
       </footer>
     </div>
