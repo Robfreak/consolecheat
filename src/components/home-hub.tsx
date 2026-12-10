@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { ArrowUpRight, BadgePercent, Gift, Mail, Moon, Save, Search, Store, Sun, Ticket, UserRound } from "lucide-react";
-import { AVATAR_URL, CODES_URL, FREE_URL, normalizeMailbox, STORE_URL, TITLE_URL, tools, type ToolId, type ToolStatus } from "@/lib/hub-copy";
+import { ArrowUpRight, BadgePercent, Gift, Mail, Moon, Save, Search, Sun, Ticket, UserRound } from "lucide-react";
+import { AVATAR_URL, CODES_URL, FREE_URL, normalizeMailbox, TITLE_URL, tools, type ToolId, type ToolStatus } from "@/lib/hub-copy";
 import { listInbox, readMail, type MailHeader } from "@/lib/mail";
 import { copy, detectLang, isLang, languageOptions, RTL, type Lang } from "@/lib/messages";
 
@@ -155,6 +155,24 @@ export function HomeHub() {
     }
   }
 
+  async function refreshInbox() {
+    if (!session) return;
+    setBusy(true);
+    setMailError(null);
+    try {
+      const result = await listInbox(session.email, session.password);
+      if (!result.ok) {
+        setMailError(result.error === "auth" ? t.mailBad : t.mailDown);
+        return;
+      }
+      setMessages(result.messages);
+    } catch {
+      setMailError(t.mailDown);
+    } finally {
+      setBusy(false);
+    }
+  }
+
   function signOut() {
     setSession(null);
     setMessages([]);
@@ -192,6 +210,7 @@ export function HomeHub() {
               bodyBusy={bodyBusy}
               onSignIn={signIn}
               onSignOut={signOut}
+              onRefresh={refreshInbox}
               onOpen={openMessage}
               onClose={() => {
                 setOpenUid(null);
@@ -210,13 +229,6 @@ export function HomeHub() {
             <span className="truncate font-display text-lg font-semibold tracking-tight">{t.brand}</span>
           </a>
           <div className="flex items-center gap-2">
-            <a
-              href={STORE_URL}
-              className="inline-flex h-11 items-center gap-2 rounded-lg border border-line bg-surface px-3 text-sm font-medium text-fg"
-            >
-              <Store className="size-4 text-steel" />
-              {t.storeKicker}
-            </a>
             <button
               type="button"
               onClick={() => setMailOpen(true)}
@@ -449,6 +461,7 @@ function MailBar({
   bodyBusy,
   onSignIn,
   onSignOut,
+  onRefresh,
   onOpen,
   onClose,
   onDismiss,
@@ -464,6 +477,7 @@ function MailBar({
   bodyBusy: boolean;
   onSignIn: (email: string, password: string) => void;
   onSignOut: () => void;
+  onRefresh: () => void;
   onOpen: (uid: number) => void;
   onClose: () => void;
   onDismiss: () => void;
@@ -482,9 +496,14 @@ function MailBar({
         </p>
         <div className="flex items-center gap-1">
           {session ? (
-            <button type="button" onClick={onSignOut} className="h-11 px-2 text-sm text-muted">
-              {t.logout}
-            </button>
+            <>
+              <button type="button" onClick={onRefresh} disabled={busy} className="h-11 px-2 text-sm text-muted disabled:opacity-60">
+                {busy ? "…" : t.refresh}
+              </button>
+              <button type="button" onClick={onSignOut} className="h-11 px-2 text-sm text-muted">
+                {t.logout}
+              </button>
+            </>
           ) : null}
           <button type="button" onClick={onDismiss} className="h-11 rounded-lg px-3 text-sm text-muted">
             {t.close}
