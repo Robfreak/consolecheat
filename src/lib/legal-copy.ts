@@ -616,9 +616,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Liability", [
         "Liability exists where the law requires it, including intent, gross negligence, and injury to life, body, or health. There is no further liability for a rejected code or a decision by Sony.",
       ]],
-      ["Applicable law", [
-        "German law applies, without taking away mandatory consumer rights of the country where you live.",
-      ]],
       ["Contact", [
         "Questions about these terms go to support@consolecheat.com.",
       ]],
@@ -644,9 +641,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Haftung", [
         "Gehaftet wird, soweit das Gesetz es verlangt, auch bei Vorsatz, grober Fahrlässigkeit und bei Verletzung von Leben, Körper oder Gesundheit. Eine weitergehende Haftung für einen abgelehnten Code oder eine Entscheidung von Sony besteht nicht.",
-      ]],
-      ["Recht", [
-        "Es gilt das Recht der Bundesrepublik Deutschland, ohne dass dir zwingende Verbraucherrechte deines Wohnsitzstaats genommen werden.",
       ]],
       ["Kontakt", [
         "Fragen zu diesen Bedingungen gehen an support@consolecheat.com.",
@@ -674,9 +668,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Responsabilité", [
         "La responsabilité existe là où la loi l’exige, notamment en cas de dol, de faute lourde et d’atteinte à la vie, au corps ou à la santé. Il n’y a pas de responsabilité plus large pour un code refusé ou une décision de Sony.",
       ]],
-      ["Droit applicable", [
-        "Le droit allemand s’applique, sans retirer les droits impératifs de consommateur du pays où tu vis.",
-      ]],
       ["Contact", [
         "Les questions sur ces conditions vont à support@consolecheat.com.",
       ]],
@@ -702,9 +693,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Responsabilidad", [
         "Hay responsabilidad donde la ley la exige, también por dolo, negligencia grave y daño a la vida, el cuerpo o la salud. No hay más responsabilidad por un código rechazado o una decisión de Sony.",
-      ]],
-      ["Ley aplicable", [
-        "Se aplica el derecho alemán, sin quitarte los derechos imperativos de consumidor de tu país de residencia.",
       ]],
       ["Contacto", [
         "Las preguntas sobre estas condiciones van a support@consolecheat.com.",
@@ -732,9 +720,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Responsabilidade", [
         "Há responsabilidade onde a lei a exige, incluindo dolo, negligência grave e dano à vida, ao corpo ou à saúde. Não há responsabilidade adicional por um código recusado ou uma decisão da Sony.",
       ]],
-      ["Lei aplicável", [
-        "Aplica-se o direito alemão, sem retirar os direitos imperativos de consumidor do país onde vives.",
-      ]],
       ["Contacto", [
         "Perguntas sobre estas condições vão para support@consolecheat.com.",
       ]],
@@ -760,9 +745,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Responsabilità", [
         "La responsabilità c’è dove la legge la impone, anche per dolo, colpa grave e lesioni a vita, corpo o salute. Non c’è ulteriore responsabilità per un codice rifiutato o una decisione di Sony.",
-      ]],
-      ["Legge applicabile", [
-        "Si applica il diritto tedesco, senza togliere i diritti imperativi del consumatore del paese in cui vivi.",
       ]],
       ["Contatto", [
         "Le domande su queste condizioni vanno a support@consolecheat.com.",
@@ -790,9 +772,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Aansprakelijkheid", [
         "Aansprakelijkheid bestaat waar de wet die eist, ook bij opzet, grove nalatigheid en schade aan leven, lichaam of gezondheid. Er is geen verdere aansprakelijkheid voor een geweigerde code of een beslissing van Sony.",
       ]],
-      ["Toepasselijk recht", [
-        "Duits recht is van toepassing, zonder dwingende consumentenrechten van het land waar je woont weg te nemen.",
-      ]],
       ["Contact", [
         "Vragen over deze voorwaarden gaan naar support@consolecheat.com.",
       ]],
@@ -818,9 +797,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Odpowiedzialność", [
         "Odpowiedzialność jest tam, gdzie wymaga jej ustawa, także przy winie umyślnej, rażącym niedbalstwie i naruszeniu życia, ciała lub zdrowia. Nie ma dalszej odpowiedzialności za odrzucony kod albo decyzję Sony.",
-      ]],
-      ["Prawo", [
-        "Obowiązuje prawo niemieckie, bez odbierania bezwzględnie obowiązujących praw konsumenta w kraju, w którym mieszkasz.",
       ]],
       ["Kontakt", [
         "Pytania o te warunki idą na support@consolecheat.com.",
@@ -848,9 +824,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Ansvar", [
         "Ansvar finns där lagen kräver det, även vid uppsåt, grov vårdslöshet och skada på liv, kropp eller hälsa. Det finns inget vidare ansvar för en nekad kod eller ett beslut av Sony.",
       ]],
-      ["Tillämplig lag", [
-        "Tysk lag gäller, utan att ta bort tvingande konsumenträttigheter i det land där du bor.",
-      ]],
       ["Kontakt", [
         "Frågor om dessa villkor går till support@consolecheat.com.",
       ]],
@@ -876,9 +849,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Ansvar", [
         "Ansvar findes, hvor loven kræver det, også ved forsæt, grov uagtsomhed og skade på liv, legeme eller helbred. Der er ikke yderligere ansvar for en afvist kode eller en beslutning fra Sony.",
-      ]],
-      ["Lovvalg", [
-        "Tysk ret gælder, uden at fjerne ufravigelige forbrugerrettigheder i det land, hvor du bor.",
       ]],
       ["Kontakt", [
         "Spørgsmål om disse vilkår går til support@consolecheat.com.",
@@ -906,9 +876,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Ansvar", [
         "Ansvar finnes der loven krever det, også ved forsett, grov uaktsomhet og skade på liv, kropp eller helse. Det er ikke videre ansvar for en avslått kode eller en avgjørelse fra Sony.",
       ]],
-      ["Lovvalg", [
-        "Tysk rett gjelder, uten å ta bort ufravikelige forbrukerrettigheter i landet der du bor.",
-      ]],
       ["Kontakt", [
         "Spørsmål om disse vilkårene går til support@consolecheat.com.",
       ]],
@@ -934,9 +901,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Vastuu", [
         "Vastuu on siellä, missä laki sitä vaatii, myös tahallisuudessa, törkeässä huolimattomuudessa ja hengelle, keholle tai terveydelle aiheutuvassa vahingossa. Hylätystä koodista tai Sonyn päätöksestä ei ole laajempaa vastuuta.",
-      ]],
-      ["Sovellettava laki", [
-        "Sovelletaan Saksan lakia, ilman että asuinmaasi pakottavat kuluttajanoikeudet poistuvat.",
       ]],
       ["Yhteys", [
         "Kysymykset näistä ehdoista osoitteeseen support@consolecheat.com.",
@@ -964,9 +928,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Odpovědnost", [
         "Odpovědnost je tam, kde ji zákon vyžaduje, i při úmyslu, hrubé nedbalosti a újmě na životě, těle nebo zdraví. Další odpovědnost za odmítnutý kód nebo rozhodnutí Sony není.",
       ]],
-      ["Rozhodné právo", [
-        "Platí německé právo, aniž by ti byly odňaty kogentní spotřebitelské práva státu, kde žiješ.",
-      ]],
       ["Kontakt", [
         "Dotazy k těmto podmínkám jdou na support@consolecheat.com.",
       ]],
@@ -992,9 +953,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Zodpovednosť", [
         "Zodpovednosť je tam, kde ju zákon vyžaduje, aj pri úmysle, hrubej nedbanlivosti a ujme na živote, tele alebo zdraví. Ďalšia zodpovednosť za odmietnutý kód alebo rozhodnutie Sony nie je.",
-      ]],
-      ["Rozhodné právo", [
-        "Platí nemecké právo, bez toho, aby ti boli odňaté kogentné práva spotrebiteľa štátu, kde žiješ.",
       ]],
       ["Kontakt", [
         "Otázky k týmto podmienkam idú na support@consolecheat.com.",
@@ -1022,9 +980,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Felelősség", [
         "Felelősség ott van, ahol a törvény megköveteli, szándékosság, súlyos gondatlanság, valamint élet, testi épség vagy egészség sérelme esetén is. Elutasított kódért vagy a Sony döntéséért további felelősség nincs.",
       ]],
-      ["Alkalmazandó jog", [
-        "A német jog az irányadó, anélkül hogy elvenné a lakóhelyed államának kógens fogyasztói jogait.",
-      ]],
       ["Kapcsolat", [
         "A feltételekkel kapcsolatos kérdések a support@consolecheat.com címre mennek.",
       ]],
@@ -1050,9 +1005,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Răspundere", [
         "Răspunderea există unde o cere legea, inclusiv pentru intenție, neglijență gravă și vătămarea vieții, corpului sau sănătății. Nu există răspundere suplimentară pentru un cod respins sau o decizie a Sony.",
-      ]],
-      ["Legea aplicabilă", [
-        "Se aplică dreptul german, fără a elimina drepturile imperative de consumator din țara în care locuiești.",
       ]],
       ["Contact", [
         "Întrebările despre aceste condiții merg la support@consolecheat.com.",
@@ -1080,9 +1032,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Отговорност", [
         "Отговорност има, където законът я изисква, включително при умисъл, груба небрежност и увреждане на живот, тяло или здраве. Няма допълнителна отговорност за отхвърлен код или решение на Sony.",
       ]],
-      ["Приложимо право", [
-        "Прилага се германското право, без да се отнемат задължителните потребителски права на държавата, в която живееш.",
-      ]],
       ["Контакт", [
         "Въпросите по тези условия отиват на support@consolecheat.com.",
       ]],
@@ -1108,9 +1057,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Odgovornost", [
         "Odgovornost postoji gdje je zakon traži, i kod namjere, grube nepažnje te povrede života, tijela ili zdravlja. Nema daljnje odgovornosti za odbijen kod ili odluku Sonyja.",
-      ]],
-      ["Mjerodavno pravo", [
-        "Primjenjuje se njemačko pravo, bez oduzimanja prisilnih potrošačkih prava države u kojoj živiš.",
       ]],
       ["Kontakt", [
         "Pitanja o ovim uvjetima idu na support@consolecheat.com.",
@@ -1138,9 +1084,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Ευθύνη", [
         "Ευθύνη υπάρχει όπου το απαιτεί ο νόμος, και για δόλο, βαριά αμέλεια και βλάβη ζωής, σώματος ή υγείας. Δεν υπάρχει περαιτέρω ευθύνη για απορριφθέντα κωδικό ή απόφαση της Sony.",
       ]],
-      ["Εφαρμοστέο δίκαιο", [
-        "Ισχύει το γερμανικό δίκαιο, χωρίς να αφαιρούνται τα αναγκαστικού δικαίου δικαιώματα καταναλωτή της χώρας όπου ζεις.",
-      ]],
       ["Επικοινωνία", [
         "Ερωτήσεις για αυτούς τους όρους στο support@consolecheat.com.",
       ]],
@@ -1166,9 +1109,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Sorumluluk", [
         "Sorumluluk, yasanın gerektirdiği yerde vardır; kasıt, ağır ihmal ve yaşam, vücut veya sağlığa verilen zarar dahil. Reddedilen bir kod veya Sony’nin kararı için bunun ötesinde sorumluluk yoktur.",
-      ]],
-      ["Uygulanan hukuk", [
-        "Alman hukuku geçerlidir; yaşadığın ülkenin emredici tüketici hakları kalkmaz.",
       ]],
       ["İletişim", [
         "Bu koşullarla ilgili sorular support@consolecheat.com adresine gider.",
@@ -1196,9 +1136,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Ответственность", [
         "Ответственность есть там, где её требует закон, в том числе при умысле, грубой неосторожности и вреде жизни, телу или здоровью. Дальнейшей ответственности за отклонённый код или решение Sony нет.",
       ]],
-      ["Право", [
-        "Применяется право Германии, без отмены обязательных прав потребителя страны, где ты живёшь.",
-      ]],
       ["Контакт", [
         "Вопросы по этим условиям идут на support@consolecheat.com.",
       ]],
@@ -1224,9 +1161,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Відповідальність", [
         "Відповідальність є там, де її вимагає закон, зокрема при умислі, грубій необережності та шкоді життю, тілу чи здоров’ю. Подальшої відповідальності за відхилений код або рішення Sony немає.",
-      ]],
-      ["Право", [
-        "Застосовується право Німеччини, без скасування обов’язкових прав споживача країни, де ти живеш.",
       ]],
       ["Контакт", [
         "Питання щодо цих умов ідуть на support@consolecheat.com.",
@@ -1254,9 +1188,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["المسؤولية", [
         "المسؤولية قائمة حيث يوجبها القانون، بما في ذلك العمد والإهمال الجسيم والإضرار بالحياة أو الجسم أو الصحة. لا مسؤولية أبعد عن رمز مرفوض أو قرار من سوني.",
       ]],
-      ["القانون", [
-        "يُطبَّق القانون الألماني من دون إسقاط حقوق المستهلك الآمرة في بلد إقامتك.",
-      ]],
       ["التواصل", [
         "أسئلة هذه الشروط تذهب إلى support@consolecheat.com.",
       ]],
@@ -1282,9 +1213,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["אחריות", [
         "אחריות קיימת היכן שהחוק דורש אותה, גם בכוונה, ברשלנות חמורה ובפגיעה בחיים, בגוף או בבריאות. אין אחריות נוספת לקוד שנדחה או להחלטה של סוני.",
-      ]],
-      ["הדין", [
-        "חל הדין הגרמני, בלי ליטול זכויות צרכן קוגנטיות של המדינה שבה אתה גר.",
       ]],
       ["קשר", [
         "שאלות על התנאים האלה אל support@consolecheat.com.",
@@ -1312,9 +1240,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["責任", [
         "責任は、法律が求める範囲にあります。故意、重過失、生命・身体・健康の侵害を含みます。拒否されたコードやソニーの判断について、それを超える責任はありません。",
       ]],
-      ["準拠法", [
-        "ドイツ法が適用されます。お住まいの国の強行的な消費者の権利は奪いません。",
-      ]],
       ["連絡", [
         "この条件についての質問は support@consolecheat.com へ。",
       ]],
@@ -1340,9 +1265,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["책임", [
         "책임은 법이 요구하는 범위에 있습니다. 고의, 중과실, 생명·신체·건강의 침해를 포함합니다. 거절된 코드나 소니의 결정에 그 이상의 책임은 없습니다.",
-      ]],
-      ["준거법", [
-        "독일법이 적용됩니다. 사는 나라의 강행 소비자 권리는 빼지 않습니다.",
       ]],
       ["문의", [
         "이 약관에 대한 질문은 support@consolecheat.com 으로 갑니다.",
@@ -1370,9 +1292,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["责任", [
         "责任以法律要求为限，包括故意、重大过失以及对生命、身体或健康的伤害。对被拒绝的兑换码或索尼的决定，没有超出该范围的责任。",
       ]],
-      ["适用法律", [
-        "适用德国法律，不剥夺你居住国的强制性消费者权利。",
-      ]],
       ["联系", [
         "关于这些条款的问题发到 support@consolecheat.com。",
       ]],
@@ -1398,9 +1317,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["責任", [
         "責任以法律要求為限，包括故意、重大過失以及對生命、身體或健康的傷害。對被拒絕的兌換碼或索尼的決定，沒有超出該範圍的責任。",
-      ]],
-      ["適用法律", [
-        "適用德國法律，不剝奪你居住地的強制性消費者權利。",
       ]],
       ["聯絡", [
         "關於這些條款的問題寄到 support@consolecheat.com。",
@@ -1428,9 +1344,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["ความรับผิด", [
         "ความรับผิดมีเท่าที่กฎหมายกำหนด รวมถึงเจตนา ประมาทเลินเล่ออย่างร้ายแรง และการบาดเจ็บต่อชีวิต ร่างกาย หรือสุขภาพ ไม่มีความรับผิดเพิ่มสำหรับโค้ดที่ถูกปฏิเสธหรือการตัดสินใจของ Sony",
       ]],
-      ["กฎหมายที่ใช้", [
-        "ใช้กฎหมายเยอรมนี โดยไม่ตัดสิทธิผู้บริโภคที่บังคับในประเทศที่คุณอยู่",
-      ]],
       ["ติดต่อ", [
         "คำถามเกี่ยวกับข้อกำหนดนี้ส่งถึง support@consolecheat.com",
       ]],
@@ -1456,9 +1369,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Tanggung jawab", [
         "Tanggung jawab ada di tempat hukum mewajibkannya, termasuk kesengajaan, kelalaian berat, dan cedera pada nyawa, tubuh, atau kesehatan. Tidak ada tanggung jawab lebih jauh atas kode yang ditolak atau keputusan Sony.",
-      ]],
-      ["Hukum yang berlaku", [
-        "Hukum Jerman berlaku, tanpa menghapus hak konsumen yang memaksa di negara tempat kamu tinggal.",
       ]],
       ["Kontak", [
         "Pertanyaan tentang ketentuan ini ke support@consolecheat.com.",
@@ -1486,9 +1396,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ["Liabiliti", [
         "Liabiliti wujud di mana undang-undang memerlukannya, termasuk niat, kecuaian berat dan kecederaan pada nyawa, badan atau kesihatan. Tiada liabiliti lanjut untuk kod yang ditolak atau keputusan Sony.",
       ]],
-      ["Undang-undang", [
-        "Undang-undang Jerman terpakai, tanpa menghapuskan hak pengguna yang wajib di negara tempat anda tinggal.",
-      ]],
       ["Hubungan", [
         "Soalan tentang terma ini dihantar ke support@consolecheat.com.",
       ]],
@@ -1514,9 +1421,6 @@ export const agbDocs: Record<Lang, TosDoc> = {
       ]],
       ["Trách nhiệm", [
         "Trách nhiệm tồn tại ở nơi luật yêu cầu, gồm cố ý, sơ suất nghiêm trọng và tổn hại tính mạng, thân thể hoặc sức khỏe. Không có trách nhiệm thêm đối với mã bị từ chối hoặc quyết định của Sony.",
-      ]],
-      ["Luật áp dụng", [
-        "Áp dụng luật Đức, không lấy đi quyền người tiêu dùng bắt buộc của nước bạn đang sống.",
       ]],
       ["Liên hệ", [
         "Câu hỏi về điều khoản này gửi tới support@consolecheat.com.",
