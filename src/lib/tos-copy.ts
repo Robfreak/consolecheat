@@ -64,6 +64,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "This text can be updated. The version published on this page is the one that applies.",
       ],
     ],
+    [
+      "Contact",
+      [
+        "Questions about this site go to support@consolecheat.com.",
+      ],
+    ],
   ]),
   de: doc("Nutzungsbedingungen", "Für consolecheat.com", "Zurück zum Hub", [
     [
@@ -105,6 +111,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Änderungen",
       [
         "Dieser Text kann angepasst werden. Es gilt die Fassung, die auf dieser Seite steht.",
+      ],
+    ],
+    [
+      "Kontakt",
+      [
+        "Fragen zu dieser Seite gehen an support@consolecheat.com.",
       ],
     ],
   ]),
@@ -150,6 +162,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Ce texte peut être modifié. La version publiée sur cette page est celle qui s’applique.",
       ],
     ],
+    [
+      "Contact",
+      [
+        "Les questions sur ce site vont à support@consolecheat.com.",
+      ],
+    ],
   ]),
   es: doc("Condiciones", "Para consolecheat.com", "Volver al hub", [
     [
@@ -191,6 +209,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Cambios",
       [
         "Este texto puede actualizarse. Vale la versión publicada en esta página.",
+      ],
+    ],
+    [
+      "Contacto",
+      [
+        "Las preguntas sobre este sitio van a support@consolecheat.com.",
       ],
     ],
   ]),
@@ -236,6 +260,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Este texto pode ser atualizado. Vale a versão publicada nesta página.",
       ],
     ],
+    [
+      "Contacto",
+      [
+        "Perguntas sobre este site vão para support@consolecheat.com.",
+      ],
+    ],
   ]),
   it: doc("Condizioni", "Per consolecheat.com", "Torna al hub", [
     [
@@ -277,6 +307,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Modifiche",
       [
         "Questo testo può essere aggiornato. Vale la versione pubblicata su questa pagina.",
+      ],
+    ],
+    [
+      "Contatto",
+      [
+        "Le domande su questo sito vanno a support@consolecheat.com.",
       ],
     ],
   ]),
@@ -322,6 +358,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Deze tekst kan worden aangepast. De versie op deze pagina geldt.",
       ],
     ],
+    [
+      "Contact",
+      [
+        "Vragen over deze site gaan naar support@consolecheat.com.",
+      ],
+    ],
   ]),
   pl: doc("Warunki", "Dla consolecheat.com", "Wróć do huba", [
     [
@@ -363,6 +405,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Zmiany",
       [
         "Ten tekst może zostać zmieniony. Obowiązuje wersja opublikowana na tej stronie.",
+      ],
+    ],
+    [
+      "Kontakt",
+      [
+        "Pytania o tę stronę: support@consolecheat.com.",
       ],
     ],
   ]),
@@ -408,6 +456,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Den här texten kan uppdateras. Den version som står på den här sidan gäller.",
       ],
     ],
+    [
+      "Kontakt",
+      [
+        "Frågor om den här sidan går till support@consolecheat.com.",
+      ],
+    ],
   ]),
   da: doc("Vilkår", "For consolecheat.com", "Tilbage til hubben", [
     [
@@ -449,6 +503,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Ændringer",
       [
         "Denne tekst kan blive opdateret. Den version, der står på denne side, gælder.",
+      ],
+    ],
+    [
+      "Kontakt",
+      [
+        "Spørgsmål om denne side går til support@consolecheat.com.",
       ],
     ],
   ]),
@@ -494,6 +554,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Denne teksten kan oppdateres. Versjonen som står på denne siden, gjelder.",
       ],
     ],
+    [
+      "Kontakt",
+      [
+        "Spørsmål om dette nettstedet går til support@consolecheat.com.",
+      ],
+    ],
   ]),
   fi: doc("Ehdot", "Sivustolle consolecheat.com", "Takaisin hubiin", [
     [
@@ -535,6 +601,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Muutokset",
       [
         "Tätä tekstiä voidaan muuttaa. Tällä sivulla julkaistu versio on voimassa.",
+      ],
+    ],
+    [
+      "Yhteys",
+      [
+        "Kysymykset tästä sivusta osoitteeseen support@consolecheat.com.",
       ],
     ],
   ]),
@@ -580,6 +652,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Tento text lze upravit. Platí znění zveřejněné na této stránce.",
       ],
     ],
+    [
+      "Kontakt",
+      [
+        "Dotazy k této stránce patří na support@consolecheat.com.",
+      ],
+    ],
   ]),
   sk: doc("Podmienky", "Pre consolecheat.com", "Späť na hub", [
     [
@@ -621,6 +699,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Zmeny",
       [
         "Tento text možno upraviť. Platí znenie zverejnené na tejto stránke.",
+      ],
+    ],
+    [
+      "Kontakt",
+      [
+        "Otázky k tejto stránke patria na support@consolecheat.com.",
       ],
     ],
   ]),
@@ -666,6 +750,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Ez a szöveg módosulhat. Az ezen az oldalon közzétett változat érvényes.",
       ],
     ],
+    [
+      "Kapcsolat",
+      [
+        "A kérdések ehhez az oldalhoz: support@consolecheat.com.",
+      ],
+    ],
   ]),
   ro: doc("Termeni", "Pentru consolecheat.com", "Înapoi la hub", [
     [
@@ -707,6 +797,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Modificări",
       [
         "Acest text poate fi actualizat. Versiunea publicată pe această pagină este cea valabilă.",
+      ],
+    ],
+    [
+      "Contact",
+      [
+        "Întrebările despre acest site merg la support@consolecheat.com.",
       ],
     ],
   ]),
@@ -752,6 +848,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Този текст може да се променя. Важи версията, публикувана на тази страница.",
       ],
     ],
+    [
+      "Контакт",
+      [
+        "Въпроси за този сайт: support@consolecheat.com.",
+      ],
+    ],
   ]),
   hr: doc("Uvjeti", "Za consolecheat.com", "Natrag na hub", [
     [
@@ -793,6 +895,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Promjene",
       [
         "Ovaj tekst može se izmijeniti. Vrijedi inačica objavljena na ovoj stranici.",
+      ],
+    ],
+    [
+      "Kontakt",
+      [
+        "Pitanja o ovoj stranici idu na support@consolecheat.com.",
       ],
     ],
   ]),
@@ -838,6 +946,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Αυτό το κείμενο μπορεί να αλλάξει. Ισχύει η έκδοση που δημοσιεύεται σε αυτή τη σελίδα.",
       ],
     ],
+    [
+      "Επικοινωνία",
+      [
+        "Ερωτήσεις για αυτόν τον ιστότοπο στο support@consolecheat.com.",
+      ],
+    ],
   ]),
   tr: doc("Koşullar", "consolecheat.com için", "Hub’a dön", [
     [
@@ -879,6 +993,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Değişiklikler",
       [
         "Bu metin güncellenebilir. Bu sayfada yayımlanan sürüm geçerlidir.",
+      ],
+    ],
+    [
+      "İletişim",
+      [
+        "Bu siteyle ilgili sorular support@consolecheat.com adresine gider.",
       ],
     ],
   ]),
@@ -924,6 +1044,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Этот текст может быть изменён. Действует версия, опубликованная на этой странице.",
       ],
     ],
+    [
+      "Контакт",
+      [
+        "Вопросы по этому сайту: support@consolecheat.com.",
+      ],
+    ],
   ]),
   uk: doc("Умови", "Для consolecheat.com", "Назад до хабу", [
     [
@@ -965,6 +1091,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Зміни",
       [
         "Цей текст може бути змінений. Діє версія, опублікована на цій сторінці.",
+      ],
+    ],
+    [
+      "Контакт",
+      [
+        "Питання щодо цього сайту: support@consolecheat.com.",
       ],
     ],
   ]),
@@ -1010,6 +1142,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "يمكن تحديث هذا النص. النسخة المنشورة على هذه الصفحة هي المعتمدة.",
       ],
     ],
+    [
+      "التواصل",
+      [
+        "الأسئلة عن هذا الموقع إلى support@consolecheat.com.",
+      ],
+    ],
   ]),
   he: doc("תנאים", "עבור consolecheat.com", "חזרה לדף הראשי", [
     [
@@ -1051,6 +1189,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "שינויים",
       [
         "הטקסט הזה יכול להתעדכן. הגרסה שמפורסמת בעמוד הזה היא התקפה.",
+      ],
+    ],
+    [
+      "יצירת קשר",
+      [
+        "שאלות על האתר הזה אל support@consolecheat.com.",
       ],
     ],
   ]),
@@ -1096,6 +1240,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "この文章は更新されることがあります。このページに掲載されている版が有効です。",
       ],
     ],
+    [
+      "連絡先",
+      [
+        "このサイトについての問い合わせは support@consolecheat.com へ。",
+      ],
+    ],
   ]),
   ko: doc("이용약관", "consolecheat.com에 적용", "허브로", [
     [
@@ -1137,6 +1287,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "변경",
       [
         "이 글은 바뀔 수 있습니다. 이 페이지에 올라 있는 판이 적용됩니다.",
+      ],
+    ],
+    [
+      "문의",
+      [
+        "이 사이트에 대한 질문은 support@consolecheat.com 으로.",
       ],
     ],
   ]),
@@ -1182,6 +1338,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "本文可以更新。以本页公布的版本为准。",
       ],
     ],
+    [
+      "联系",
+      [
+        "关于本站的问题请发到 support@consolecheat.com。",
+      ],
+    ],
   ]),
   "zh-Hant": doc("條款", "適用於 consolecheat.com", "回到首頁", [
     [
@@ -1223,6 +1385,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "變更",
       [
         "本文可以更新。以本頁公布的版本為準。",
+      ],
+    ],
+    [
+      "聯絡",
+      [
+        "關於本站的問題請寄到 support@consolecheat.com。",
       ],
     ],
   ]),
@@ -1268,6 +1436,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "ข้อความนี้อาจถูกปรับ. ฉบับที่อยู่บนหน้านี้เป็นฉบับที่ใช้.",
       ],
     ],
+    [
+      "ติดต่อ",
+      [
+        "คำถามเกี่ยวกับไซต์นี้ส่งถึง support@consolecheat.com",
+      ],
+    ],
   ]),
   id: doc("Ketentuan", "Untuk consolecheat.com", "Kembali ke hub", [
     [
@@ -1309,6 +1483,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Perubahan",
       [
         "Teks ini dapat diperbarui. Versi yang terbit di halaman ini yang berlaku.",
+      ],
+    ],
+    [
+      "Kontak",
+      [
+        "Pertanyaan tentang situs ini ke support@consolecheat.com.",
       ],
     ],
   ]),
@@ -1354,6 +1534,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
         "Teks ini boleh dikemas kini. Versi yang diterbitkan di halaman ini yang terpakai.",
       ],
     ],
+    [
+      "Hubungan",
+      [
+        "Soalan tentang laman ini ke support@consolecheat.com.",
+      ],
+    ],
   ]),
   vi: doc("Điều khoản", "Cho consolecheat.com", "Về trang chính", [
     [
@@ -1395,6 +1581,12 @@ export const tosDocs: Record<Lang, TosDoc> = {
       "Thay đổi",
       [
         "Đoạn này có thể được cập nhật. Bản đăng trên trang này là bản có hiệu lực.",
+      ],
+    ],
+    [
+      "Liên hệ",
+      [
+        "Câu hỏi về trang này gửi tới support@consolecheat.com.",
       ],
     ],
   ]),

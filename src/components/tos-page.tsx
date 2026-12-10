@@ -20,6 +20,22 @@ function Mark() {
   return <img src="/logo.png" alt="" className="size-10 shrink-0 rounded-lg object-cover" />;
 }
 
+function MailText({ text }: { text: string }) {
+  const email = "support@consolecheat.com";
+  const parts = text.split(email);
+  if (parts.length === 1) return text;
+  return parts.map((part, index) => (
+    <span key={index}>
+      {part}
+      {index < parts.length - 1 ? (
+        <a href={`mailto:${email}`} className="text-steel underline-offset-4 hover:underline">
+          {email}
+        </a>
+      ) : null}
+    </span>
+  ));
+}
+
 export function TosPage() {
   const [lang, setLang] = useState<Lang>("de");
   const [theme, setTheme] = useState<"light" | "dark">("dark");
@@ -99,7 +115,7 @@ export function TosPage() {
               <h2 className="font-display text-2xl font-semibold tracking-tight">{section.heading}</h2>
               {section.paragraphs.map((paragraph) => (
                 <p key={paragraph} className="mt-3 leading-relaxed text-muted">
-                  {paragraph}
+                  <MailText text={paragraph} />
                 </p>
               ))}
             </section>
@@ -113,6 +129,11 @@ export function TosPage() {
           <p className="text-fg">{t.freeClaim}</p>
           <p>{t.privacyClaim}</p>
           <p>{t.footerNote}</p>
+          <p>
+            <a href="mailto:support@consolecheat.com" className="text-steel underline-offset-4 hover:underline">
+              {t.supportLabel}: support@consolecheat.com
+            </a>
+          </p>
           <p>
             <a href="/tos" className="text-steel underline-offset-4 hover:underline">
               {t.tosLink}

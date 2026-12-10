@@ -365,6 +365,11 @@ export function HomeHub() {
             <p className="text-fg">{t.freeClaim}</p>
             <p>{t.privacyClaim}</p>
             <p>{t.footerNote}</p>
+            <p>
+              <a href="mailto:support@consolecheat.com" className="text-steel underline-offset-4 hover:underline">
+                {t.supportLabel}: support@consolecheat.com
+              </a>
+            </p>
           </div>
           <a href="/tos" className="text-steel underline-offset-4 hover:underline">
             {t.tosLink}
