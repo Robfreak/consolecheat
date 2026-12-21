@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { ArrowUpRight, BadgePercent, Gift, Mail, Moon, Save, Search, Sun, Ticket, UserRound } from "lucide-react";
-import { AVATAR_URL, CODES_URL, FREE_URL, normalizeMailbox, TITLE_URL, tools, type ToolId, type ToolStatus } from "@/lib/hub-copy";
+import { ArrowUpRight, BadgePercent, Gift, Mail, Moon, Save, Search, Sun, UserRound } from "lucide-react";
+import { AVATAR_URL, FREE_URL, normalizeMailbox, TITLE_URL, tools, type ToolId, type ToolStatus } from "@/lib/hub-copy";
 import { LegalNav } from "@/components/legal-nav";
 import { listInbox, readMail, type MailHeader } from "@/lib/mail";
 import { copy, detectLang, isLang, languageOptions, RTL, type Lang } from "@/lib/messages";
@@ -11,7 +11,6 @@ type Session = { email: string; password: string };
 const toolIcon = {
   avatar: UserRound,
   titles: Search,
-  codes: Ticket,
   free: Gift,
   saves: Save,
   pricing: BadgePercent,
@@ -21,7 +20,6 @@ function toolName(lang: Lang, id: ToolId) {
   const t = copy[lang];
   if (id === "avatar") return t.avatarName;
   if (id === "titles") return t.titlesName;
-  if (id === "codes") return t.codesName;
   if (id === "free") return t.freeName;
   if (id === "pricing") return t.pricingName;
   return t.savesName;
@@ -31,7 +29,6 @@ function toolBody(lang: Lang, id: ToolId) {
   const t = copy[lang];
   if (id === "avatar") return t.avatarBody;
   if (id === "titles") return t.titlesBody;
-  if (id === "codes") return t.codesBody;
   if (id === "free") return t.freeBody;
   if (id === "pricing") return t.pricingBody;
   return t.savesBody;
@@ -39,7 +36,6 @@ function toolBody(lang: Lang, id: ToolId) {
 
 function toolUrl(id: ToolId) {
   if (id === "titles") return TITLE_URL;
-  if (id === "codes") return CODES_URL;
   if (id === "free") return FREE_URL;
   return AVATAR_URL;
 }
@@ -47,7 +43,6 @@ function toolUrl(id: ToolId) {
 function openLabel(lang: Lang, id: ToolId) {
   const t = copy[lang];
   if (id === "titles") return t.titlesOpen;
-  if (id === "codes") return t.codesOpen;
   if (id === "free") return t.freeOpen;
   return t.openTool;
 }
@@ -344,9 +339,6 @@ export function HomeHub() {
           <nav className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm" aria-label={t.toolsHeading}>
             <a href={AVATAR_URL} className="text-steel underline-offset-4 hover:underline">
               {t.avatarName}
-            </a>
-            <a href={CODES_URL} className="text-steel underline-offset-4 hover:underline">
-              {t.codesName}
             </a>
             <a href={FREE_URL} className="text-steel underline-offset-4 hover:underline">
               {t.freeName}

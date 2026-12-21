@@ -10,11 +10,10 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "consolecheat · PSN avatars, codes and title IDs" },
+      { title: "consolecheat · a few tools for PSN" },
       {
         name: "description",
-        content:
-          "Free PlayStation Network tools. Add PSN avatars to the official cart, redeem avatar codes, and look up PS4 and PS5 title IDs. Not Sony.",
+        content: "A few free tools for PSN. Avatars into the cart, free games, and title IDs. Not Sony.",
       },
       { name: "theme-color", content: "#07090e" },
     ],
