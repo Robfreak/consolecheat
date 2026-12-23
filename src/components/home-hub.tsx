@@ -8,6 +8,28 @@ import { copy, detectLang, isLang, languageOptions, RTL, type Lang } from "@/lib
 type Filter = "all" | "live" | "soon";
 type Session = { email: string; password: string };
 
+const GLOWS = [
+  "glow-bloom",
+  "glow-sweep",
+  "glow-ring",
+  "glow-spark",
+  "glow-twin",
+  "glow-jewel",
+  "glow-rise",
+  "glow-trace",
+  "glow-heart",
+  "glow-dust",
+];
+
+function armGlow(event: { currentTarget: HTMLElement }) {
+  const el = event.currentTarget;
+  const name = GLOWS[Math.floor(Math.random() * GLOWS.length)] ?? GLOWS[0];
+  el.style.setProperty("--glow", name);
+  el.classList.remove("lit");
+  void el.offsetWidth;
+  el.classList.add("lit");
+}
+
 const toolIcon = {
   avatar: UserRound,
   titles: Search,
@@ -179,7 +201,13 @@ export function HomeHub() {
   }
 
   return (
-    <div className="min-h-screen">
+    <div className="night relative min-h-screen">
+      <div className="night-sky" aria-hidden="true">
+        <span className="lamp" />
+        <span className="mote mote-a" />
+        <span className="mote mote-b" />
+        <span className="mote mote-c" />
+      </div>
       {mailOpen ? (
         <div
           className="fixed inset-0 z-40 flex items-start justify-center overflow-y-auto bg-black/55 px-4 py-16 backdrop-blur-sm sm:py-20"
@@ -218,6 +246,7 @@ export function HomeHub() {
           </div>
         </div>
       ) : null}
+      <div className="relative z-10">
       <header className="sticky top-0 z-30 border-b border-line bg-bg/75 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <a href="#tools" className="flex min-w-0 items-center gap-3">
@@ -228,7 +257,8 @@ export function HomeHub() {
             <button
               type="button"
               onClick={() => setMailOpen(true)}
-              className="inline-flex h-11 items-center gap-2 rounded-lg border border-line bg-surface px-3 text-sm font-medium text-fg"
+              onPointerEnter={armGlow}
+              className="opt inline-flex h-11 items-center gap-2 rounded-lg border border-line bg-surface px-3 text-sm font-medium text-fg"
             >
               <Mail className="size-4 text-steel" />
               {t.mailKicker}
@@ -258,7 +288,8 @@ export function HomeHub() {
                 applyTheme(next);
               }}
               aria-label={theme === "dark" ? t.themeLight : t.themeDark}
-              className="inline-flex size-11 items-center justify-center rounded-lg border border-line bg-surface text-fg"
+              onPointerEnter={armGlow}
+              className="opt inline-flex size-11 items-center justify-center rounded-lg border border-line bg-surface text-fg"
             >
               {theme === "dark" ? <Sun className="size-5" /> : <Moon className="size-5" />}
             </button>
@@ -267,11 +298,11 @@ export function HomeHub() {
       </header>
 
       <main className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-        <p className="eyebrow text-xs font-medium uppercase text-steel">{t.eyebrow}</p>
-        <h1 className="display-title mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight sm:text-6xl">
+        <p className="arrive eyebrow text-xs font-medium uppercase text-steel">{t.eyebrow}</p>
+        <h1 className="arrive display-title mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight sm:text-6xl" style={{ animationDelay: "80ms" }}>
           {t.title}
         </h1>
-        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">{t.lede}</p>
+        <p className="arrive mt-5 max-w-2xl text-lg leading-relaxed text-muted" style={{ animationDelay: "160ms" }}>{t.lede}</p>
         <div className="mt-8 grid gap-3 sm:grid-cols-2">
           <p className="claim panel rounded-xl px-4 py-4 ps-6 text-base font-medium leading-relaxed text-fg">{t.freeClaim}</p>
           <p className="claim panel rounded-xl px-4 py-4 ps-6 text-base font-medium leading-relaxed text-fg">{t.privacyClaim}</p>
@@ -288,16 +319,15 @@ export function HomeHub() {
                   ["live", t.filterLive],
                   ["soon", t.filterSoon],
                 ] as const
-              ).map(([id, label], index) => (
+              ).map(([id, label]) => (
                 <button
                   key={id}
                   type="button"
                   aria-pressed={filter === id}
                   onClick={() => setFilter(id)}
+                  onPointerEnter={armGlow}
                   className={
-                    "opt opt-" +
-                    (index + 1) +
-                    " h-10 rounded-lg px-4 text-sm font-medium " +
+                    "opt h-10 rounded-lg px-4 text-sm font-medium " +
                     (filter === id ? "bg-accent text-accent-fg" : "text-fg")
                   }
                 >
@@ -314,7 +344,7 @@ export function HomeHub() {
           )}
 
           <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {visible.map((tool, index) => {
+            {visible.map((tool) => {
               const Icon = toolIcon[tool.id];
               const on = active?.id === tool.id;
               return (
@@ -322,8 +352,9 @@ export function HomeHub() {
                   <button
                     type="button"
                     onClick={() => setSelected(tool.id)}
+                    onPointerEnter={armGlow}
                     aria-pressed={on}
-                    className={"tool-card opt opt-" + ((index % 10) + 4) + " panel flex h-full w-full flex-col items-start gap-3 rounded-xl p-4 text-left"}
+                    className="tool-card opt panel flex h-full w-full flex-col items-start gap-3 rounded-xl p-4 text-left"
                   >
                     <span className="flex w-full items-center justify-between gap-3">
                       <span className="inline-flex size-11 items-center justify-center rounded-lg bg-raised text-steel">
@@ -369,6 +400,7 @@ export function HomeHub() {
           <LegalNav t={t} />
         </div>
       </footer>
+      </div>
     </div>
   );
 }
@@ -385,7 +417,7 @@ function StatusPill({ status, label }: { status: ToolStatus; label: string }) {
         (status === "live" ? "bg-raised text-ok" : "bg-raised text-warn")
       }
     >
-      <span className={"size-1.5 rounded-full " + (status === "live" ? "bg-ok" : "bg-warn")} />
+      <span className={"size-1.5 rounded-full " + (status === "live" ? "status-live bg-ok" : "bg-warn")} />
       {label}
     </span>
   );
@@ -409,7 +441,8 @@ function ToolDetail({ lang, id, status }: { lang: Lang; id: ToolId; status: Tool
           {status === "live" ? (
             <a
               href={toolUrl(id)}
-              className="cta mt-5 inline-flex h-11 items-center gap-2 rounded-lg bg-accent px-4 font-medium text-accent-fg"
+              onPointerEnter={armGlow}
+              className="cta opt mt-5 inline-flex h-11 items-center gap-2 rounded-lg bg-accent px-4 font-medium text-accent-fg"
             >
               {openLabel(lang, id)}
               <ArrowUpRight className="size-4" />
@@ -425,8 +458,8 @@ function ToolDetail({ lang, id, status }: { lang: Lang; id: ToolId; status: Tool
         </div>
         {id === "avatar" ? (
           <ul className="grid w-full gap-2 sm:grid-cols-3 lg:max-w-md lg:grid-cols-1">
-            {[t.regions, t.freeRun, t.priceFirst].map((item, index) => (
-              <li key={item} className={"opt opt-" + (index + 8) + " rounded-lg bg-raised px-3 py-3 text-sm leading-snug text-fg"}>
+            {[t.regions, t.freeRun, t.priceFirst].map((item) => (
+              <li key={item} onPointerEnter={armGlow} className="opt rounded-lg bg-raised px-3 py-3 text-sm leading-snug text-fg">
                 {item}
               </li>
             ))}

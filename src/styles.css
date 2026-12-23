@@ -110,23 +110,11 @@
     opacity: 0;
   }
 
-  .opt:hover::after,
-  .opt:focus-visible::after {
+  .opt.lit::after {
     animation-name: var(--glow);
     animation-duration: 780ms;
     animation-timing-function: ease;
   }
-
-  .opt-1 { --glow: glow-bloom; }
-  .opt-2 { --glow: glow-sweep; }
-  .opt-3 { --glow: glow-ring; }
-  .opt-4 { --glow: glow-spark; }
-  .opt-5 { --glow: glow-twin; }
-  .opt-6 { --glow: glow-jewel; }
-  .opt-7 { --glow: glow-rise; }
-  .opt-8 { --glow: glow-trace; }
-  .opt-9 { --glow: glow-heart; }
-  .opt-10 { --glow: glow-dust; }
 
   .display-title {
     line-height: 1.05;
@@ -170,6 +158,70 @@
   .eyebrow {
     letter-spacing: 0.18em;
   }
+
+  .night-sky {
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+  }
+
+  .lamp {
+    position: absolute;
+    top: -18rem;
+    left: -10rem;
+    width: 46rem;
+    height: 46rem;
+    border-radius: 999px;
+    background: radial-gradient(circle, color-mix(in srgb, var(--color-accent) 20%, transparent), transparent 68%);
+    animation: drift 24s ease-in-out infinite;
+  }
+
+  .mote {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--color-accent) 75%, white);
+    opacity: 0.28;
+    animation: mote 18s ease-in-out infinite;
+  }
+
+  .mote-a { top: 16%; left: 74%; }
+  .mote-b { top: 58%; left: 10%; animation-duration: 23s; animation-delay: -8s; opacity: 0.16; }
+  .mote-c { top: 80%; left: 86%; animation-duration: 20s; animation-delay: -4s; opacity: 0.2; }
+
+  .arrive {
+    animation: arrive 900ms ease both;
+  }
+
+  .status-live {
+    animation: rest 3.8s ease-in-out infinite;
+  }
+}
+
+html:not([data-theme="light"]) .night {
+  --color-bg: #05070c;
+  --color-surface: #0c1119;
+  --color-raised: #141b27;
+}
+
+html:not([data-theme="light"]) .night .display-title {
+  animation: arrive 900ms ease both, breathe 8s ease-in-out 900ms infinite;
+}
+
+html:not([data-theme="light"]) .night .claim::before {
+  box-shadow: 0 0 10px color-mix(in srgb, var(--color-accent) 55%, transparent);
+  animation: rest 5.5s ease-in-out infinite;
+}
+
+html:not([data-theme="light"]) .night .tool-card[aria-pressed="true"] {
+  animation: hold 5s ease-in-out infinite;
+}
+
+html[data-theme="light"] .night-sky {
+  display: none;
 }
 
 @keyframes glow-bloom {
@@ -234,6 +286,35 @@
     radial-gradient(circle at 70% 40%, color-mix(in srgb, var(--color-accent) 80%, white) 0 1.5px, transparent 8px),
     radial-gradient(circle at 48% 72%, white 0 1px, transparent 6px); }
   100% { opacity: 0; }
+}
+
+@keyframes drift {
+  50% { transform: translate(22px, 30px); }
+}
+
+@keyframes mote {
+  50% { transform: translateY(-16px); opacity: 0.5; }
+}
+
+@keyframes breathe {
+  50% { text-shadow: 0 0 18px color-mix(in srgb, var(--color-accent) 18%, transparent); }
+}
+
+@keyframes rest {
+  50% { opacity: 0.45; }
+}
+
+@keyframes hold {
+  50% {
+    box-shadow:
+      inset 0 0 0 1px var(--color-accent),
+      0 0 28px -6px color-mix(in srgb, var(--color-accent) 55%, transparent);
+  }
+}
+
+@keyframes arrive {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
