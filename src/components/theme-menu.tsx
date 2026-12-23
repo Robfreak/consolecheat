@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { BlueCat } from "@/components/blue-cat";
 import { applyTheme, isTheme, type Theme } from "@/lib/theme";
 
 const ORDER: Theme[] = ["dark", "light", "blue"];
@@ -97,6 +98,7 @@ export function ThemeMenu({ labels }: { labels: Record<Theme, string> }) {
         </div>
       ) : null}
       <BlueIdle on={theme === "blue"} />
+      <BlueCat active={theme === "blue"} />
     </div>
   );
 }

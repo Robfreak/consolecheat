@@ -590,3 +590,255 @@ html[data-theme="light"] .display-title {
   22% { opacity: 0.75; }
   100% { opacity: 0; transform: translateY(-18px); }
 }
+
+.ccat {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 36;
+  width: 158px;
+  height: 124px;
+  pointer-events: none;
+  filter: drop-shadow(0 14px 12px rgba(2, 16, 32, 0.38));
+}
+
+.ccat.is-hide {
+  visibility: hidden;
+}
+
+.ccat-sprite {
+  width: 100%;
+  height: 100%;
+  transform-origin: 55% 62%;
+}
+
+.ccat-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.ccat .shade { fill: #041820; opacity: 0.28; }
+.ccat .tail {
+  fill: none;
+  stroke: #7adfff;
+  stroke-width: 9;
+  stroke-linecap: round;
+  transform-box: fill-box;
+  transform-origin: 90% 90%;
+  animation: ccat-tail 1.8s ease-in-out infinite;
+}
+.ccat .leg rect { fill: #57c6e6; }
+.ccat .leg {
+  transform-box: fill-box;
+  transform-origin: center top;
+}
+.ccat .body > ellipse:first-child { fill: #74d9f6; }
+.ccat .belly { fill: #e7fbff; }
+.ccat .stripe {
+  fill: none;
+  stroke: #2178a4;
+  stroke-width: 3;
+  stroke-linecap: round;
+  opacity: 0.75;
+}
+.ccat .ear polygon { fill: #62d0f2; }
+.ccat .ear .inner { fill: #f3b4d2; }
+.ccat .ear {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: ccat-ear 5.5s ease-in-out infinite;
+}
+.ccat .ear-b { animation-delay: -2.2s; }
+.ccat .face { fill: #8ae4fb; }
+.ccat .eyes { transform-box: fill-box; transform-origin: center; animation: ccat-blink 4.2s infinite; }
+.ccat .eyes ellipse { fill: #102433; }
+.ccat .glint { fill: #fff; }
+.ccat .nose { fill: #e48bb8; }
+.ccat .mouth { fill: none; stroke: #1a6484; stroke-width: 1.4; stroke-linecap: round; }
+.ccat .whiskers {
+  stroke: #f4fdff;
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  animation: ccat-whisker 3.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.ccat .blush { fill: #ffb3d4; opacity: 0.55; }
+.ccat .purr {
+  fill: none;
+  stroke: #d9fbff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  opacity: 0;
+}
+.ccat .heart {
+  position: absolute;
+  top: 2px;
+  right: 18px;
+  width: 10px;
+  height: 10px;
+  background: #ffb3d4;
+  transform: rotate(-45deg) scale(0);
+  opacity: 0;
+}
+.ccat .heart::before,
+.ccat .heart::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ffb3d4;
+}
+.ccat .heart::before { top: -5px; }
+.ccat .heart::after { left: 5px; }
+
+.ccat.is-walk .leg,
+.ccat.is-flee .leg { animation: ccat-step 0.34s ease-in-out infinite; }
+.ccat.is-walk .back-b,
+.ccat.is-walk .front-a,
+.ccat.is-flee .back-b,
+.ccat.is-flee .front-a { animation-direction: reverse; }
+.ccat.is-walk .body,
+.ccat.is-flee .body { animation: ccat-bob 0.34s ease-in-out infinite; }
+.ccat.is-walk .tail,
+.ccat.is-flee .tail { animation-duration: 0.42s; }
+.ccat.is-flee .leg,
+.ccat.is-flee .body,
+.ccat.is-flee .tail { animation-duration: 0.16s; }
+.ccat.is-flee .ear { transform: rotate(16deg); animation: none; }
+
+.ccat.is-sit .leg,
+.ccat.is-pet .leg,
+.ccat.is-lick .leg,
+.ccat.is-tilt .leg,
+.ccat.is-look .leg,
+.ccat.is-yawn .leg { animation: none; transform: rotate(22deg); }
+.ccat.is-sit .body,
+.ccat.is-pet .body { transform: translateY(5px); }
+.ccat.is-sit .tail { animation-duration: 2.4s; }
+
+.ccat.is-pet .eyes { animation: none; transform: scaleY(0.12); }
+.ccat.is-pet .head { animation: ccat-nuzzle 0.7s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+.ccat.is-pet .purr { opacity: 1; animation: ccat-purr 0.9s ease-in-out infinite; }
+.ccat.is-pet .blush { opacity: 0.9; }
+.ccat.is-pet .heart { animation: ccat-heart 1s ease-in-out infinite; }
+.ccat.is-pet .tail { animation-duration: 0.55s; }
+
+.ccat.is-lick .head { transform: rotate(18deg); transform-box: fill-box; transform-origin: center bottom; }
+.ccat.is-lick .front-a { transform: rotate(-50deg); }
+.ccat.is-stretch .front-a,
+.ccat.is-stretch .front-b { transform: rotate(-34deg); }
+.ccat.is-stretch .body { transform: translateY(4px) scaleX(1.08); }
+.ccat.is-bat .front-b { animation: ccat-bat 0.42s ease-in-out infinite; }
+.ccat.is-tilt .head,
+.ccat.is-look .head { transform: rotate(-14deg); transform-box: fill-box; transform-origin: center bottom; }
+.ccat.is-look .ear { animation-duration: 0.8s; }
+.ccat.is-pounce .ccat-svg { animation: ccat-pounce 0.72s ease-in-out; }
+.ccat.is-yawn .eyes { animation: none; transform: scaleY(0.16); }
+.ccat.is-yawn .mouth { transform: translateY(2px) scaleY(1.8); transform-box: fill-box; transform-origin: center; }
+.ccat.is-roll .ccat-svg { animation: ccat-roll 1.25s ease-in-out; transform-origin: 50% 70%; }
+
+html[data-theme="blue"] header img {
+  animation: ccat-logo 5.2s ease-in-out infinite;
+}
+html[data-theme="blue"] .tool-card svg,
+html[data-theme="blue"] .cta svg {
+  animation: ccat-logo 6s ease-in-out infinite;
+}
+html[data-theme="blue"] li:nth-child(2n) .tool-card svg { animation-delay: -2s; }
+html[data-theme="blue"] .tool-card {
+  animation: ccat-card 6.5s ease-in-out infinite;
+}
+html[data-theme="blue"] li:nth-child(2) .tool-card { animation-delay: -1.4s; }
+html[data-theme="blue"] li:nth-child(3) .tool-card { animation-delay: -2.8s; }
+html[data-theme="blue"] li:nth-child(4) .tool-card { animation-delay: -4s; }
+html[data-theme="blue"] li:nth-child(5) .tool-card { animation-delay: -5.2s; }
+html[data-theme="blue"] .night-sky::before,
+html[data-theme="blue"] .night-sky::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+html[data-theme="blue"] .night-sky::before {
+  width: 240px;
+  height: 240px;
+  right: 10%;
+  top: 28%;
+  background: radial-gradient(circle, color-mix(in srgb, #7af0ff 20%, transparent), transparent 70%);
+  animation: drift 18s ease-in-out infinite;
+}
+html[data-theme="blue"] .night-sky::after {
+  width: 180px;
+  height: 180px;
+  left: 16%;
+  bottom: 8%;
+  background: radial-gradient(circle, color-mix(in srgb, #8ef6ff 14%, transparent), transparent 70%);
+  animation: drift 26s ease-in-out infinite reverse;
+}
+
+@keyframes ccat-step {
+  0%, 100% { transform: rotate(22deg); }
+  50% { transform: rotate(-20deg); }
+}
+@keyframes ccat-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes ccat-tail {
+  0%, 100% { transform: rotate(16deg); }
+  50% { transform: rotate(-28deg); }
+}
+@keyframes ccat-blink {
+  0%, 46%, 52%, 100% { transform: scaleY(1); }
+  49% { transform: scaleY(0.08); }
+}
+@keyframes ccat-ear {
+  0%, 70%, 100% { transform: rotate(0deg); }
+  78% { transform: rotate(-8deg); }
+  86% { transform: rotate(6deg); }
+}
+@keyframes ccat-whisker {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(2deg); }
+}
+@keyframes ccat-nuzzle {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(7deg) translateY(1px); }
+}
+@keyframes ccat-purr {
+  0%, 100% { opacity: 0.2; transform: translateY(2px); }
+  50% { opacity: 1; transform: translateY(-2px); }
+}
+@keyframes ccat-heart {
+  0% { opacity: 0; transform: rotate(-45deg) translateY(6px) scale(0.6); }
+  30% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(-45deg) translateY(-16px) scale(1); }
+}
+@keyframes ccat-bat {
+  0%, 100% { transform: rotate(10deg); }
+  50% { transform: rotate(-62deg); }
+}
+@keyframes ccat-pounce {
+  0% { transform: translateY(0) scale(1, 1); }
+  28% { transform: translateY(5px) scale(1.06, 0.9); }
+  62% { transform: translateY(-16px) scale(0.96, 1.08); }
+  100% { transform: translateY(0) scale(1, 1); }
+}
+@keyframes ccat-roll {
+  0% { transform: rotate(0deg); }
+  40% { transform: rotate(-18deg) translateY(4px); }
+  70% { transform: rotate(200deg); }
+  100% { transform: rotate(360deg); }
+}
+@keyframes ccat-logo {
+  0%, 100% { transform: rotate(-4deg) translateY(0); }
+  50% { transform: rotate(4deg) translateY(-2px); }
+}
+@keyframes ccat-card {
+  0%, 100% { box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-accent) 16%, transparent), 0 18px 36px -30px color-mix(in srgb, var(--color-accent) 70%, transparent); }
+  50% { box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-accent) 42%, transparent), 0 20px 34px -24px color-mix(in srgb, var(--color-accent) 80%, transparent); }
+}
