@@ -596,11 +596,11 @@ html[data-theme="light"] .display-title {
   left: 0;
   top: 0;
   z-index: 36;
-  width: 236px;
-  height: 144px;
+  width: 188px;
+  height: 142px;
   pointer-events: auto;
   cursor: pointer;
-  filter: drop-shadow(0 16px 14px rgba(2, 10, 20, 0.45));
+  filter: drop-shadow(0 14px 12px rgba(2, 16, 32, 0.4));
 }
 
 .ccat.is-hide {
@@ -680,6 +680,31 @@ html[data-theme="light"] .display-title {
   transform-box: fill-box;
   transform-origin: center;
 }
+.ccat .blush { fill: #ffb0d0; opacity: 0.72; }
+.ccat .tongue { opacity: 0; }
+.ccat .torso {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ccat-breathe 3.2s ease-in-out infinite;
+}
+.ccat .pupils {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ccat-lookaround 4.6s ease-in-out infinite;
+}
+.ccat .tail-tip {
+  transform-box: fill-box;
+  transform-origin: 80% 80%;
+  animation: ccat-tip 0.9s ease-in-out infinite;
+}
+.ccat.is-walk .leg,
+.ccat.is-flee .leg { animation: ccat-step 0.28s ease-in-out infinite; }
+.ccat.is-lick .tongue { opacity: 1; }
+.ccat.is-wave .front-b { animation: ccat-bat 0.38s ease-in-out infinite; }
+.ccat.is-perk .ear { animation-duration: 0.28s; }
+.ccat.is-giggle .head { animation: ccat-nuzzle 0.28s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+.ccat.is-giggle .tongue { opacity: 1; }
+.ccat.is-giggle .blush { opacity: 1; }
 .ccat .purr {
   fill: none;
   stroke: #9af0ff;
@@ -948,4 +973,17 @@ html[data-theme="blue"] .night-sky::after {
 @keyframes ccat-sniff {
   0%, 100% { transform: translateX(0); }
   50% { transform: translateX(7px) rotate(2deg); }
+}
+@keyframes ccat-breathe {
+  0%, 100% { transform: scale(1, 1); }
+  50% { transform: scale(1.045, 0.96); }
+}
+@keyframes ccat-lookaround {
+  0%, 100% { transform: translate(0, 0); }
+  28% { transform: translate(1.8px, 0.5px); }
+  62% { transform: translate(-1.4px, 0.9px); }
+}
+@keyframes ccat-tip {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(16deg); }
 }
