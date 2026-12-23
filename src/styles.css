@@ -596,8 +596,8 @@ html[data-theme="light"] .display-title {
   left: 0;
   top: 0;
   z-index: 36;
-  width: 210px;
-  height: 136px;
+  width: 236px;
+  height: 144px;
   pointer-events: auto;
   cursor: pointer;
   filter: drop-shadow(0 16px 14px rgba(2, 10, 20, 0.45));
@@ -611,7 +611,16 @@ html[data-theme="light"] .display-title {
 .ccat-sprite {
   width: 100%;
   height: 100%;
-  transform-origin: 55% 62%;
+  transform-origin: 62% 68%;
+}
+
+.ccat-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  transform-origin: 62% 72%;
 }
 
 .ccat-svg {
@@ -621,51 +630,52 @@ html[data-theme="light"] .display-title {
   overflow: visible;
 }
 
-.ccat .shade { fill: #02060c; opacity: 0.45; }
+.ccat .shade { fill: #02060c; opacity: 0.4; }
 .ccat .tail {
-  fill: none;
-  stroke: #16384f;
-  stroke-width: 8;
-  stroke-linecap: round;
   transform-box: fill-box;
-  transform-origin: 100% 100%;
+  transform-origin: 92% 70%;
   animation: ccat-tail 1.8s ease-in-out infinite;
 }
-.ccat .leg path { fill: #14384e; }
 .ccat .leg {
   transform-box: fill-box;
   transform-origin: center top;
 }
-.ccat .body > path:first-child { fill: #14384e; }
-.ccat .belly { fill: #1c516c; }
 .ccat .rim {
   fill: none;
-  stroke: #7ee7ff;
-  stroke-width: 1.6;
+  stroke: #8ef6ff;
+  stroke-width: 1.4;
   stroke-linecap: round;
-  opacity: 0.85;
+  opacity: 0.7;
 }
-.ccat .ear polygon { fill: #18445c; }
-.ccat .ear .inner { fill: #0e2433; }
+.ccat .fur {
+  fill: none;
+  stroke: #9ae8ff;
+  stroke-width: 0.8;
+  stroke-linecap: round;
+  opacity: 0.28;
+}
+.ccat .lid {
+  fill: none;
+  stroke: #102838;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  opacity: 0.65;
+}
 .ccat .ear {
   transform-box: fill-box;
   transform-origin: center bottom;
   animation: ccat-ear 5.5s ease-in-out infinite;
 }
 .ccat .ear-b { animation-delay: -2.2s; }
-.ccat .face { fill: #1a4d68; }
-.ccat .muzzle { fill: #20607f; }
 .ccat .eyes { transform-box: fill-box; transform-origin: center; animation: ccat-blink 4.2s infinite; }
-.ccat .eye { fill: #d9f7ff; }
-.ccat .pupil { fill: none; stroke: #061018; stroke-width: 1.4; stroke-linecap: round; }
+.ccat .pupil { fill: #07141c; }
 .ccat .glint { fill: #fff; }
-.ccat .nose { fill: #c4899a; }
-.ccat .mouth { fill: none; stroke: #9fdfff; stroke-width: 1.1; stroke-linecap: round; }
+.ccat .mouth { fill: none; stroke: #d7f3fb; stroke-width: 1; stroke-linecap: round; opacity: 0.85; }
 .ccat .whiskers {
-  stroke: #c5f3ff;
-  stroke-width: 0.8;
+  stroke: #e7f9ff;
+  stroke-width: 0.7;
   stroke-linecap: round;
-  opacity: 0.7;
+  opacity: 0.55;
   animation: ccat-whisker 3.4s ease-in-out infinite;
   transform-box: fill-box;
   transform-origin: center;
@@ -699,8 +709,35 @@ html[data-theme="light"] .display-title {
 .ccat .heart::before { top: -5px; }
 .ccat .heart::after { left: 5px; }
 
-.ccat.is-walk .leg,
-.ccat.is-flee .leg { animation: ccat-step 0.34s ease-in-out infinite; }
+.ccat.is-walk .ccat-photo,
+.ccat.is-flee .ccat-photo { animation: ccat-bob 0.36s ease-in-out infinite; }
+.ccat.is-flee .ccat-photo { animation-duration: 0.16s; }
+.ccat.is-sit .ccat-photo { transform: translateY(5px) scale(1.02, 0.95); }
+.ccat.is-pet .ccat-photo { animation: ccat-nuzzle 0.8s ease-in-out infinite; filter: brightness(1.14); }
+.ccat.is-lick .ccat-photo,
+.ccat.is-tilt .ccat-photo,
+.ccat.is-look .ccat-photo,
+.ccat.is-chase .ccat-photo { animation: ccat-lean 1.15s ease-in-out; }
+.ccat.is-stretch .ccat-photo,
+.ccat.is-curl .ccat-photo { animation: ccat-long 1.05s ease-in-out; }
+.ccat.is-bat .ccat-photo,
+.ccat.is-knead .ccat-photo,
+.ccat.is-scratch .ccat-photo { animation: ccat-bob 0.28s ease-in-out infinite; }
+.ccat.is-pounce .ccat-photo,
+.ccat.is-hop .ccat-photo { animation: ccat-hop 0.7s ease-in-out; }
+.ccat.is-yawn .ccat-photo,
+.ccat.is-slowblink .ccat-photo,
+.ccat.is-loaf .ccat-photo,
+.ccat.is-wink .ccat-photo,
+.ccat.is-chirp .ccat-photo { animation: ccat-settle 1.3s ease-in-out; }
+.ccat.is-roll .ccat-photo,
+.ccat.is-gift .ccat-photo { animation: ccat-roll 1.15s ease-in-out; }
+.ccat.is-sniff .ccat-photo,
+.ccat.is-bump .ccat-photo { animation: ccat-sniff 0.9s ease-in-out; }
+.ccat.is-shake .ccat-photo { animation: ccat-shake 0.42s linear; }
+.ccat.is-chirp .heart,
+.ccat.is-gift .heart,
+.ccat.is-pet .heart { animation: ccat-heart 1s ease-in-out infinite; }
 .ccat.is-walk .back-b,
 .ccat.is-walk .front-a,
 .ccat.is-flee .back-b,
@@ -895,4 +932,20 @@ html[data-theme="blue"] .night-sky::after {
   30% { transform: translateY(4px) scale(1.04, 0.94); }
   58% { transform: translateY(-20px) scale(0.98, 1.04); }
   100% { transform: translateY(0); }
+}
+@keyframes ccat-lean {
+  0%, 100% { transform: rotate(0deg); }
+  45% { transform: rotate(-6deg) translateX(3px); }
+}
+@keyframes ccat-long {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(1.07) translateY(3px); }
+}
+@keyframes ccat-settle {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(4px) scale(1.03, 0.95); }
+}
+@keyframes ccat-sniff {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(7px) rotate(2deg); }
 }
