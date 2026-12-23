@@ -1,7 +1,25 @@
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
-const TRICKS = ["is-lick", "is-stretch", "is-bat", "is-tilt", "is-pounce", "is-yawn", "is-roll", "is-look"];
+const TRICKS = [
+  "is-lick",
+  "is-stretch",
+  "is-bat",
+  "is-tilt",
+  "is-pounce",
+  "is-yawn",
+  "is-roll",
+  "is-look",
+  "is-loaf",
+  "is-knead",
+  "is-sniff",
+  "is-scratch",
+  "is-curl",
+  "is-shake",
+  "is-slowblink",
+  "is-chase",
+];
+const CLICKS = ["is-chirp", "is-hop", "is-bump", "is-wink", "is-gift"];
 
 function isTrick(name: string) {
   return TRICKS.includes(name);
@@ -12,6 +30,7 @@ export function BlueCat({ active }: { active: boolean }) {
   const sprite = useRef<HTMLDivElement>(null);
   const activeRef = useRef(active);
   const api = useRef({ arm: () => {}, away: () => {} });
+  const poke = useRef(() => {});
   const [mounted, setMounted] = useState(false);
   const [cls, setCls] = useState("is-hide");
 
@@ -42,6 +61,7 @@ export function BlueCat({ active }: { active: boolean }) {
     let trickUntil = 0;
     let nextTrickAt = 0;
     let arrivedAt = 0;
+    let clickUntil = 0;
     let mode = "is-hide";
     let last = performance.now();
     let raf = 0;
@@ -115,6 +135,13 @@ export function BlueCat({ active }: { active: boolean }) {
 
     api.current.arm = arm;
     api.current.away = away;
+    poke.current = () => {
+      if (!born || fleeing || entering) return;
+      const pick = CLICKS[Math.floor(Math.random() * CLICKS.length)] ?? "is-chirp";
+      setMode(pick);
+      clickUntil = performance.now() + 1500;
+      arrivedAt = 0;
+    };
 
     const loop = (now: number) => {
       raf = requestAnimationFrame(loop);
@@ -150,7 +177,7 @@ export function BlueCat({ active }: { active: boolean }) {
       const near =
         !fleeing &&
         !entering &&
-        Math.hypot(mouse.x - (pos.x + 78), mouse.y - (pos.y + 52)) < 62;
+        Math.hypot(mouse.x - (pos.x + 118), mouse.y - (pos.y + 58)) < 70;
 
       if (!near) {
         const step = Math.min(dist, speed * dt);
@@ -169,6 +196,8 @@ export function BlueCat({ active }: { active: boolean }) {
       } else if (entering) {
         setMode("is-walk");
         if (dist < 18) entering = false;
+      } else if (now < clickUntil) {
+        // a click owns the cat for a moment
       } else if (near) {
         setMode("is-pet");
         arrivedAt = 0;
@@ -204,6 +233,7 @@ export function BlueCat({ active }: { active: boolean }) {
       window.removeEventListener("pointermove", onMove);
       api.current.arm = () => {};
       api.current.away = () => {};
+      poke.current = () => {};
     };
   }, [mounted]);
 
@@ -216,53 +246,68 @@ export function BlueCat({ active }: { active: boolean }) {
   if (!mounted) return null;
 
   return createPortal(
-    <div ref={node} className={"ccat " + cls} aria-hidden="true">
+    <div
+      ref={node}
+      className={"ccat " + cls}
+      onPointerDown={(event) => {
+        event.preventDefault();
+        poke.current();
+      }}
+    >
       <div ref={sprite} className="ccat-sprite">
-        <svg className="ccat-svg" viewBox="0 0 170 132">
-          <ellipse className="shade" cx="86" cy="124" rx="34" ry="5" />
+        <svg className="ccat-svg" viewBox="0 0 230 150">
+          <ellipse className="shade" cx="118" cy="140" rx="52" ry="6" />
           <g className="tail">
-            <path d="M46 92 C16 94 8 62 30 46" />
+            <path d="M62 96 C28 100 12 74 22 48 C30 28 52 36 58 58" />
           </g>
-          <g className="leg back-a"><rect x="62" y="96" width="11" height="24" rx="5.5" /></g>
-          <g className="leg back-b"><rect x="76" y="96" width="11" height="24" rx="5.5" /></g>
+          <g className="leg back-a">
+            <path d="M78 108 C74 122 70 132 66 138 C78 140 84 128 86 114 Z" />
+          </g>
+          <g className="leg back-b">
+            <path d="M96 110 C98 124 102 134 110 138 C98 142 90 128 92 114 Z" />
+          </g>
           <g className="body">
-            <ellipse cx="92" cy="88" rx="38" ry="24" />
-            <ellipse className="belly" cx="98" cy="94" rx="20" ry="13" />
-            <path className="stripe" d="M74 74 q10 12 0 24" />
-            <path className="stripe" d="M88 70 q10 14 0 28" />
+            <path d="M70 104 C62 86 74 62 108 56 C142 50 168 62 176 84 C184 104 166 124 128 126 C96 128 78 118 70 104 Z" />
+            <path className="belly" d="M118 96 C132 94 150 104 146 118 C132 124 112 118 108 108 C106 100 110 96 118 96 Z" />
+            <path className="rim" d="M78 84 C98 60 140 52 172 66" />
           </g>
-          <g className="leg front-a"><rect x="102" y="98" width="11" height="22" rx="5.5" /></g>
-          <g className="leg front-b"><rect x="116" y="98" width="11" height="22" rx="5.5" /></g>
+          <g className="leg front-a">
+            <path d="M150 108 C148 122 146 132 142 138 C154 140 160 126 158 112 Z" />
+          </g>
+          <g className="leg front-b">
+            <path d="M166 106 C170 120 174 132 182 136 C170 140 162 124 164 110 Z" />
+          </g>
           <g className="head">
             <g className="ear ear-a">
-              <polygon points="98,46 112,12 126,46" />
-              <polygon className="inner" points="105,44 112,22 121,44" />
+              <polygon points="158,52 168,22 184,50" />
+              <polygon className="inner" points="164,48 170,30 178,48" />
             </g>
             <g className="ear ear-b">
-              <polygon points="126,44 142,14 156,48" />
-              <polygon className="inner" points="132,42 142,22 150,44" />
+              <polygon points="186,48 202,20 214,52" />
+              <polygon className="inner" points="192,46 202,28 208,48" />
             </g>
-            <circle className="face" cx="126" cy="62" r="28" />
+            <path className="face" d="M156 70 C154 48 176 40 196 48 C214 56 220 76 210 90 C198 104 170 104 158 92 C150 84 152 76 156 70 Z" />
+            <path className="muzzle" d="M186 86 C196 84 208 90 206 98 C198 104 186 100 184 94 Z" />
             <g className="eyes">
-              <ellipse cx="116" cy="62" rx="5" ry="6.4" />
-              <ellipse cx="136" cy="62" rx="5" ry="6.4" />
-              <circle className="glint" cx="117.6" cy="60" r="1.5" />
-              <circle className="glint" cx="137.6" cy="60" r="1.5" />
+              <path className="eye eye-a" d="M168 70 Q174 64 180 70 Q174 76 168 70 Z" />
+              <path className="eye eye-b" d="M188 68 Q194 62 200 68 Q194 74 188 68 Z" />
+              <path className="pupil" d="M173 66 L175 74" />
+              <path className="pupil" d="M193 64 L195 72" />
+              <circle className="glint" cx="176" cy="67" r="1.1" />
+              <circle className="glint" cx="196" cy="65" r="1.1" />
             </g>
-            <ellipse className="nose" cx="126" cy="70" rx="2.3" ry="1.7" />
-            <path className="mouth" d="M122 73 q4 4 8 0" />
+            <path className="nose" d="M196 88 L200 92 L192 92 Z" />
+            <path className="mouth" d="M196 93 Q192 98 186 95 M196 93 Q200 98 206 95" />
             <g className="whiskers">
-              <line x1="108" y1="70" x2="84" y2="66" />
-              <line x1="108" y1="74" x2="82" y2="78" />
-              <line x1="144" y1="70" x2="168" y2="66" />
-              <line x1="144" y1="74" x2="170" y2="78" />
+              <line x1="188" y1="94" x2="154" y2="88" />
+              <line x1="188" y1="98" x2="150" y2="100" />
+              <line x1="204" y1="94" x2="228" y2="88" />
+              <line x1="204" y1="98" x2="230" y2="102" />
             </g>
-            <ellipse className="blush" cx="110" cy="72" rx="5" ry="2.6" />
-            <ellipse className="blush" cx="142" cy="72" rx="5" ry="2.6" />
           </g>
           <g className="purr">
-            <path d="M154 36 q8 -8 4 -16" />
-            <path d="M162 42 q10 -8 6 -18" />
+            <path d="M214 58 q10 -8 6 -18" />
+            <path d="M222 64 q12 -8 8 -18" />
           </g>
         </svg>
         <span className="heart" />

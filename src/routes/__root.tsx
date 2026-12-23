@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const THEME_BOOT = `(function(){try{var s=localStorage.getItem("consolecheat-theme");var t=s==="light"||s==="dark"||s==="blue"?s:(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t;var c=t==="light"?"#f4f1eb":t==="blue"?"#050a14":"#07090e";var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",c)}catch(e){document.documentElement.dataset.theme="dark"}})();`;
+const THEME_BOOT = `(function(){try{var s=localStorage.getItem("consolecheat-theme");var t=s==="light"||s==="dark"||s==="blue"?s:"dark";document.documentElement.dataset.theme=t;var c=t==="light"?"#f7f4ee":t==="blue"?"#050a14":"#07090e";var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",c)}catch(e){document.documentElement.dataset.theme="dark"}})();`;
 
 export const Route = createRootRoute({
   head: () => ({
