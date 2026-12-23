@@ -258,80 +258,153 @@ export function BlueCat({ active }: { active: boolean }) {
       }}
     >
       <div ref={sprite} className="ccat-sprite">
-        <svg className="ccat-svg" viewBox="0 0 210 156">
-          <ellipse className="shade" cx="112" cy="148" rx="40" ry="5" />
+        <svg className="ccat-svg" viewBox="0 0 260 190">
+          <defs>
+            <linearGradient id="ccatBody" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stopColor="#8aecff" />
+              <stop offset="42%" stopColor="#3ec8f6" />
+              <stop offset="100%" stopColor="#1f97d2" />
+            </linearGradient>
+            <linearGradient id="ccatHead" x1="0" y1="0" x2="0.2" y2="1">
+              <stop offset="0%" stopColor="#b6f4ff" />
+              <stop offset="38%" stopColor="#4ed2fb" />
+              <stop offset="100%" stopColor="#2bb4ea" />
+            </linearGradient>
+            <radialGradient id="ccatEye" cx="38%" cy="32%" r="70%">
+              <stop offset="0%" stopColor="#ffffff" />
+              <stop offset="72%" stopColor="#e7f8ff" />
+              <stop offset="100%" stopColor="#b7e4f6" />
+            </radialGradient>
+          </defs>
+          <ellipse className="shade" cx="132" cy="180" rx="52" ry="6" />
           <g className="tail">
-            <path fill="#2eb6ea" d="M70 112 C34 118 12 96 18 72 C22 56 40 52 46 68 C52 86 34 98 62 106 C70 110 74 114 70 112 Z" />
-            <g className="tail-tip">
-              <ellipse cx="28" cy="64" rx="9" ry="7" fill="#8ae7ff" />
+            <path fill="#2eb6ea" d="M96 132 C62 140 34 124 28 100 C24 82 38 74 48 84 C58 94 46 112 74 122 C84 126 92 130 96 132 Z" />
+            <g className="tail-mid">
+              <path fill="#49d4fb" d="M40 92 C22 78 16 58 28 46 C36 38 48 44 46 56 C44 70 52 82 64 90 C54 96 46 96 40 92 Z" />
+              <g className="tail-tip">
+                <ellipse cx="30" cy="48" rx="11" ry="8" fill="#9aefff" />
+                <ellipse cx="26" cy="45" rx="4" ry="3" fill="#e8fbff" opacity="0.8" />
+              </g>
             </g>
           </g>
           <g className="leg back-a">
-            <path fill="#2aa8dc" d="M78 114 c-1 12 -2 18 0 24 c2 5 9 5 11 0 c2 -6 1 -16 0 -24 z" />
-            <ellipse cx="84" cy="140" rx="7" ry="3.2" fill="#1c86c0" />
+            <path fill="#2499d4" d="M92 136 c-2 14 -4 22 -1 30 c3 6 12 6 14 -1 c2 -8 1 -20 -1 -29 z" />
+            <ellipse cx="100" cy="168" rx="9" ry="4" fill="#1b7fba" />
+            <ellipse cx="96" cy="168" rx="1.7" ry="1.2" fill="#f4b4cc" />
+            <ellipse cx="100" cy="169" rx="1.7" ry="1.2" fill="#f4b4cc" />
+            <ellipse cx="104" cy="168" rx="1.7" ry="1.2" fill="#f4b4cc" />
           </g>
           <g className="leg back-b">
-            <path fill="#3ec4f2" d="M96 116 c0 12 1 18 4 24 c2 4 8 4 10 -1 c1 -6 -1 -16 -2 -23 z" />
-            <ellipse cx="104" cy="142" rx="7" ry="3.2" fill="#1c86c0" />
+            <path fill="#3ec4f2" d="M114 138 c0 14 2 22 6 30 c3 6 11 5 13 -2 c1 -8 -2 -20 -4 -28 z" />
+            <ellipse cx="126" cy="170" rx="10" ry="4.2" fill="#1b7fba" />
+            <ellipse cx="121" cy="169" rx="1.8" ry="1.2" fill="#f7c2d6" />
+            <ellipse cx="126" cy="170.5" rx="1.8" ry="1.2" fill="#f7c2d6" />
+            <ellipse cx="131" cy="169" rx="1.8" ry="1.2" fill="#f7c2d6" />
           </g>
           <g className="body">
             <g className="torso">
-              <ellipse cx="108" cy="108" rx="36" ry="26" fill="#4fd4fb" />
-              <ellipse cx="112" cy="116" rx="20" ry="14" fill="#f7fdff" />
-              <ellipse cx="98" cy="100" rx="12" ry="7" fill="#9aebff" opacity="0.55" />
+              <ellipse cx="128" cy="132" rx="46" ry="32" fill="url(#ccatBody)" />
+              <ellipse cx="118" cy="122" rx="18" ry="10" fill="#8ae7ff" opacity="0.45" />
+              <ellipse cx="136" cy="144" rx="24" ry="16" fill="#f7fdff" />
+              <path className="fur" d="M112 124 c6 8 4 16 -2 22" />
+              <path className="fur" d="M128 118 c4 10 2 18 -2 24" />
+              <g className="fluff">
+                <ellipse cx="148" cy="126" rx="8" ry="6" fill="#e9fbff" />
+                <ellipse cx="156" cy="132" rx="6" ry="5" fill="#f7fdff" />
+                <ellipse cx="142" cy="132" rx="5" ry="4" fill="#d8f6ff" />
+              </g>
             </g>
           </g>
           <g className="leg front-a">
-            <path fill="#2aa8dc" d="M124 116 c0 12 0 18 2 24 c2 4 8 4 10 0 c1 -6 0 -16 -1 -24 z" />
-            <ellipse cx="132" cy="142" rx="7" ry="3.2" fill="#1c86c0" />
+            <path fill="#2499d4" d="M154 136 C148 150 146 162 150 170 C154 178 170 178 172 170 C176 160 170 148 164 136 Z" />
+            <ellipse cx="161" cy="172" rx="8" ry="3.2" fill="#166da6" />
+            <ellipse cx="157" cy="171" rx="1.6" ry="1.1" fill="#f4b4cc" />
+            <ellipse cx="161" cy="172.2" rx="1.6" ry="1.1" fill="#f4b4cc" />
+            <ellipse cx="165" cy="171" rx="1.6" ry="1.1" fill="#f4b4cc" />
           </g>
           <g className="leg front-b">
-            <path fill="#5ad8fc" d="M142 114 c2 12 4 18 8 24 c2 4 8 3 9 -2 c0 -6 -3 -16 -5 -22 z" />
-            <ellipse cx="154" cy="140" rx="8" ry="3.4" fill="#1c86c0" />
-            <ellipse cx="150" cy="140" rx="1.6" ry="1.1" fill="#f7c2d4" />
-            <ellipse cx="154" cy="141" rx="1.6" ry="1.1" fill="#f7c2d4" />
-            <ellipse cx="158" cy="140" rx="1.6" ry="1.1" fill="#f7c2d4" />
+            <path fill="#5ad8fc" d="M172 132 C176 148 180 162 188 170 C194 178 176 180 170 170 C164 160 166 146 168 132 Z" />
+            <ellipse cx="180" cy="172" rx="10" ry="3.6" fill="#1878b4" />
+            <ellipse cx="174" cy="171" rx="1.9" ry="1.3" fill="#f7c0d6" />
+            <ellipse cx="179" cy="172.4" rx="2" ry="1.3" fill="#ffd0e2" />
+            <ellipse cx="184" cy="171.2" rx="1.9" ry="1.3" fill="#f7c0d6" />
+            <ellipse cx="179" cy="169" rx="1.4" ry="1" fill="#ffd6e6" />
           </g>
           <g className="head">
             <g className="ear ear-a">
-              <path fill="#3ec6f4" d="M108 48 L116 16 C120 28 126 40 132 50 Z" />
-              <path fill="#f7a8c8" d="M114 44 L118 26 C120 34 124 42 126 46 Z" />
-            </g>
-            <g className="ear ear-b">
-              <path fill="#5ad8fc" d="M140 46 L154 12 C160 26 166 40 168 50 Z" />
-              <path fill="#ffb7d4" d="M148 42 L154 24 C158 32 162 40 164 44 Z" />
-            </g>
-            <ellipse className="face" cx="140" cy="68" rx="38" ry="34" fill="#4fd4fb" />
-            <ellipse cx="132" cy="78" rx="16" ry="10" fill="#eefbff" />
-            <ellipse className="blush" cx="112" cy="78" rx="7" ry="4" fill="#ffb0d0" />
-            <ellipse className="blush" cx="164" cy="76" rx="7" ry="4" fill="#ffb0d0" />
-            <g className="eyes">
-              <ellipse className="eye eye-a" cx="124" cy="64" rx="9" ry="11" fill="#fff" />
-              <ellipse className="eye eye-b" cx="152" cy="62" rx="10" ry="12" fill="#fff" />
-              <g className="pupils">
-                <ellipse className="pupil" cx="126" cy="66" rx="3.4" ry="4.8" />
-                <ellipse className="pupil" cx="154" cy="64" rx="3.6" ry="5.2" />
-                <circle className="glint" cx="123" cy="61" r="2.2" />
-                <circle className="glint" cx="151" cy="59" r="2.4" />
-                <circle cx="128" cy="69" r="0.9" fill="#bfefff" />
-                <circle cx="156" cy="67" r="1" fill="#bfefff" />
+              <path fill="#35c0ef" d="M132 62 L142 22 C148 36 156 52 164 66 Z" />
+              <path fill="#f4a4c6" d="M140 58 L146 34 C150 44 154 54 158 60 Z" />
+              <path className="crease" d="M144 56 C146 42 150 36 154 32" />
+              <g className="tuft">
+                <path fill="#e7fbff" d="M138 30 l2 -7 l2 6 z" />
+                <path fill="#c5f4ff" d="M142 28 l1 -6 l3 6 z" />
               </g>
             </g>
-            <path className="nose" fill="#f48bb0" d="M146 78 L150 84 L142 84 Z" />
-            <path className="grin" fill="#16324a" d="M142 86 q8 9 16 0 q-8 4 -16 0 z" />
-            <ellipse className="tongue" cx="150" cy="92" rx="3.2" ry="2.2" fill="#ff8eb4" opacity="0" />
-            <g className="whiskers" stroke="#f4fdff">
-              <line x1="118" y1="82" x2="86" y2="76" />
-              <line x1="118" y1="86" x2="84" y2="88" />
-              <line x1="118" y1="90" x2="88" y2="98" />
-              <line x1="162" y1="80" x2="196" y2="74" />
-              <line x1="164" y1="84" x2="200" y2="86" />
-              <line x1="162" y1="88" x2="196" y2="96" />
+            <ellipse className="face" cx="176" cy="84" rx="48" ry="42" fill="url(#ccatHead)" />
+            <ellipse cx="160" cy="70" rx="16" ry="8" fill="#fff" opacity="0.28" />
+            <g className="cheek cheek-a">
+              <ellipse cx="138" cy="96" rx="12" ry="9" fill="#7adfff" />
+              <ellipse cx="134" cy="100" rx="6" ry="5" fill="#b8f3ff" opacity="0.7" />
+            </g>
+            <g className="cheek cheek-b">
+              <ellipse cx="210" cy="92" rx="12" ry="9" fill="#6fd8f8" />
+              <ellipse cx="214" cy="96" rx="6" ry="5" fill="#c6f6ff" opacity="0.65" />
+            </g>
+            <g className="ear ear-b">
+              <path fill="#5ad8fc" d="M168 58 L186 16 C194 32 204 50 210 64 Z" />
+              <path fill="#ffb4d4" d="M176 54 L186 28 C190 40 196 50 200 56 Z" />
+              <path className="crease" d="M180 52 C184 38 188 32 194 28" />
+              <g className="tuft">
+                <path fill="#f4fdff" d="M182 22 l2 -7 l2 6 z" />
+                <path fill="#d7f7ff" d="M186 20 l1 -6 l3 6 z" />
+              </g>
+            </g>
+            <ellipse cx="168" cy="98" rx="22" ry="14" fill="#eefbff" />
+            <ellipse cx="160" cy="96" rx="3.2" ry="2.2" fill="#d5f3ff" />
+            <ellipse cx="176" cy="98" rx="3.2" ry="2.2" fill="#d5f3ff" />
+            <ellipse cx="168" cy="104" rx="2.4" ry="1.6" fill="#d5f3ff" />
+            <g className="eyes">
+              <path className="lid" d="M146 70c6-8 16-8 22-1" />
+              <path className="lid" d="M184 66c7-9 18-9 24-1" />
+              <ellipse className="eye eye-a" cx="158" cy="78" rx="12" ry="14" fill="url(#ccatEye)" />
+              <ellipse className="eye eye-b" cx="196" cy="74" rx="13" ry="15" fill="url(#ccatEye)" />
+              <g className="pupils">
+                <ellipse cx="160" cy="80" rx="6.2" ry="7.4" fill="#1a6f96" opacity="0.35" />
+                <ellipse cx="198" cy="76" rx="6.6" ry="8" fill="#1a6f96" opacity="0.35" />
+                <ellipse className="pupil" cx="160" cy="81" rx="3.3" ry="5.4" />
+                <ellipse className="pupil" cx="198" cy="77" rx="3.5" ry="5.8" />
+                <circle className="glint" cx="155" cy="73" r="2.8" />
+                <circle className="glint" cx="193" cy="69" r="3.1" />
+                <circle cx="163" cy="84" r="1.1" fill="#c9f3ff" />
+                <circle cx="201" cy="80" r="1.2" fill="#c9f3ff" />
+              </g>
+            </g>
+            <g className="brow">
+              <path d="M146 64c6-4 12-4 16 0" />
+              <path d="M184 60c7-4 14-4 18 0" />
+            </g>
+            <path className="nose" fill="#f07aa8" d="M184 96 L190 104 L178 104 Z" />
+            <ellipse cx="184" cy="98" rx="1.3" ry="0.8" fill="#ffd0e2" />
+            <circle cx="181" cy="103" r="0.7" fill="#c45b80" />
+            <circle cx="187" cy="103" r="0.7" fill="#c45b80" />
+            <path className="mouth" d="M184 105 L184 110" />
+            <path className="grin" fill="#16324a" d="M176 110 q8 8 16 0 q-8 3 -16 0 z" />
+            <ellipse className="tongue" cx="184" cy="116" rx="3.4" ry="2.4" fill="#ff8eb4" opacity="0" />
+            <g className="whiskers whisk-a">
+              <line x1="156" y1="102" x2="112" y2="94" />
+              <line x1="154" y1="108" x2="108" y2="110" />
+              <line x1="156" y1="114" x2="114" y2="124" />
+            </g>
+            <g className="whiskers whisk-b">
+              <line x1="204" y1="100" x2="248" y2="92" />
+              <line x1="206" y1="106" x2="252" y2="108" />
+              <line x1="204" y1="112" x2="246" y2="122" />
             </g>
           </g>
           <g className="purr">
-            <path d="M176 36 q10 -8 6 -16" />
-            <path d="M186 42 q12 -8 7 -18" />
+            <path d="M214 42 q12 -10 7 -20" />
+            <path d="M226 50 q14 -10 8 -22" />
+            <path d="M236 58 q12 -8 6 -18" />
           </g>
         </svg>
         <span className="heart" />
