@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import { ArrowUpRight, BadgePercent, Gift, Mail, Moon, Save, Search, Sun, UserRound } from "lucide-react";
+import { ArrowUpRight, BadgePercent, Gift, Mail, Save, Search, UserRound } from "lucide-react";
 import { AVATAR_URL, FREE_URL, normalizeMailbox, TITLE_URL, tools, type ToolId, type ToolStatus } from "@/lib/hub-copy";
 import { LegalNav } from "@/components/legal-nav";
+import { ThemeMenu } from "@/components/theme-menu";
 import { listInbox, readMail, type MailHeader } from "@/lib/mail";
 import { copy, detectLang, isLang, languageOptions, RTL, type Lang } from "@/lib/messages";
 
@@ -75,16 +76,8 @@ function applyLang(next: Lang) {
   localStorage.setItem("consolecheat-lang", next);
 }
 
-function applyTheme(next: "light" | "dark") {
-  document.documentElement.dataset.theme = next;
-  localStorage.setItem("consolecheat-theme", next);
-  const meta = document.querySelector('meta[name="theme-color"]');
-  meta?.setAttribute("content", next === "light" ? "#f4f1eb" : "#07090e");
-}
-
 export function HomeHub() {
   const [lang, setLang] = useState<Lang>("de");
-  const [theme, setTheme] = useState<"light" | "dark">("dark");
   const [filter, setFilter] = useState<Filter>("all");
   const [selected, setSelected] = useState<ToolId>("avatar");
   const [session, setSession] = useState<Session | null>(null);
@@ -102,8 +95,6 @@ export function HomeHub() {
     const next = isLang(stored) ? stored : detectLang(navigator.languages);
     setLang(next);
     applyLang(next);
-    const current = document.documentElement.dataset.theme === "light" ? "light" : "dark";
-    setTheme(current);
   }, []);
 
   useEffect(() => {
@@ -204,9 +195,6 @@ export function HomeHub() {
     <div className="night relative min-h-screen">
       <div className="night-sky" aria-hidden="true">
         <span className="lamp" />
-        <span className="mote mote-a" />
-        <span className="mote mote-b" />
-        <span className="mote mote-c" />
       </div>
       {mailOpen ? (
         <div
@@ -280,19 +268,7 @@ export function HomeHub() {
                 </option>
               ))}
             </select>
-            <button
-              type="button"
-              onClick={() => {
-                const next = theme === "dark" ? "light" : "dark";
-                setTheme(next);
-                applyTheme(next);
-              }}
-              aria-label={theme === "dark" ? t.themeLight : t.themeDark}
-              onPointerEnter={armGlow}
-              className="opt inline-flex size-11 items-center justify-center rounded-lg border border-line bg-surface text-fg"
-            >
-              {theme === "dark" ? <Sun className="size-5" /> : <Moon className="size-5" />}
-            </button>
+            <ThemeMenu labels={{ dark: t.themeDark, light: t.themeLight, blue: t.themeBlue }} />
           </div>
         </div>
       </header>

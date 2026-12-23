@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { Moon, Sun } from "lucide-react";
 import { LegalNav } from "@/components/legal-nav";
+import { ThemeMenu } from "@/components/theme-menu";
 import { copy, detectLang, isLang, languageOptions, RTL, type Lang } from "@/lib/messages";
 import type { TosDoc } from "@/lib/tos-copy";
 
@@ -8,13 +8,6 @@ function applyLang(next: Lang) {
   document.documentElement.lang = next;
   document.documentElement.dir = RTL.has(next) ? "rtl" : "ltr";
   localStorage.setItem("consolecheat-lang", next);
-}
-
-function applyTheme(next: "light" | "dark") {
-  document.documentElement.dataset.theme = next;
-  localStorage.setItem("consolecheat-theme", next);
-  const meta = document.querySelector('meta[name="theme-color"]');
-  meta?.setAttribute("content", next === "light" ? "#f4f1eb" : "#07090e");
 }
 
 function Mark() {
@@ -39,15 +32,12 @@ function MailText({ text }: { text: string }) {
 
 export function LegalPage({ docs }: { docs: Record<Lang, TosDoc> }) {
   const [lang, setLang] = useState<Lang>("de");
-  const [theme, setTheme] = useState<"light" | "dark">("dark");
 
   useEffect(() => {
     const stored = localStorage.getItem("consolecheat-lang");
     const next = isLang(stored) ? stored : detectLang(navigator.languages);
     setLang(next);
     applyLang(next);
-    const current = document.documentElement.dataset.theme === "light" ? "light" : "dark";
-    setTheme(current);
   }, []);
 
   const t = copy[lang];
@@ -88,18 +78,7 @@ export function LegalPage({ docs }: { docs: Record<Lang, TosDoc> }) {
                 </option>
               ))}
             </select>
-            <button
-              type="button"
-              onClick={() => {
-                const next = theme === "dark" ? "light" : "dark";
-                setTheme(next);
-                applyTheme(next);
-              }}
-              aria-label={theme === "dark" ? t.themeLight : t.themeDark}
-              className="inline-flex size-11 items-center justify-center rounded-lg border border-line bg-surface text-fg"
-            >
-              {theme === "dark" ? <Sun className="size-5" /> : <Moon className="size-5" />}
-            </button>
+            <ThemeMenu labels={{ dark: t.themeDark, light: t.themeLight, blue: t.themeBlue }} />
           </div>
         </div>
       </header>
