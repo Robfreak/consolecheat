@@ -288,14 +288,16 @@ export function HomeHub() {
                   ["live", t.filterLive],
                   ["soon", t.filterSoon],
                 ] as const
-              ).map(([id, label]) => (
+              ).map(([id, label], index) => (
                 <button
                   key={id}
                   type="button"
                   aria-pressed={filter === id}
                   onClick={() => setFilter(id)}
                   className={
-                    "h-10 rounded-lg px-4 text-sm font-medium " +
+                    "opt opt-" +
+                    (index + 1) +
+                    " h-10 rounded-lg px-4 text-sm font-medium " +
                     (filter === id ? "bg-accent text-accent-fg" : "text-fg")
                   }
                 >
@@ -312,7 +314,7 @@ export function HomeHub() {
           )}
 
           <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {visible.map((tool) => {
+            {visible.map((tool, index) => {
               const Icon = toolIcon[tool.id];
               const on = active?.id === tool.id;
               return (
@@ -321,7 +323,7 @@ export function HomeHub() {
                     type="button"
                     onClick={() => setSelected(tool.id)}
                     aria-pressed={on}
-                    className="tool-card panel flex h-full w-full flex-col items-start gap-3 rounded-xl p-4 text-left"
+                    className={"tool-card opt opt-" + ((index % 10) + 4) + " panel flex h-full w-full flex-col items-start gap-3 rounded-xl p-4 text-left"}
                   >
                     <span className="flex w-full items-center justify-between gap-3">
                       <span className="inline-flex size-11 items-center justify-center rounded-lg bg-raised text-steel">
@@ -423,8 +425,8 @@ function ToolDetail({ lang, id, status }: { lang: Lang; id: ToolId; status: Tool
         </div>
         {id === "avatar" ? (
           <ul className="grid w-full gap-2 sm:grid-cols-3 lg:max-w-md lg:grid-cols-1">
-            {[t.regions, t.freeRun, t.priceFirst].map((item) => (
-              <li key={item} className="rounded-lg bg-raised px-3 py-3 text-sm leading-snug text-fg">
+            {[t.regions, t.freeRun, t.priceFirst].map((item, index) => (
+              <li key={item} className={"opt opt-" + (index + 8) + " rounded-lg bg-raised px-3 py-3 text-sm leading-snug text-fg"}>
                 {item}
               </li>
             ))}

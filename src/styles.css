@@ -10,12 +10,12 @@
   --color-muted: #a7b0c0;
   --color-subtle: #7c8696;
   --color-line: #2a3344;
-  --color-accent: #0070d1;
+  --color-accent: #2eb6ff;
   --color-accent-fg: #ffffff;
   --color-ok: #8fceab;
   --color-warn: #d2b48a;
   --color-bad: #e09898;
-  --color-steel: #7eb6ff;
+  --color-steel: #8ad7ff;
   --radius-lg: 0.75rem;
   --radius-xl: 1.25rem;
 }
@@ -35,12 +35,12 @@
     --color-muted: #4a453e;
     --color-subtle: #746c62;
     --color-line: #e3dbd0;
-    --color-accent: #0070d1;
+    --color-accent: #0090e6;
     --color-accent-fg: #ffffff;
     --color-ok: #1d6b43;
     --color-warn: #8a5b16;
     --color-bad: #a33b3b;
-    --color-steel: #2c4d73;
+    --color-steel: #14608f;
     color-scheme: light;
   }
 
@@ -51,8 +51,8 @@
     background-color: var(--color-bg);
     color: var(--color-fg);
     background-image:
-      radial-gradient(1100px 520px at 8% -18%, color-mix(in srgb, var(--color-accent) 48%, transparent), transparent 60%),
-      radial-gradient(720px 420px at 100% -8%, color-mix(in srgb, var(--color-steel) 22%, transparent), transparent 56%),
+      radial-gradient(1100px 520px at 8% -18%, color-mix(in srgb, var(--color-accent) 34%, transparent), transparent 62%),
+      radial-gradient(720px 420px at 100% -8%, color-mix(in srgb, var(--color-steel) 16%, transparent), transparent 58%),
       linear-gradient(180deg, transparent, color-mix(in srgb, var(--color-bg) 30%, #000) 100%);
     background-attachment: fixed;
   }
@@ -84,14 +84,53 @@
 
   .tool-card {
     transition:
-      transform 160ms ease,
-      border-color 160ms ease,
-      box-shadow 160ms ease;
+      transform 180ms ease,
+      border-color 180ms ease,
+      box-shadow 180ms ease;
+    box-shadow:
+      0 0 0 1px color-mix(in srgb, var(--color-accent) 16%, transparent),
+      0 18px 36px -30px color-mix(in srgb, var(--color-accent) 70%, transparent);
   }
 
   .tool-card:hover {
     transform: translateY(-2px);
-    border-color: color-mix(in srgb, var(--color-steel) 50%, var(--color-line));
+    border-color: color-mix(in srgb, var(--color-accent) 55%, var(--color-line));
+  }
+
+  .opt {
+    position: relative;
+  }
+
+  .opt::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  .opt:hover::after,
+  .opt:focus-visible::after {
+    animation-name: var(--glow);
+    animation-duration: 780ms;
+    animation-timing-function: ease;
+  }
+
+  .opt-1 { --glow: glow-bloom; }
+  .opt-2 { --glow: glow-sweep; }
+  .opt-3 { --glow: glow-ring; }
+  .opt-4 { --glow: glow-spark; }
+  .opt-5 { --glow: glow-twin; }
+  .opt-6 { --glow: glow-jewel; }
+  .opt-7 { --glow: glow-rise; }
+  .opt-8 { --glow: glow-trace; }
+  .opt-9 { --glow: glow-heart; }
+  .opt-10 { --glow: glow-dust; }
+
+  .display-title {
+    line-height: 1.05;
+    text-shadow: 0 0 28px color-mix(in srgb, var(--color-accent) 28%, transparent);
   }
 
   .tool-card[aria-pressed="true"] {
@@ -131,10 +170,70 @@
   .eyebrow {
     letter-spacing: 0.18em;
   }
+}
 
-  .display-title {
-    line-height: 1.05;
-  }
+@keyframes glow-bloom {
+  0% { opacity: 0; box-shadow: inset 0 0 0 transparent; }
+  40% { opacity: 1; box-shadow: inset 0 0 28px color-mix(in srgb, var(--color-accent) 55%, transparent), 0 0 24px color-mix(in srgb, var(--color-accent) 45%, transparent); }
+  100% { opacity: 0; }
+}
+
+@keyframes glow-sweep {
+  0% { opacity: 0; background: linear-gradient(100deg, transparent 0%, color-mix(in srgb, var(--color-accent) 0%, transparent) 40%, transparent 70%); background-size: 220% 100%; background-position: 120% 0; }
+  20% { opacity: 1; }
+  100% { opacity: 0; background-position: -40% 0; }
+}
+
+@keyframes glow-ring {
+  0% { opacity: 0; box-shadow: inset 0 0 0 0 transparent; }
+  35% { opacity: 1; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--color-accent) 80%, white); }
+  100% { opacity: 0; box-shadow: inset 0 0 0 10px transparent; }
+}
+
+@keyframes glow-spark {
+  0% { opacity: 0; background: radial-gradient(circle at 18% 22%, white 0 2px, color-mix(in srgb, var(--color-accent) 70%, white) 3px, transparent 18px); }
+  30% { opacity: 1; }
+  100% { opacity: 0; background: radial-gradient(circle at 18% 22%, transparent 0 40px); }
+}
+
+@keyframes glow-twin {
+  0%, 100% { opacity: 0; }
+  18%, 62% { opacity: 1; box-shadow: inset 0 0 18px color-mix(in srgb, var(--color-accent) 50%, transparent); }
+  36%, 78% { opacity: 0.15; }
+}
+
+@keyframes glow-jewel {
+  0% { opacity: 0; }
+  30% { opacity: 1; background:
+    radial-gradient(circle at 0 0, color-mix(in srgb, var(--color-accent) 70%, white), transparent 28%),
+    radial-gradient(circle at 100% 100%, color-mix(in srgb, var(--color-accent) 55%, white), transparent 32%); }
+  100% { opacity: 0; }
+}
+
+@keyframes glow-rise {
+  0% { opacity: 0; background: linear-gradient(to top, color-mix(in srgb, var(--color-accent) 45%, transparent), transparent 30%); }
+  40% { opacity: 1; background: linear-gradient(to top, color-mix(in srgb, var(--color-accent) 40%, transparent), transparent 70%); }
+  100% { opacity: 0; }
+}
+
+@keyframes glow-trace {
+  0% { opacity: 0; box-shadow: inset 0 2px 0 transparent; }
+  25% { opacity: 1; box-shadow: inset 0 2px 0 color-mix(in srgb, var(--color-accent) 90%, white); }
+  100% { opacity: 0; box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--color-accent) 40%, transparent); }
+}
+
+@keyframes glow-heart {
+  0%, 100% { opacity: 0; transform: scale(0.98); }
+  45% { opacity: 1; transform: scale(1); box-shadow: inset 0 0 22px color-mix(in srgb, var(--color-accent) 48%, transparent), 0 0 18px color-mix(in srgb, var(--color-accent) 35%, transparent); }
+}
+
+@keyframes glow-dust {
+  0% { opacity: 0; }
+  28% { opacity: 1; background:
+    radial-gradient(circle at 22% 30%, white 0 1.5px, transparent 7px),
+    radial-gradient(circle at 70% 40%, color-mix(in srgb, var(--color-accent) 80%, white) 0 1.5px, transparent 8px),
+    radial-gradient(circle at 48% 72%, white 0 1px, transparent 6px); }
+  100% { opacity: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
