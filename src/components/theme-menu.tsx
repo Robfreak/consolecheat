@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useRouterState } from "@tanstack/react-router";
 import { BlueCat } from "@/components/blue-cat";
 import { applyTheme, isTheme, type Theme } from "@/lib/theme";
 
@@ -36,6 +37,9 @@ export function ThemeMenu({ labels }: { labels: Record<Theme, string> }) {
   const [theme, setTheme] = useState<Theme>("dark");
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
+  const onImpressum = useRouterState({
+    select: (state) => /\/impressum\/?$/.test(state.location.pathname),
+  });
 
   useEffect(() => {
     const current = document.documentElement.dataset.theme;
@@ -98,7 +102,7 @@ export function ThemeMenu({ labels }: { labels: Record<Theme, string> }) {
         </div>
       ) : null}
       <BlueIdle on={theme === "blue"} />
-      <BlueCat active={theme === "blue"} />
+      <BlueCat active={theme === "blue" && onImpressum} />
     </div>
   );
 }
