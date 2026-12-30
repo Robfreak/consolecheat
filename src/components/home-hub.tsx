@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ArrowUpRight, Mail } from "lucide-react";
+import { ArrowUpRight, BadgePercent, Gift, Mail, Save, Search, UserRound } from "lucide-react";
 import { AVATAR_URL, FREE_URL, normalizeMailbox, TITLE_URL, tools, type ToolId, type ToolStatus } from "@/lib/hub-copy";
 import { LegalNav } from "@/components/legal-nav";
 import { ThemeMenu } from "@/components/theme-menu";
@@ -30,6 +30,14 @@ function armGlow(event: { currentTarget: HTMLElement }) {
   void el.offsetWidth;
   el.classList.add("lit");
 }
+
+const toolIcon = {
+  avatar: UserRound,
+  titles: Search,
+  free: Gift,
+  saves: Save,
+  pricing: BadgePercent,
+} as const;
 
 const toolArt = {
   avatar: "/tools/avatar.png",
@@ -323,9 +331,15 @@ export function HomeHub() {
             <p className="panel mt-4 rounded-xl px-5 py-8 text-muted">{t.empty}</p>
           )}
 
-          <ul className="mt-4 grid gap-3 lg:grid-cols-2">
+          <ul className="tool-grid mt-4 grid gap-3">
             {visible.map((tool) => {
+              const Icon = toolIcon[tool.id];
               const on = active?.id === tool.id;
+              const name = toolName(lang, tool.id);
+              const body = toolBody(lang, tool.id);
+              const pill = () => (
+                <StatusPill status={tool.status} label={tool.status === "live" ? t.live : t.soon} />
+              );
               return (
                 <li key={tool.id}>
                   <button
@@ -333,15 +347,27 @@ export function HomeHub() {
                     onClick={() => setSelected(tool.id)}
                     onPointerEnter={armGlow}
                     aria-pressed={on}
-                    className="tool-card opt panel flex h-full w-full items-center gap-4 rounded-xl p-3 text-left sm:p-4"
+                    className="tool-card opt panel flex h-full w-full rounded-xl p-4 text-left"
                   >
-                    <img src={toolArt[tool.id]} alt="" className="tool-art" draggable={false} />
-                    <span className="flex min-w-0 flex-1 flex-col items-start gap-1.5">
-                      <span className="flex w-full items-start justify-between gap-2">
-                        <span className="font-display text-lg font-semibold tracking-tight">{toolName(lang, tool.id)}</span>
-                        <StatusPill status={tool.status} label={tool.status === "live" ? t.live : t.soon} />
+                    <span className="plain-tool flex w-full flex-col items-start gap-3">
+                      <span className="flex w-full items-center justify-between gap-3">
+                        <span className="inline-flex size-11 items-center justify-center rounded-lg bg-raised text-steel">
+                          <Icon className="size-5" />
+                        </span>
+                        {pill()}
                       </span>
-                      <span className="text-sm leading-snug text-muted">{toolBody(lang, tool.id)}</span>
+                      <span className="font-display text-lg font-semibold tracking-tight">{name}</span>
+                      <span className="text-sm leading-snug text-muted">{body}</span>
+                    </span>
+                    <span className="blue-tool w-full items-center gap-4">
+                      <img src={toolArt[tool.id]} alt="" className="tool-art" draggable={false} />
+                      <span className="flex min-w-0 flex-1 flex-col items-start gap-1.5">
+                        <span className="flex w-full items-start justify-between gap-2">
+                          <span className="font-display text-lg font-semibold tracking-tight">{name}</span>
+                          {pill()}
+                        </span>
+                        <span className="text-sm leading-snug text-muted">{body}</span>
+                      </span>
                     </span>
                   </button>
                 </li>
@@ -404,32 +430,49 @@ function StatusPill({ status, label }: { status: ToolStatus; label: string }) {
 
 function ToolDetail({ lang, id, status }: { lang: Lang; id: ToolId; status: ToolStatus }) {
   const t = copy[lang];
+  const Icon = toolIcon[id];
+  const pill = () => <StatusPill status={status} label={status === "live" ? t.live : t.soon} />;
+  const action = () =>
+    status === "live" ? (
+      <a
+        href={toolUrl(id)}
+        onPointerEnter={armGlow}
+        className="cta opt mt-5 inline-flex h-11 items-center gap-2 rounded-lg bg-accent px-4 font-medium text-accent-fg"
+      >
+        {openLabel(lang, id)}
+        <ArrowUpRight className="size-4" />
+      </a>
+    ) : (
+      <p className="mt-5 text-sm text-subtle">
+        {t.notYet}{" "}
+        <a href={AVATAR_URL} className="text-steel underline-offset-4 hover:underline">
+          {t.useAvatar}
+        </a>
+      </p>
+    );
   return (
     <article className="panel mt-4 rounded-xl p-5 sm:p-6">
       <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
-        <div className="flex min-w-0 flex-1 items-start gap-4 sm:gap-6">
-          <img src={toolArt[id]} alt="" className="tool-art tool-art-lg" draggable={false} />
-          <div className="min-w-0">
-            <StatusPill status={status} label={status === "live" ? t.live : t.soon} />
-            <h3 className="mt-3 font-display text-2xl font-semibold tracking-tight">{toolName(lang, id)}</h3>
+        <div className="min-w-0 flex-1">
+          <div className="plain-tool max-w-2xl">
+            <div className="flex items-center gap-3">
+              <span className="inline-flex size-11 items-center justify-center rounded-lg bg-raised text-steel">
+                <Icon className="size-5" />
+              </span>
+              {pill()}
+            </div>
+            <h3 className="mt-4 font-display text-2xl font-semibold tracking-tight">{toolName(lang, id)}</h3>
             <p className="mt-2 leading-relaxed text-muted">{toolBody(lang, id)}</p>
-          {status === "live" ? (
-            <a
-              href={toolUrl(id)}
-              onPointerEnter={armGlow}
-              className="cta opt mt-5 inline-flex h-11 items-center gap-2 rounded-lg bg-accent px-4 font-medium text-accent-fg"
-            >
-              {openLabel(lang, id)}
-              <ArrowUpRight className="size-4" />
-            </a>
-          ) : (
-            <p className="mt-5 text-sm text-subtle">
-              {t.notYet}{" "}
-              <a href={AVATAR_URL} className="text-steel underline-offset-4 hover:underline">
-                {t.useAvatar}
-              </a>
-            </p>
-          )}
+            {action()}
+          </div>
+          <div className="blue-tool items-start gap-4 sm:gap-6">
+            <img src={toolArt[id]} alt="" className="tool-art tool-art-lg" draggable={false} />
+            <div className="min-w-0">
+              {pill()}
+              <h3 className="mt-3 font-display text-2xl font-semibold tracking-tight">{toolName(lang, id)}</h3>
+              <p className="mt-2 leading-relaxed text-muted">{toolBody(lang, id)}</p>
+              {action()}
+            </div>
           </div>
         </div>
         {id === "avatar" ? (

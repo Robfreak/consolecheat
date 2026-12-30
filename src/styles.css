@@ -1030,6 +1030,22 @@ html[data-theme="blue"] .night-sky::after {
   50% { transform: translateY(1px); }
 }
 
+.blue-tool { display: none; }
+
+html[data-theme="blue"] .plain-tool { display: none; }
+html[data-theme="blue"] .blue-tool { display: flex; }
+
+.tool-grid { grid-template-columns: minmax(0, 1fr); }
+
+@media (min-width: 640px) {
+  .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) {
+  .tool-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  html[data-theme="blue"] .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 .tool-art {
   width: 7.5rem;
   height: 7.5rem;
