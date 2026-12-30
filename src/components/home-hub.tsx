@@ -323,7 +323,7 @@ export function HomeHub() {
             <p className="panel mt-4 rounded-xl px-5 py-8 text-muted">{t.empty}</p>
           )}
 
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-4 grid gap-3 lg:grid-cols-2">
             {visible.map((tool) => {
               const on = active?.id === tool.id;
               return (
@@ -333,14 +333,16 @@ export function HomeHub() {
                     onClick={() => setSelected(tool.id)}
                     onPointerEnter={armGlow}
                     aria-pressed={on}
-                    className="tool-card opt panel flex h-full w-full flex-col items-start gap-3 rounded-xl p-4 text-left"
+                    className="tool-card opt panel flex h-full w-full items-center gap-4 rounded-xl p-3 text-left sm:p-4"
                   >
-                    <span className="flex w-full items-start justify-between gap-3">
-                      <img src={toolArt[tool.id]} alt="" className="tool-art" draggable={false} />
-                      <StatusPill status={tool.status} label={tool.status === "live" ? t.live : t.soon} />
+                    <img src={toolArt[tool.id]} alt="" className="tool-art" draggable={false} />
+                    <span className="flex min-w-0 flex-1 flex-col items-start gap-1.5">
+                      <span className="flex w-full items-start justify-between gap-2">
+                        <span className="font-display text-lg font-semibold tracking-tight">{toolName(lang, tool.id)}</span>
+                        <StatusPill status={tool.status} label={tool.status === "live" ? t.live : t.soon} />
+                      </span>
+                      <span className="text-sm leading-snug text-muted">{toolBody(lang, tool.id)}</span>
                     </span>
-                    <span className="font-display text-lg font-semibold tracking-tight">{toolName(lang, tool.id)}</span>
-                    <span className="text-sm leading-snug text-muted">{toolBody(lang, tool.id)}</span>
                   </button>
                 </li>
               );
@@ -405,13 +407,12 @@ function ToolDetail({ lang, id, status }: { lang: Lang; id: ToolId; status: Tool
   return (
     <article className="panel mt-4 rounded-xl p-5 sm:p-6">
       <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
-        <div className="max-w-2xl">
-          <div className="flex items-start gap-3">
-            <img src={toolArt[id]} alt="" className="tool-art" draggable={false} />
+        <div className="flex min-w-0 flex-1 items-start gap-4 sm:gap-6">
+          <img src={toolArt[id]} alt="" className="tool-art tool-art-lg" draggable={false} />
+          <div className="min-w-0">
             <StatusPill status={status} label={status === "live" ? t.live : t.soon} />
-          </div>
-          <h3 className="mt-4 font-display text-2xl font-semibold tracking-tight">{toolName(lang, id)}</h3>
-          <p className="mt-2 leading-relaxed text-muted">{toolBody(lang, id)}</p>
+            <h3 className="mt-3 font-display text-2xl font-semibold tracking-tight">{toolName(lang, id)}</h3>
+            <p className="mt-2 leading-relaxed text-muted">{toolBody(lang, id)}</p>
           {status === "live" ? (
             <a
               href={toolUrl(id)}
@@ -429,6 +430,7 @@ function ToolDetail({ lang, id, status }: { lang: Lang; id: ToolId; status: Tool
               </a>
             </p>
           )}
+          </div>
         </div>
         {id === "avatar" ? (
           <ul className="grid w-full gap-2 sm:grid-cols-3 lg:max-w-md lg:grid-cols-1">

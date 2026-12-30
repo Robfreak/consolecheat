@@ -1031,8 +1031,26 @@ html[data-theme="blue"] .night-sky::after {
 }
 
 .tool-art {
-  width: 7.25rem;
-  height: 7.25rem;
+  width: 7.5rem;
+  height: 7.5rem;
+  flex: none;
   object-fit: contain;
   background: none;
+}
+
+.tool-art-lg {
+  width: 9.5rem;
+  height: 9.5rem;
+}
+
+@media (min-width: 640px) {
+  .tool-art {
+    width: 11rem;
+    height: 11rem;
+  }
+
+  .tool-art-lg {
+    width: 16rem;
+    height: 16rem;
+  }
 }
