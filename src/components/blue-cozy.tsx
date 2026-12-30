@@ -5,6 +5,7 @@ const BLOCK = "swimsuit,bikini,underwear,lingerie,nude,thighs,gun,rifle,weapon,b
 type Item = {
   image?: { compressed?: { url?: string }; original?: { url?: string } };
   rating?: string;
+  colors?: { main?: string; palette?: string[] };
 };
 
 function useBlue() {
@@ -134,22 +135,55 @@ function cutout(url: string) {
 
 async function loadCutouts() {
   const session = Math.random().toString(36).slice(2, 10);
-  const response = await fetch(
-    `https://api.nekosia.cat/api/v1/images/white-background?count=8&rating=safe&hideAI=true&blacklistedTags=${BLOCK}&session=${session}`,
+  const feeds = ["white-background", "simple-background"];
+  const batches = await Promise.all(
+    feeds.map(async (feed) => {
+      const response = await fetch(
+        `https://api.nekosia.cat/api/v1/images/${feed}?count=12&rating=safe&hideAI=true&blacklistedTags=${BLOCK}&session=${session}`,
+      );
+      if (!response.ok) return [] as Item[];
+      const data = await response.json();
+      return (Array.isArray(data.images) ? data.images : data.image ? [data] : []) as Item[];
+    }),
   );
-  if (!response.ok) return [];
-  const data = await response.json();
-  const items: Item[] = Array.isArray(data.images) ? data.images : data.image ? [data] : [];
+  const ranked = batches
+    .flat()
+    .filter((item) => !item.rating || item.rating === "safe")
+    .map((item) => ({ item, score: blueScore(item) }))
+    .filter((row) => row.score > 0)
+    .sort((a, b) => b.score - a.score);
   const ready: string[] = [];
-  for (const item of items) {
+  for (const row of ranked) {
     if (ready.length >= 2) break;
-    if (item.rating && item.rating !== "safe") continue;
-    const url = item.image?.compressed?.url || item.image?.original?.url;
+    const url = row.item.image?.compressed?.url || row.item.image?.original?.url;
     if (!url) continue;
     const png = await cutout(url);
     if (png) ready.push(png);
   }
   return ready;
+}
+
+function blueScore(item: Item) {
+  const main = item.colors?.main;
+  const palette = [main, ...(item.colors?.palette ?? [])].filter((hex): hex is string => Boolean(hex)).slice(0, 9);
+  if (!main || palette.length === 0) return -1;
+  const kinds = palette.map(tone);
+  const cool = kinds.filter((kind) => kind === "cool").length;
+  const warm = kinds.filter((kind) => kind === "warm").length;
+  if (tone(main) === "warm" || warm > cool) return -1;
+  if (tone(main) !== "cool" && cool < 4) return -1;
+  return cool * 3 + (tone(main) === "cool" ? 6 : 0) - warm;
+}
+
+function tone(hex: string) {
+  const h = hex.replace("#", "");
+  if (h.length !== 6) return "other";
+  const r = Number.parseInt(h.slice(0, 2), 16);
+  const g = Number.parseInt(h.slice(2, 4), 16);
+  const b = Number.parseInt(h.slice(4, 6), 16);
+  if (b >= r + 18 && b >= g - 6 && b > 80) return "cool";
+  if (r > b + 28 && r >= g - 10 && r > 120) return "warm";
+  return "other";
 }
 
 export function BlueCozy() {

@@ -1049,21 +1049,21 @@ html[data-theme="blue"] .cozy {
 
 html[data-theme="blue"] .cozy img {
   width: auto;
-  height: 220px;
-  max-width: 46%;
+  height: 148px;
+  max-width: 42%;
   object-fit: contain;
   background: none;
-  filter: drop-shadow(0 16px 14px rgba(3, 10, 18, 0.45));
-  animation: cozy-float 7.5s ease-in-out infinite;
+  filter: drop-shadow(0 10px 10px rgba(3, 12, 22, 0.35)) drop-shadow(0 0 14px rgba(92, 239, 255, 0.22));
+  animation: cozy-float 8s ease-in-out infinite;
 }
 
 html[data-theme="blue"] .cozy img:nth-child(2) {
-  height: 180px;
-  animation-delay: -3s;
+  height: 124px;
+  animation-delay: -3.2s;
 }
 
 @keyframes cozy-float {
-  50% { transform: translateY(-7px); }
+  50% { transform: translateY(-4px); }
 }
 
 @media (min-width: 1080px) {
@@ -1072,19 +1072,20 @@ html[data-theme="blue"] .cozy img:nth-child(2) {
     top: 0;
     right: 0;
     bottom: 0;
-    width: min(30rem, 44%);
+    width: min(22rem, 38%);
     margin: 0;
-    align-items: center;
+    align-items: flex-end;
     justify-content: flex-end;
+    padding-bottom: 0.5rem;
   }
 
   html[data-theme="blue"] .cozy img {
-    height: min(30rem, 78%);
-    max-width: 62%;
+    height: 15.5rem;
+    max-width: 54%;
   }
 
   html[data-theme="blue"] .cozy img:nth-child(2) {
-    height: min(23rem, 62%);
-    margin-left: -3.5rem;
+    height: 12.5rem;
+    margin-left: -1.1rem;
   }
 }
