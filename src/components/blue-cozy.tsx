@@ -22,11 +22,11 @@ function useBlue() {
 }
 
 function cutout(url: string) {
-  return new Promise<string | null>((resolve) => {
+  return new Promise<{ url: string; score: number } | null>((resolve) => {
     const img = new Image();
     img.crossOrigin = "anonymous";
     img.onload = () => {
-      const scale = Math.min(1, 720 / img.height, 520 / img.width);
+      const scale = Math.min(1, 480 / img.height, 360 / img.width);
       const w = Math.max(1, Math.round(img.width * scale));
       const h = Math.max(1, Math.round(img.height * scale));
       const canvas = document.createElement("canvas");
@@ -119,6 +119,8 @@ function cutout(url: string) {
       }
       const ratio = opaque / (w * h);
       if (ratio < 0.08 || ratio > 0.82 || maxX <= minX || maxY <= minY) return resolve(null);
+      const score = coolShare(d);
+      if (score < 0.22) return resolve(null);
       ctx.putImageData(frame, 0, 0);
       const out = document.createElement("canvas");
       const tw = maxX - minX + 1;
@@ -126,7 +128,7 @@ function cutout(url: string) {
       out.width = tw;
       out.height = th;
       out.getContext("2d")?.drawImage(canvas, minX, minY, tw, th, 0, 0, tw, th);
-      resolve(out.toDataURL("image/png"));
+      resolve({ url: out.toDataURL("image/png"), score });
     };
     img.onerror = () => resolve(null);
     img.src = url;
@@ -135,32 +137,72 @@ function cutout(url: string) {
 
 async function loadCutouts() {
   const session = Math.random().toString(36).slice(2, 10);
+  const [nekosia, extra] = await Promise.all([nekosiaUrls(session), nekosBestUrls()]);
+  const ranked = [...nekosia, ...extra];
+  const ready: { url: string; score: number }[] = [];
+  for (const url of ranked) {
+    if (ready.length >= 4) break;
+    const png = await cutout(url);
+    if (png) ready.push(png);
+  }
+  return ready
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 2)
+    .map((shot) => shot.url);
+}
+
+async function nekosiaUrls(session: string) {
   const feeds = ["white-background", "simple-background"];
   const batches = await Promise.all(
     feeds.map(async (feed) => {
       const response = await fetch(
-        `https://api.nekosia.cat/api/v1/images/${feed}?count=12&rating=safe&hideAI=true&blacklistedTags=${BLOCK}&session=${session}`,
+        `https://api.nekosia.cat/api/v1/images/${feed}?count=8&rating=safe&hideAI=true&blacklistedTags=${BLOCK}&session=${session}`,
       );
       if (!response.ok) return [] as Item[];
       const data = await response.json();
       return (Array.isArray(data.images) ? data.images : data.image ? [data] : []) as Item[];
     }),
   );
-  const ranked = batches
+  return batches
     .flat()
     .filter((item) => !item.rating || item.rating === "safe")
     .map((item) => ({ item, score: blueScore(item) }))
     .filter((row) => row.score > 0)
-    .sort((a, b) => b.score - a.score);
-  const ready: string[] = [];
-  for (const row of ranked) {
-    if (ready.length >= 2) break;
-    const url = row.item.image?.compressed?.url || row.item.image?.original?.url;
-    if (!url) continue;
-    const png = await cutout(url);
-    if (png) ready.push(png);
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 3)
+    .map((row) => row.item.image?.compressed?.url || row.item.image?.original?.url)
+    .filter((url): url is string => Boolean(url));
+}
+
+async function nekosBestUrls() {
+  const lists = await Promise.all(
+    ["neko", "kitsune"].map(async (category) => {
+      const response = await fetch(`https://nekos.best/api/v2/${category}?amount=3`);
+      if (!response.ok) return [] as string[];
+      const data = await response.json();
+      const results = Array.isArray(data.results) ? data.results : [];
+      return results.map((row: { url?: string }) => row.url).filter((url: unknown): url is string => typeof url === "string");
+    }),
+  );
+  return lists.flat().slice(0, 4);
+}
+
+function coolShare(d: Uint8ClampedArray) {
+  let cool = 0;
+  let warm = 0;
+  let counted = 0;
+  for (let i = 0; i < d.length; i += 16) {
+    if ((d[i + 3] ?? 0) < 48) continue;
+    const r = d[i] ?? 0;
+    const g = d[i + 1] ?? 0;
+    const b = d[i + 2] ?? 0;
+    if (r > 168 && g > 120 && b > 96 && r >= g - 8 && r - b < 96) continue;
+    counted += 1;
+    if (b >= r + 12 && b >= g - 8 && b > 72) cool += 1;
+    else if (r > b + 20 && r > 120) warm += 1;
   }
-  return ready;
+  if (counted < 24 || warm > cool) return -1;
+  return cool / counted;
 }
 
 function blueScore(item: Item) {

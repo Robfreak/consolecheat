@@ -197,6 +197,7 @@ export function HomeHub() {
       <div className="night-sky" aria-hidden="true">
         <span className="lamp" />
       </div>
+      <BlueCozy />
       {mailOpen ? (
         <div
           className="fixed inset-0 z-40 flex items-start justify-center overflow-y-auto bg-black/55 px-4 py-16 backdrop-blur-sm sm:py-20"
@@ -288,7 +289,6 @@ export function HomeHub() {
             </div>
             <p className="mt-4 text-sm text-subtle">{t.unofficial}</p>
           </div>
-          <BlueCozy />
         </div>
 
         <section id="tools" className="mt-14 scroll-mt-28">

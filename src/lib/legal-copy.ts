@@ -1460,7 +1460,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Host and fonts", [
         "The site is delivered by the host Vercel. The host sees technical connection data, such as IP address, time, and the page you open. That is used to run and protect the site, not to build a profile. The legal basis is Art. 6(1)(f) GDPR. Vercel may process this data in the United States.",
         "Fonts are loaded from Google (fonts.googleapis.com and fonts.gstatic.com). Your browser then sends its IP address to Google. The legal basis is Art. 6(1)(f) GDPR. Google may process this data in the United States.",
-        "Only in the blue theme, cute pictures are loaded from Nekosia (api.nekosia.cat and cdn.nekosia.cat). The browser sends its IP address there. Nothing from that request is stored here. The legal basis is Art. 6(1)(f) GDPR.",
+        "Only in the blue theme, cute pictures are loaded from Nekosia (api.nekosia.cat and cdn.nekosia.cat, nekos.best). The browser sends its IP address there. Nothing from that request is stored here. The legal basis is Art. 6(1)(f) GDPR.",
       ]],
       ["Recipients", [
         "Recipients are the host, Purelymail if you use webmail, Google for the fonts, and whoever reads the support mail. Data is not sold.",
@@ -1501,7 +1501,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Host und Schriften", [
         "Die Seite wird vom Hoster Vercel ausgeliefert. Der Hoster sieht technische Verbindungsdaten, etwa IP-Adresse, Zeitpunkt und aufgerufene Seite. Das dient dem Betrieb und der Absicherung, nicht einem Profil. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Vercel kann diese Daten in den USA verarbeiten.",
         "Schriften werden von Google geladen (fonts.googleapis.com und fonts.gstatic.com). Dein Browser sendet dabei seine IP-Adresse an Google. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Google kann diese Daten in den USA verarbeiten.",
-        "Nur im blauen Design werden niedliche Bilder von Nekosia geladen (api.nekosia.cat und cdn.nekosia.cat). Der Browser sendet dabei seine IP-Adresse dorthin. Davon wird hier nichts gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.",
+        "Nur im blauen Design werden niedliche Bilder von Nekosia geladen (api.nekosia.cat und cdn.nekosia.cat, nekos.best). Der Browser sendet dabei seine IP-Adresse dorthin. Davon wird hier nichts gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.",
       ]],
       ["Empfänger", [
         "Empfänger sind der Hoster, bei der Webmail Purelymail, bei den Schriften Google und wer die Support-Mail liest. Daten werden nicht verkauft.",
@@ -1542,7 +1542,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Hébergeur et polices", [
         "Le site est délivré par l’hébergeur Vercel. L’hébergeur voit des données de connexion techniques, comme l’adresse IP, l’heure et la page ouverte. Cela sert à faire fonctionner et à protéger le site, pas à constituer un profil. La base est l’art. 6, par. 1, point f, du RGPD. Vercel peut traiter ces données aux États-Unis.",
         "Les polices sont chargées depuis Google (fonts.googleapis.com et fonts.gstatic.com). Ton navigateur envoie alors son adresse IP à Google. La base est l’art. 6, par. 1, point f, du RGPD. Google peut traiter ces données aux États-Unis.",
-        "Dans le thème bleu seulement, des images mignonnes sont chargées depuis Nekosia (api.nekosia.cat et cdn.nekosia.cat). Le navigateur envoie alors son adresse IP là-bas. Rien de cette demande n’est stocké ici. La base est l’art. 6, par. 1, point f, du RGPD.",
+        "Dans le thème bleu seulement, des images mignonnes sont chargées depuis Nekosia (api.nekosia.cat et cdn.nekosia.cat, nekos.best). Le navigateur envoie alors son adresse IP là-bas. Rien de cette demande n’est stocké ici. La base est l’art. 6, par. 1, point f, du RGPD.",
       ]],
       ["Destinataires", [
         "Les destinataires sont l’hébergeur, Purelymail si tu utilises le webmail, Google pour les polices, et la personne qui lit le courrier de support. Les données ne sont pas vendues.",
@@ -1583,7 +1583,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Alojamiento y fuentes", [
         "El sitio lo entrega el alojamiento Vercel. El alojamiento ve datos técnicos de conexión, como la IP, la hora y la página abierta. Sirven para operar y proteger el sitio, no para un perfil. La base es el art. 6, ap. 1, letra f, del RGPD. Vercel puede tratar estos datos en Estados Unidos.",
         "Las fuentes se cargan desde Google (fonts.googleapis.com y fonts.gstatic.com). Tu navegador envía entonces su IP a Google. La base es el art. 6, ap. 1, letra f, del RGPD. Google puede tratar estos datos en Estados Unidos.",
-        "Solo en el tema azul se cargan imágenes bonitas desde Nekosia (api.nekosia.cat y cdn.nekosia.cat). El navegador envía entonces su IP allí. Aquí no se guarda nada de esa petición. La base es el art. 6, ap. 1, letra f, del RGPD.",
+        "Solo en el tema azul se cargan imágenes bonitas desde Nekosia (api.nekosia.cat y cdn.nekosia.cat, nekos.best). El navegador envía entonces su IP allí. Aquí no se guarda nada de esa petición. La base es el art. 6, ap. 1, letra f, del RGPD.",
       ]],
       ["Destinatarios", [
         "Los destinatarios son el alojamiento, Purelymail si usas el webmail, Google para las fuentes y quien lee el correo de soporte. Los datos no se venden.",
@@ -1624,7 +1624,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Alojamento e tipos de letra", [
         "O site é entregue pelo alojamento Vercel. O alojamento vê dados técnicos de ligação, como IP, hora e página aberta. Servem para operar e proteger o site, não para um perfil. A base é o art. 6.º, n.º 1, alínea f, do RGPD. A Vercel pode tratar estes dados nos Estados Unidos.",
         "Os tipos de letra são carregados a partir da Google (fonts.googleapis.com e fonts.gstatic.com). O teu navegador envia então o IP à Google. A base é o art. 6.º, n.º 1, alínea f, do RGPD. A Google pode tratar estes dados nos Estados Unidos.",
-        "Só no tema azul são carregadas imagens fofas da Nekosia (api.nekosia.cat e cdn.nekosia.cat). O navegador envia então o IP para lá. Nada desse pedido fica guardado aqui. A base é o art. 6.º, n.º 1, alínea f, do RGPD.",
+        "Só no tema azul são carregadas imagens fofas da Nekosia (api.nekosia.cat e cdn.nekosia.cat, nekos.best). O navegador envia então o IP para lá. Nada desse pedido fica guardado aqui. A base é o art. 6.º, n.º 1, alínea f, do RGPD.",
       ]],
       ["Destinatários", [
         "Os destinatários são o alojamento, a Purelymail se usas o webmail, a Google para os tipos de letra e quem lê o correio de suporte. Os dados não são vendidos.",
@@ -1665,7 +1665,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Host e caratteri", [
         "Il sito è consegnato dall’host Vercel. L’host vede dati tecnici di connessione, come IP, orario e pagina aperta. Servono a far funzionare e proteggere il sito, non a un profilo. La base è l’art. 6, par. 1, lett. f, del GDPR. Vercel può trattare questi dati negli Stati Uniti.",
         "I caratteri sono caricati da Google (fonts.googleapis.com e fonts.gstatic.com). Il browser invia allora il proprio IP a Google. La base è l’art. 6, par. 1, lett. f, del GDPR. Google può trattare questi dati negli Stati Uniti.",
-        "Solo nel tema blu vengono caricate immagini carine da Nekosia (api.nekosia.cat e cdn.nekosia.cat). Il browser invia allora il proprio IP lì. Nulla di quella richiesta viene salvato qui. La base è l’art. 6, par. 1, lett. f, del GDPR.",
+        "Solo nel tema blu vengono caricate immagini carine da Nekosia (api.nekosia.cat e cdn.nekosia.cat, nekos.best). Il browser invia allora il proprio IP lì. Nulla di quella richiesta viene salvato qui. La base è l’art. 6, par. 1, lett. f, del GDPR.",
       ]],
       ["Destinatari", [
         "I destinatari sono l’host, Purelymail se usi la webmail, Google per i caratteri e chi legge la posta di supporto. I dati non sono venduti.",
@@ -1706,7 +1706,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Host en lettertypen", [
         "De site wordt geleverd door host Vercel. De host ziet technische verbindingsgegevens, zoals IP-adres, tijdstip en geopende pagina. Die dienen om de site te laten werken en te beveiligen, niet voor een profiel. De grondslag is art. 6 lid 1 onder f AVG. Vercel kan deze gegevens in de Verenigde Staten verwerken.",
         "Lettertypen worden geladen van Google (fonts.googleapis.com en fonts.gstatic.com). Je browser stuurt dan zijn IP-adres naar Google. De grondslag is art. 6 lid 1 onder f AVG. Google kan deze gegevens in de Verenigde Staten verwerken.",
-        "Alleen in het blauwe thema worden lieve plaatjes geladen van Nekosia (api.nekosia.cat en cdn.nekosia.cat). De browser stuurt dan zijn IP-adres daarheen. Daarvan wordt hier niets bewaard. De grondslag is art. 6 lid 1 onder f AVG.",
+        "Alleen in het blauwe thema worden lieve plaatjes geladen van Nekosia (api.nekosia.cat en cdn.nekosia.cat, nekos.best). De browser stuurt dan zijn IP-adres daarheen. Daarvan wordt hier niets bewaard. De grondslag is art. 6 lid 1 onder f AVG.",
       ]],
       ["Ontvangers", [
         "Ontvangers zijn de host, Purelymail als je webmail gebruikt, Google voor de lettertypen, en wie de supportmail leest. Gegevens worden niet verkocht.",
@@ -1747,7 +1747,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Host i czcionki", [
         "Stronę dostarcza host Vercel. Host widzi techniczne dane połączenia, takie jak IP, czas i otwarta strona. Służą do działania i ochrony strony, nie do profilu. Podstawą jest art. 6 ust. 1 lit. f RODO. Vercel może przetwarzać te dane w USA.",
         "Czcionki są ładowane z Google (fonts.googleapis.com i fonts.gstatic.com). Przeglądarka wysyła wtedy swoje IP do Google. Podstawą jest art. 6 ust. 1 lit. f RODO. Google może przetwarzać te dane w USA.",
-        "Tylko w niebieskim motywie ładowane są urocze obrazki z Nekosia (api.nekosia.cat i cdn.nekosia.cat). Przeglądarka wysyła wtedy swoje IP tam. Nic z tego żądania nie jest tu zapisywane. Podstawą jest art. 6 ust. 1 lit. f RODO.",
+        "Tylko w niebieskim motywie ładowane są urocze obrazki z Nekosia (api.nekosia.cat i cdn.nekosia.cat, nekos.best). Przeglądarka wysyła wtedy swoje IP tam. Nic z tego żądania nie jest tu zapisywane. Podstawą jest art. 6 ust. 1 lit. f RODO.",
       ]],
       ["Odbiorcy", [
         "Odbiorcami są host, Purelymail przy webmailu, Google przy czcionkach i osoba, która czyta pocztę wsparcia. Danych się nie sprzedaje.",
@@ -1788,7 +1788,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Värd och typsnitt", [
         "Sidan levereras av värden Vercel. Värden ser tekniska anslutningsuppgifter, som IP-adress, tid och öppnad sida. De används för att driva och skydda sidan, inte för en profil. Grunden är art. 6.1 f. Vercel kan behandla uppgifterna i USA.",
         "Typsnitt hämtas från Google (fonts.googleapis.com och fonts.gstatic.com). Webbläsaren skickar då sin IP-adress till Google. Grunden är art. 6.1 f. Google kan behandla uppgifterna i USA.",
-        "Bara i det blå temat hämtas söta bilder från Nekosia (api.nekosia.cat och cdn.nekosia.cat). Webbläsaren skickar då sin IP-adress dit. Ingenting från den förfrågan sparas här. Grunden är art. 6.1 f.",
+        "Bara i det blå temat hämtas söta bilder från Nekosia (api.nekosia.cat och cdn.nekosia.cat, nekos.best). Webbläsaren skickar då sin IP-adress dit. Ingenting från den förfrågan sparas här. Grunden är art. 6.1 f.",
       ]],
       ["Mottagare", [
         "Mottagare är värden, Purelymail om du använder webbmejl, Google för typsnitten och den som läser supportmejlen. Uppgifter säljs inte.",
@@ -1829,7 +1829,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Vært og skrifttyper", [
         "Sitet leveres af værten Vercel. Værten ser tekniske forbindelsesdata, som IP-adresse, tidspunkt og åbnet side. De bruges til at drive og beskytte sitet, ikke til en profil. Grundlaget er art. 6, stk. 1, litra f. Vercel kan behandle disse data i USA.",
         "Skrifttyper hentes fra Google (fonts.googleapis.com og fonts.gstatic.com). Din browser sender så sin IP-adresse til Google. Grundlaget er art. 6, stk. 1, litra f. Google kan behandle disse data i USA.",
-        "Kun i det blå tema hentes søde billeder fra Nekosia (api.nekosia.cat og cdn.nekosia.cat). Browseren sender så sin IP-adresse derhen. Intet fra det kald gemmes her. Grundlaget er art. 6, stk. 1, litra f.",
+        "Kun i det blå tema hentes søde billeder fra Nekosia (api.nekosia.cat og cdn.nekosia.cat, nekos.best). Browseren sender så sin IP-adresse derhen. Intet fra det kald gemmes her. Grundlaget er art. 6, stk. 1, litra f.",
       ]],
       ["Modtagere", [
         "Modtagere er værten, Purelymail hvis du bruger webmail, Google for skrifttyperne, og den der læser supportmailen. Data sælges ikke.",
@@ -1870,7 +1870,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Vert og skrifter", [
         "Nettstedet leveres av verten Vercel. Verten ser tekniske tilkoblingsdata, som IP-adresse, tidspunkt og åpnet side. De brukes til å drive og beskytte nettstedet, ikke til en profil. Grunnlaget er art. 6 nr. 1 bokstav f. Vercel kan behandle disse dataene i USA.",
         "Skrifter lastes fra Google (fonts.googleapis.com og fonts.gstatic.com). Nettleseren sender da IP-adressen sin til Google. Grunnlaget er art. 6 nr. 1 bokstav f. Google kan behandle disse dataene i USA.",
-        "Bare i det blå temaet lastes søte bilder fra Nekosia (api.nekosia.cat og cdn.nekosia.cat). Nettleseren sender da IP-adressen sin dit. Ingenting fra det kallet lagres her. Grunnlaget er art. 6 nr. 1 bokstav f.",
+        "Bare i det blå temaet lastes søte bilder fra Nekosia (api.nekosia.cat og cdn.nekosia.cat, nekos.best). Nettleseren sender da IP-adressen sin dit. Ingenting fra det kallet lagres her. Grunnlaget er art. 6 nr. 1 bokstav f.",
       ]],
       ["Mottakere", [
         "Mottakere er verten, Purelymail hvis du bruker nettpost, Google for skriftene, og den som leser supportposten. Data selges ikke.",
@@ -1911,7 +1911,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Palvelin ja fontit", [
         "Sivuston toimittaa palvelin Vercel. Palvelin näkee teknisiä yhteystietoja, kuten IP-osoitteen, ajan ja avatun sivun. Niitä käytetään sivuston pyörittämiseen ja suojaamiseen, ei profiiliin. Peruste on 6 artiklan 1 kohdan f alakohta. Vercel voi käsitellä näitä tietoja Yhdysvalloissa.",
         "Fontit ladataan Googlelta (fonts.googleapis.com ja fonts.gstatic.com). Selaimesi lähettää silloin IP-osoitteensa Googlelle. Peruste on 6 artiklan 1 kohdan f alakohta. Google voi käsitellä näitä tietoja Yhdysvalloissa.",
-        "Vain sinisessä tilassa ladataan söpöjä kuvia Nekosialta (api.nekosia.cat ja cdn.nekosia.cat). Selain lähettää silloin IP-osoitteensa sinne. Tästä pyynnöstä ei tallenneta tänne mitään. Peruste on 6 artiklan 1 kohdan f alakohta.",
+        "Vain sinisessä tilassa ladataan söpöjä kuvia Nekosialta (api.nekosia.cat ja cdn.nekosia.cat, nekos.best). Selain lähettää silloin IP-osoitteensa sinne. Tästä pyynnöstä ei tallenneta tänne mitään. Peruste on 6 artiklan 1 kohdan f alakohta.",
       ]],
       ["Vastaanottajat", [
         "Vastaanottajia ovat palvelin, Purelymail jos käytät webmailia, Google fonteille ja se, joka lukee tukipostin. Tietoja ei myydä.",
@@ -1952,7 +1952,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Hosting a písma", [
         "Stránku dodává hostitel Vercel. Hostitel vidí technické údaje o spojení, třeba IP, čas a otevřenou stránku. Slouží k provozu a zabezpečení, ne k profilu. Základem je čl. 6 odst. 1 písm. f GDPR. Vercel může tyto údaje zpracovávat v USA.",
         "Písma se načítají od Googlu (fonts.googleapis.com a fonts.gstatic.com). Prohlížeč přitom pošle svou IP Googlu. Základem je čl. 6 odst. 1 písm. f GDPR. Google může tyto údaje zpracovávat v USA.",
-        "Jen v modrém režimu se načítají roztomilé obrázky z Nekosia (api.nekosia.cat a cdn.nekosia.cat). Prohlížeč přitom pošle svou IP tam. Z toho požadavku se tady nic neukládá. Základem je čl. 6 odst. 1 písm. f GDPR.",
+        "Jen v modrém režimu se načítají roztomilé obrázky z Nekosia (api.nekosia.cat a cdn.nekosia.cat, nekos.best). Prohlížeč přitom pošle svou IP tam. Z toho požadavku se tady nic neukládá. Základem je čl. 6 odst. 1 písm. f GDPR.",
       ]],
       ["Příjemci", [
         "Příjemci jsou hostitel, u webmailu Purelymail, u písem Google a ten, kdo čte podporu. Data se neprodávají.",
@@ -1993,7 +1993,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Hosting a písma", [
         "Stránku dodáva hostiteľ Vercel. Hostiteľ vidí technické údaje o spojení, napríklad IP, čas a otvorenú stránku. Slúžia na prevádzku a zabezpečenie, nie na profil. Základom je čl. 6 ods. 1 písm. f GDPR. Vercel môže tieto údaje spracúvať v USA.",
         "Písma sa načítavajú od Googlu (fonts.googleapis.com a fonts.gstatic.com). Prehliadač pritom pošle svoju IP Googlu. Základom je čl. 6 ods. 1 písm. f GDPR. Google môže tieto údaje spracúvať v USA.",
-        "Len v modrom režime sa načítavajú roztomilé obrázky z Nekosia (api.nekosia.cat a cdn.nekosia.cat). Prehliadač pritom pošle svoju IP tam. Z tej požiadavky sa tu nič neukladá. Základom je čl. 6 ods. 1 písm. f GDPR.",
+        "Len v modrom režime sa načítavajú roztomilé obrázky z Nekosia (api.nekosia.cat a cdn.nekosia.cat, nekos.best). Prehliadač pritom pošle svoju IP tam. Z tej požiadavky sa tu nič neukladá. Základom je čl. 6 ods. 1 písm. f GDPR.",
       ]],
       ["Príjemcovia", [
         "Príjemcami sú hostiteľ, pri webmaile Purelymail, pri písmach Google a ten, kto číta podporu. Údaje sa nepredávajú.",
@@ -2034,7 +2034,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Tárhely és betűk", [
         "Az oldalt a Vercel tárhely adja ki. A tárhely technikai kapcsolati adatokat lát, például IP-címet, időpontot és a megnyitott oldalt. Ezek az üzemhez és a védelemhez kellenek, nem profilhoz. A jogalap a 6. cikk (1) f) pontja. A Vercel ezeket az adatokat az Egyesült Államokban is kezelheti.",
         "A betűket a Google tölti (fonts.googleapis.com és fonts.gstatic.com). A böngésződ ekkor elküldi az IP-címét a Google-nak. A jogalap a 6. cikk (1) f) pontja. A Google ezeket az adatokat az Egyesült Államokban is kezelheti.",
-        "Csak a kék témában töltődnek aranyos képek a Nekosiáról (api.nekosia.cat és cdn.nekosia.cat). A böngésző ekkor elküldi az IP-címét oda. Ebből a kérésből itt semmi nem kerül mentésre. A jogalap a 6. cikk (1) f) pontja.",
+        "Csak a kék témában töltődnek aranyos képek a Nekosiáról (api.nekosia.cat és cdn.nekosia.cat, nekos.best). A böngésző ekkor elküldi az IP-címét oda. Ebből a kérésből itt semmi nem kerül mentésre. A jogalap a 6. cikk (1) f) pontja.",
       ]],
       ["Címzettek", [
         "Címzett a tárhely, webmailnél a Purelymail, a betűknél a Google, és aki a támogatási levelet olvassa. Az adatokat nem adjuk el.",
@@ -2075,7 +2075,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Gazdă și fonturi", [
         "Site-ul este livrat de gazda Vercel. Gazda vede date tehnice de conexiune, cum ar fi IP, ora și pagina deschisă. Ele servesc la funcționare și protecție, nu la un profil. Temeiul este art. 6 alin. 1 lit. f. Vercel poate prelucra aceste date în Statele Unite.",
         "Fonturile sunt încărcate de la Google (fonts.googleapis.com și fonts.gstatic.com). Browserul trimite atunci adresa IP către Google. Temeiul este art. 6 alin. 1 lit. f. Google poate prelucra aceste date în Statele Unite.",
-        "Doar în tema albastră se încarcă imagini drăguțe de la Nekosia (api.nekosia.cat și cdn.nekosia.cat). Browserul trimite atunci adresa IP acolo. Nimic din acea cerere nu este păstrat aici. Temeiul este art. 6 alin. 1 lit. f.",
+        "Doar în tema albastră se încarcă imagini drăguțe de la Nekosia (api.nekosia.cat și cdn.nekosia.cat, nekos.best). Browserul trimite atunci adresa IP acolo. Nimic din acea cerere nu este păstrat aici. Temeiul este art. 6 alin. 1 lit. f.",
       ]],
       ["Destinatari", [
         "Destinatarii sunt gazda, Purelymail dacă folosești webmailul, Google pentru fonturi și cine citește poșta de suport. Datele nu sunt vândute.",
@@ -2116,7 +2116,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Хост и шрифтове", [
         "Сайтът се доставя от хоста Vercel. Хостът вижда технически данни за връзката, като IP, час и отворена страница. Те служат за работа и защита, не за профил. Основанието е чл. 6, ал. 1, б. е. Vercel може да обработва тези данни в САЩ.",
         "Шрифтовете се зареждат от Google (fonts.googleapis.com и fonts.gstatic.com). Браузърът тогава праща IP адреса си на Google. Основанието е чл. 6, ал. 1, б. е. Google може да обработва тези данни в САЩ.",
-        "Само в синята тема се зареждат сладки картинки от Nekosia (api.nekosia.cat и cdn.nekosia.cat). Браузърът тогава праща IP адреса си там. От тази заявка тук нищо не се пази. Основанието е чл. 6, ал. 1, б. е.",
+        "Само в синята тема се зареждат сладки картинки от Nekosia (api.nekosia.cat и cdn.nekosia.cat, nekos.best). Браузърът тогава праща IP адреса си там. От тази заявка тук нищо не се пази. Основанието е чл. 6, ал. 1, б. е.",
       ]],
       ["Получатели", [
         "Получатели са хостът, Purelymail при уеб поща, Google за шрифтовете и който чете пощата за поддръжка. Данните не се продават.",
@@ -2157,7 +2157,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Host i fontovi", [
         "Stranicu isporučuje host Vercel. Host vidi tehničke podatke o vezi, poput IP-a, vremena i otvorene stranice. Služe radu i zaštiti, ne profilu. Osnova je čl. 6. st. 1. t. f. Vercel te podatke može obrađivati u SAD-u.",
         "Fontovi se učitavaju s Googlea (fonts.googleapis.com i fonts.gstatic.com). Preglednik tada šalje svoju IP adresu Googleu. Osnova je čl. 6. st. 1. t. f. Google te podatke može obrađivati u SAD-u.",
-        "Samo u plavoj temi učitavaju se slatke slike s Nekosie (api.nekosia.cat i cdn.nekosia.cat). Preglednik tada šalje svoju IP adresu tamo. Od tog zahtjeva se ovdje ništa ne sprema. Osnova je čl. 6. st. 1. t. f.",
+        "Samo u plavoj temi učitavaju se slatke slike s Nekosie (api.nekosia.cat i cdn.nekosia.cat, nekos.best). Preglednik tada šalje svoju IP adresu tamo. Od tog zahtjeva se ovdje ništa ne sprema. Osnova je čl. 6. st. 1. t. f.",
       ]],
       ["Primatelji", [
         "Primatelji su host, Purelymail ako koristiš webmail, Google za fontove i tko čita poštu podrške. Podaci se ne prodaju.",
@@ -2198,7 +2198,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Φιλοξενία και γραμματοσειρές", [
         "Το site το παραδίδει ο host Vercel. Ο host βλέπει τεχνικά δεδομένα σύνδεσης, όπως IP, ώρα και ανοιχτή σελίδα. Χρησιμεύουν στη λειτουργία και την προστασία, όχι σε προφίλ. Η βάση είναι το άρθρο 6 παρ. 1 στοιχ. στ. Η Vercel μπορεί να επεξεργάζεται αυτά τα δεδομένα στις ΗΠΑ.",
         "Οι γραμματοσειρές φορτώνονται από την Google (fonts.googleapis.com και fonts.gstatic.com). Ο browser στέλνει τότε την IP του στην Google. Η βάση είναι το άρθρο 6 παρ. 1 στοιχ. στ. Η Google μπορεί να επεξεργάζεται αυτά τα δεδομένα στις ΗΠΑ.",
-        "Μόνο στο μπλε θέμα φορτώνονται χαριτωμένες εικόνες από τη Nekosia (api.nekosia.cat και cdn.nekosia.cat). Ο browser στέλνει τότε την IP του εκεί. Τίποτα από αυτό το αίτημα δεν αποθηκεύεται εδώ. Η βάση είναι το άρθρο 6 παρ. 1 στοιχ. στ.",
+        "Μόνο στο μπλε θέμα φορτώνονται χαριτωμένες εικόνες από τη Nekosia (api.nekosia.cat και cdn.nekosia.cat, nekos.best). Ο browser στέλνει τότε την IP του εκεί. Τίποτα από αυτό το αίτημα δεν αποθηκεύεται εδώ. Η βάση είναι το άρθρο 6 παρ. 1 στοιχ. στ.",
       ]],
       ["Αποδέκτες", [
         "Αποδέκτες είναι ο host, η Purelymail αν χρησιμοποιείς webmail, η Google για τις γραμματοσειρές και όποιος διαβάζει την αλληλογραφία υποστήριξης. Τα δεδομένα δεν πωλούνται.",
@@ -2239,7 +2239,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Barındırma ve yazı tipleri", [
         "Siteyi barındırıcı Vercel sunar. Barındırıcı IP, zaman ve açılan sayfa gibi teknik bağlantı verilerini görür. Bunlar siteyi çalıştırmak ve korumak içindir, profil için değil. Dayanak madde 6 fıkra 1 bent f’dir. Vercel bu verileri ABD’de işleyebilir.",
         "Yazı tipleri Google’dan yüklenir (fonts.googleapis.com ve fonts.gstatic.com). Tarayıcın o sırada IP adresini Google’a gönderir. Dayanak madde 6 fıkra 1 bent f’dir. Google bu verileri ABD’de işleyebilir.",
-        "Yalnızca mavi temada Nekosia’dan sevimli görseller yüklenir (api.nekosia.cat ve cdn.nekosia.cat). Tarayıcı o sırada IP adresini oraya gönderir. Bu istekten burada bir şey saklanmaz. Dayanak madde 6 fıkra 1 bent f’dir.",
+        "Yalnızca mavi temada Nekosia’dan sevimli görseller yüklenir (api.nekosia.cat ve cdn.nekosia.cat, nekos.best). Tarayıcı o sırada IP adresini oraya gönderir. Bu istekten burada bir şey saklanmaz. Dayanak madde 6 fıkra 1 bent f’dir.",
       ]],
       ["Alıcılar", [
         "Alıcılar barındırıcı, webmail kullanırsan Purelymail, yazı tipleri için Google ve destek postasını okuyandır. Veri satılmaz.",
@@ -2280,7 +2280,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Хостинг и шрифты", [
         "Сайт отдаёт хостинг Vercel. Хостинг видит технические данные соединения, например IP, время и открытую страницу. Они нужны для работы и защиты, не для профиля. Основание — ст. 6 ч. 1 п. f. Vercel может обрабатывать эти данные в США.",
         "Шрифты загружаются с Google (fonts.googleapis.com и fonts.gstatic.com). Браузер при этом отправляет свой IP в Google. Основание — ст. 6 ч. 1 п. f. Google может обрабатывать эти данные в США.",
-        "Только в синей теме милые картинки загружаются с Nekosia (api.nekosia.cat и cdn.nekosia.cat). Браузер при этом отправляет свой IP туда. Из этого запроса здесь ничего не сохраняется. Основание — ст. 6 ч. 1 п. f.",
+        "Только в синей теме милые картинки загружаются с Nekosia (api.nekosia.cat и cdn.nekosia.cat, nekos.best). Браузер при этом отправляет свой IP туда. Из этого запроса здесь ничего не сохраняется. Основание — ст. 6 ч. 1 п. f.",
       ]],
       ["Получатели", [
         "Получатели — хостинг, Purelymail при веб-почте, Google для шрифтов и тот, кто читает почту поддержки. Данные не продаются.",
@@ -2321,7 +2321,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Хостинг і шрифти", [
         "Сайт віддає хостинг Vercel. Хостинг бачить технічні дані з’єднання, наприклад IP, час і відкриту сторінку. Вони потрібні для роботи і захисту, не для профілю. Підстава — ст. 6 ч. 1 п. f. Vercel може обробляти ці дані в США.",
         "Шрифти завантажуються з Google (fonts.googleapis.com і fonts.gstatic.com). Браузер при цьому надсилає свій IP до Google. Підстава — ст. 6 ч. 1 п. f. Google може обробляти ці дані в США.",
-        "Лише в синій темі милі зображення завантажуються з Nekosia (api.nekosia.cat і cdn.nekosia.cat). Браузер при цьому надсилає свій IP туди. З цього запиту тут нічого не зберігається. Підстава — ст. 6 ч. 1 п. f.",
+        "Лише в синій темі милі зображення завантажуються з Nekosia (api.nekosia.cat і cdn.nekosia.cat, nekos.best). Браузер при цьому надсилає свій IP туди. З цього запиту тут нічого не зберігається. Підстава — ст. 6 ч. 1 п. f.",
       ]],
       ["Отримувачі", [
         "Отримувачі — хостинг, Purelymail при вебпошті, Google для шрифтів і той, хто читає пошту підтримки. Дані не продаються.",
@@ -2362,7 +2362,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["الاستضافة والخطوط", [
         "يسلّم الموقع مضيف Vercel. يرى المضيف بيانات اتصال تقنية، مثل عنوان IP والوقت والصفحة المفتوحة. تُستخدم للتشغيل والحماية، لا لملف شخصي. الأساس المادة 6 فقرة 1 حرف و. قد تعالج Vercel هذه البيانات في الولايات المتحدة.",
         "تُحمَّل الخطوط من Google ‏(fonts.googleapis.com وfonts.gstatic.com). يرسل متصفحك عندها عنوان IP إلى Google. الأساس المادة 6 فقرة 1 حرف و. قد تعالج Google هذه البيانات في الولايات المتحدة.",
-        "في المظهر الأزرق فقط تُحمَّل صور لطيفة من Nekosia ‏(api.nekosia.cat وcdn.nekosia.cat). يرسل المتصفح حينها عنوان IP إلى هناك. لا يُحفظ شيء من هذا الطلب هنا. الأساس المادة 6 فقرة 1 حرف و.",
+        "في المظهر الأزرق فقط تُحمَّل صور لطيفة من Nekosia ‏(api.nekosia.cat وcdn.nekosia.cat, nekos.best). يرسل المتصفح حينها عنوان IP إلى هناك. لا يُحفظ شيء من هذا الطلب هنا. الأساس المادة 6 فقرة 1 حرف و.",
       ]],
       ["المستلمون", [
         "المستلمون هم المضيف، وPurelymail إذا استخدمت البريد، وGoogle للخطوط، ومن يقرأ بريد الدعم. لا تُباع البيانات.",
@@ -2403,7 +2403,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["אחסון וגופנים", [
         "האתר מסופק על ידי המארח Vercel. המארח רואה נתוני חיבור טכניים, כמו IP, זמן והעמוד שנפתח. הם משמשים להפעלה ולהגנה, לא לפרופיל. הבסיס הוא סעיף 6(1)(ו). Vercel עשויה לעבד את הנתונים בארצות הברית.",
         "גופנים נטענים מגוגל (fonts.googleapis.com ו-fonts.gstatic.com). הדפדפן שולח אז את כתובת ה-IP לגוגל. הבסיס הוא סעיף 6(1)(ו). גוגל עשויה לעבד את הנתונים בארצות הברית.",
-        "רק בעיצוב הכחול נטענות תמונות חמודות מ-Nekosia‏ (api.nekosia.cat ו-cdn.nekosia.cat). הדפדפן שולח אז את כתובת ה-IP לשם. שום דבר מהבקשה הזו לא נשמר כאן. הבסיס הוא סעיף 6(1)(ו).",
+        "רק בעיצוב הכחול נטענות תמונות חמודות מ-Nekosia‏ (api.nekosia.cat ו-cdn.nekosia.cat, nekos.best). הדפדפן שולח אז את כתובת ה-IP לשם. שום דבר מהבקשה הזו לא נשמר כאן. הבסיס הוא סעיף 6(1)(ו).",
       ]],
       ["נמענים", [
         "הנמענים הם המארח, Purelymail אם משתמשים בוובמייל, גוגל לגופנים, ומי שקורא את דואר התמיכה. הנתונים לא נמכרים.",
@@ -2444,7 +2444,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["ホストと文字", [
         "サイトはホストの Vercel が届けます。ホストは IP、時刻、開いたページなどの接続データを見ます。サイトの提供と保護のためで、プロフィールのためではありません。根拠は第6条1項fです。Vercel はこのデータを米国で扱うことがあります。",
         "文字は Google（fonts.googleapis.com と fonts.gstatic.com）から読み込みます。ブラウザはそのとき IP を Google に送ります。根拠は第6条1項fです。Google はこのデータを米国で扱うことがあります。",
-        "青いテーマのときだけ、かわいい絵を Nekosia（api.nekosia.cat と cdn.nekosia.cat）から読み込みます。ブラウザはそのとき IP をそちらへ送ります。その通信はここでは保存しません。根拠は第6条1項fです。",
+        "青いテーマのときだけ、かわいい絵を Nekosia（api.nekosia.cat と cdn.nekosia.cat, nekos.best）から読み込みます。ブラウザはそのとき IP をそちらへ送ります。その通信はここでは保存しません。根拠は第6条1項fです。",
       ]],
       ["受け手", [
         "受け手はホスト、ウェブメールを使うときの Purelymail、文字の Google、サポートのメールを読む人です。データは売りません。",
@@ -2485,7 +2485,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["호스트와 글꼴", [
         "사이트는 호스트 Vercel이 전달합니다. 호스트는 IP, 시각, 연 페이지 같은 접속 데이터를 봅니다. 사이트를 운영하고 보호하기 위한 것이지 프로필을 위한 것이 아닙니다. 근거는 제6조 1항 f입니다. Vercel은 이 데이터를 미국에서 처리할 수 있습니다.",
         "글꼴은 Google(fonts.googleapis.com, fonts.gstatic.com)에서 불러옵니다. 그때 브라우저가 IP를 Google에 보냅니다. 근거는 제6조 1항 f입니다. Google은 이 데이터를 미국에서 처리할 수 있습니다.",
-        "파란 테마일 때만 Nekosia(api.nekosia.cat, cdn.nekosia.cat)에서 귀여운 그림을 불러옵니다. 그때 브라우저가 IP를 그쪽으로 보냅니다. 그 요청은 여기에 저장되지 않습니다. 근거는 제6조 1항 f입니다.",
+        "파란 테마일 때만 Nekosia(api.nekosia.cat, cdn.nekosia.cat, nekos.best)에서 귀여운 그림을 불러옵니다. 그때 브라우저가 IP를 그쪽으로 보냅니다. 그 요청은 여기에 저장되지 않습니다. 근거는 제6조 1항 f입니다.",
       ]],
       ["받는 곳", [
         "받는 곳은 호스트, 웹메일을 쓸 때의 Purelymail, 글꼴의 Google, 지원 메일을 읽는 사람입니다. 데이터는 팔지 않습니다.",
@@ -2526,7 +2526,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["托管和字体", [
         "本站由托管方 Vercel 提供。托管方会看到技术性连接数据，例如 IP、时间和打开的页面。这些用于运行和保护网站，不用于建立档案。依据是第6条第1款f项。Vercel 可能在美国处理这些数据。",
         "字体从 Google 加载（fonts.googleapis.com 和 fonts.gstatic.com）。此时浏览器会把 IP 发给 Google。依据是第6条第1款f项。Google 可能在美国处理这些数据。",
-        "只有蓝色主题会从 Nekosia（api.nekosia.cat 和 cdn.nekosia.cat）加载可爱图片。此时浏览器会把 IP 发到那里。这次请求的内容不会保存在这里。依据是第6条第1款f项。",
+        "只有蓝色主题会从 Nekosia（api.nekosia.cat 和 cdn.nekosia.cat, nekos.best）加载可爱图片。此时浏览器会把 IP 发到那里。这次请求的内容不会保存在这里。依据是第6条第1款f项。",
       ]],
       ["接收方", [
         "接收方是托管方、使用网页邮箱时的 Purelymail、字体的 Google，以及阅读支持邮件的人。数据不出售。",
@@ -2567,7 +2567,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["託管和字型", [
         "本站由託管方 Vercel 提供。託管方會看到技術性連線資料，例如 IP、時間和打開的頁面。這些用於運行和保護網站，不用於建立檔案。依據是第6條第1款f項。Vercel 可能在美國處理這些資料。",
         "字型從 Google 載入（fonts.googleapis.com 和 fonts.gstatic.com）。此時瀏覽器會把 IP 發給 Google。依據是第6條第1款f項。Google 可能在美國處理這些資料。",
-        "只有藍色主題會從 Nekosia（api.nekosia.cat 和 cdn.nekosia.cat）載入可愛圖片。此時瀏覽器會把 IP 發到那裡。這次請求的內容不會保存在這裡。依據是第6條第1款f項。",
+        "只有藍色主題會從 Nekosia（api.nekosia.cat 和 cdn.nekosia.cat, nekos.best）載入可愛圖片。此時瀏覽器會把 IP 發到那裡。這次請求的內容不會保存在這裡。依據是第6條第1款f項。",
       ]],
       ["接收方", [
         "接收方是託管方、使用網頁郵箱時的 Purelymail、字型的 Google，以及閱讀支援郵件的人。資料不出售。",
@@ -2608,7 +2608,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["โฮสต์และฟอนต์", [
         "ไซต์ส่งโดยโฮสต์ Vercel โฮสต์เห็นข้อมูลการเชื่อมต่อทางเทคนิค เช่น IP เวลา และหน้าที่เปิด ใช้เพื่อให้ไซต์ทำงานและปลอดภัย ไม่ใช่เพื่อโปรไฟล์ ฐานคือมาตรา 6 (1) (f) Vercel อาจประมวลผลข้อมูลนี้ในสหรัฐฯ",
         "ฟอนต์โหลดจาก Google (fonts.googleapis.com และ fonts.gstatic.com) เบราว์เซอร์จะส่ง IP ไปยัง Google ฐานคือมาตรา 6 (1) (f) Google อาจประมวลผลข้อมูลนี้ในสหรัฐฯ",
-        "เฉพาะธีมสีน้ำเงินจะโหลดภาพน่ารักจาก Nekosia (api.nekosia.cat และ cdn.nekosia.cat) เบราว์เซอร์จะส่ง IP ไปที่นั่น ไม่มีอะไรจากคำขอนี้ถูกเก็บไว้ที่นี่ ฐานคือมาตรา 6 (1) (f)",
+        "เฉพาะธีมสีน้ำเงินจะโหลดภาพน่ารักจาก Nekosia (api.nekosia.cat และ cdn.nekosia.cat, nekos.best) เบราว์เซอร์จะส่ง IP ไปที่นั่น ไม่มีอะไรจากคำขอนี้ถูกเก็บไว้ที่นี่ ฐานคือมาตรา 6 (1) (f)",
       ]],
       ["ผู้รับ", [
         "ผู้รับคือโฮสต์ Purelymail ถ้าคุณใช้เว็บเมล Google สำหรับฟอนต์ และผู้ที่อ่านจดหมายสนับสนุน ไม่มีการขายข้อมูล",
@@ -2649,7 +2649,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Host dan huruf", [
         "Situs disediakan oleh host Vercel. Host melihat data koneksi teknis, seperti IP, waktu, dan halaman yang dibuka. Itu untuk menjalankan dan melindungi situs, bukan untuk profil. Dasarnya Pasal 6 ayat 1 huruf f. Vercel dapat memproses data ini di Amerika Serikat.",
         "Huruf dimuat dari Google (fonts.googleapis.com dan fonts.gstatic.com). Browser lalu mengirim IP-nya ke Google. Dasarnya Pasal 6 ayat 1 huruf f. Google dapat memproses data ini di Amerika Serikat.",
-        "Hanya di tema biru, gambar lucu dimuat dari Nekosia (api.nekosia.cat dan cdn.nekosia.cat). Browser lalu mengirim IP-nya ke sana. Tidak ada dari permintaan itu yang disimpan di sini. Dasarnya Pasal 6 ayat 1 huruf f.",
+        "Hanya di tema biru, gambar lucu dimuat dari Nekosia (api.nekosia.cat dan cdn.nekosia.cat, nekos.best). Browser lalu mengirim IP-nya ke sana. Tidak ada dari permintaan itu yang disimpan di sini. Dasarnya Pasal 6 ayat 1 huruf f.",
       ]],
       ["Penerima", [
         "Penerima adalah host, Purelymail jika kamu memakai webmail, Google untuk huruf, dan siapa yang membaca surat dukungan. Data tidak dijual.",
@@ -2690,7 +2690,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Hos dan fon", [
         "Laman disampaikan oleh hos Vercel. Hos melihat data sambungan teknikal, seperti IP, masa dan halaman yang dibuka. Ia untuk menjalankan dan melindungi laman, bukan untuk profil. Asasnya Perkara 6(1)(f). Vercel boleh memproses data ini di Amerika Syarikat.",
         "Fon dimuatkan dari Google (fonts.googleapis.com dan fonts.gstatic.com). Pelayar anda kemudian menghantar IP kepada Google. Asasnya Perkara 6(1)(f). Google boleh memproses data ini di Amerika Syarikat.",
-        "Hanya pada tema biru, gambar comel dimuatkan dari Nekosia (api.nekosia.cat dan cdn.nekosia.cat). Pelayar kemudian menghantar IP ke sana. Tiada apa dari permintaan itu disimpan di sini. Asasnya Perkara 6(1)(f).",
+        "Hanya pada tema biru, gambar comel dimuatkan dari Nekosia (api.nekosia.cat dan cdn.nekosia.cat, nekos.best). Pelayar kemudian menghantar IP ke sana. Tiada apa dari permintaan itu disimpan di sini. Asasnya Perkara 6(1)(f).",
       ]],
       ["Penerima", [
         "Penerima ialah hos, Purelymail jika anda menggunakan webmail, Google untuk fon, dan sesiapa yang membaca mel sokongan. Data tidak dijual.",
@@ -2731,7 +2731,7 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Máy chủ và phông chữ", [
         "Trang do máy chủ Vercel cung cấp. Máy chủ thấy dữ liệu kết nối kỹ thuật, như IP, thời điểm và trang được mở. Việc đó để chạy và bảo vệ trang, không để lập hồ sơ. Cơ sở là Điều 6 khoản 1 điểm f. Vercel có thể xử lý dữ liệu này tại Hoa Kỳ.",
         "Phông chữ được tải từ Google (fonts.googleapis.com và fonts.gstatic.com). Trình duyệt khi đó gửi IP cho Google. Cơ sở là Điều 6 khoản 1 điểm f. Google có thể xử lý dữ liệu này tại Hoa Kỳ.",
-        "Chỉ ở giao diện xanh, ảnh dễ thương được tải từ Nekosia (api.nekosia.cat và cdn.nekosia.cat). Trình duyệt khi đó gửi IP tới đó. Không có gì từ yêu cầu này được lưu ở đây. Cơ sở là Điều 6 khoản 1 điểm f.",
+        "Chỉ ở giao diện xanh, ảnh dễ thương được tải từ Nekosia (api.nekosia.cat và cdn.nekosia.cat, nekos.best). Trình duyệt khi đó gửi IP tới đó. Không có gì từ yêu cầu này được lưu ở đây. Cơ sở là Điều 6 khoản 1 điểm f.",
       ]],
       ["Bên nhận", [
         "Bên nhận là máy chủ, Purelymail nếu bạn dùng webmail, Google cho phông chữ, và người đọc thư hỗ trợ. Dữ liệu không bị bán.",
