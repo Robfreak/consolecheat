@@ -873,11 +873,11 @@ html[data-theme="light"] .display-title {
 html[data-theme="blue"] header img {
   animation: ccat-logo 5.2s ease-in-out infinite;
 }
-html[data-theme="blue"] .tool-card svg,
+html[data-theme="blue"] .tool-art,
 html[data-theme="blue"] .cta svg {
   animation: ccat-logo 6s ease-in-out infinite;
 }
-html[data-theme="blue"] li:nth-child(2n) .tool-card svg { animation-delay: -2s; }
+html[data-theme="blue"] li:nth-child(2n) .tool-art { animation-delay: -2s; }
 html[data-theme="blue"] .tool-card {
   animation: ccat-card 6.5s ease-in-out infinite;
 }
@@ -1030,56 +1030,9 @@ html[data-theme="blue"] .night-sky::after {
   50% { transform: translateY(1px); }
 }
 
-.cozy {
-  display: none;
-}
-
-html[data-theme="blue"] .cozy {
-  display: block;
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-html[data-theme="blue"] .cozy img {
-  position: absolute;
-  width: auto;
+.tool-art {
+  width: 7.25rem;
+  height: 7.25rem;
   object-fit: contain;
-  opacity: 0.82;
-  filter: drop-shadow(0 16px 18px rgba(2, 8, 16, 0.28));
-  animation: cozy-float 10s ease-in-out infinite;
-}
-
-html[data-theme="blue"] .cozy-sit {
-  left: -1.1rem;
-  bottom: 3vh;
-  height: 8.6rem;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 24%);
-  mask-image: linear-gradient(90deg, transparent 0%, #000 24%);
-}
-
-html[data-theme="blue"] .cozy-stand {
-  right: -1.3rem;
-  bottom: 8vh;
-  height: 12.5rem;
-  animation-delay: -4.5s;
-  -webkit-mask-image: linear-gradient(270deg, transparent 0%, #000 22%);
-  mask-image: linear-gradient(270deg, transparent 0%, #000 22%);
-}
-
-@keyframes cozy-float {
-  50% { transform: translateY(-3px); }
-}
-
-@media (max-width: 860px) {
-  html[data-theme="blue"] .cozy-sit,
-  html[data-theme="blue"] .cozy-stand {
-    bottom: 0.4rem;
-    opacity: 0.5;
-  }
-
-  html[data-theme="blue"] .cozy-sit { left: -2rem; height: 5.2rem; }
-  html[data-theme="blue"] .cozy-stand { right: -2.2rem; height: 7rem; }
+  background: none;
 }

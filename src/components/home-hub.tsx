@@ -1,8 +1,7 @@
 import { useEffect, useState } from "react";
-import { ArrowUpRight, BadgePercent, Gift, Mail, Save, Search, UserRound } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import { AVATAR_URL, FREE_URL, normalizeMailbox, TITLE_URL, tools, type ToolId, type ToolStatus } from "@/lib/hub-copy";
 import { LegalNav } from "@/components/legal-nav";
-import { BlueCozy } from "@/components/blue-cozy";
 import { ThemeMenu } from "@/components/theme-menu";
 import { listInbox, readMail, type MailHeader } from "@/lib/mail";
 import { copy, detectLang, isLang, languageOptions, RTL, type Lang } from "@/lib/messages";
@@ -32,12 +31,12 @@ function armGlow(event: { currentTarget: HTMLElement }) {
   el.classList.add("lit");
 }
 
-const toolIcon = {
-  avatar: UserRound,
-  titles: Search,
-  free: Gift,
-  saves: Save,
-  pricing: BadgePercent,
+const toolArt = {
+  avatar: "/tools/avatar.png",
+  titles: "/tools/titles.png",
+  free: "/tools/free.png",
+  saves: "/tools/saves.png",
+  pricing: "/tools/pricing.png",
 } as const;
 
 function toolName(lang: Lang, id: ToolId) {
@@ -197,7 +196,6 @@ export function HomeHub() {
       <div className="night-sky" aria-hidden="true">
         <span className="lamp" />
       </div>
-      <BlueCozy />
       {mailOpen ? (
         <div
           className="fixed inset-0 z-40 flex items-start justify-center overflow-y-auto bg-black/55 px-4 py-16 backdrop-blur-sm sm:py-20"
@@ -327,7 +325,6 @@ export function HomeHub() {
 
           <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {visible.map((tool) => {
-              const Icon = toolIcon[tool.id];
               const on = active?.id === tool.id;
               return (
                 <li key={tool.id}>
@@ -338,10 +335,8 @@ export function HomeHub() {
                     aria-pressed={on}
                     className="tool-card opt panel flex h-full w-full flex-col items-start gap-3 rounded-xl p-4 text-left"
                   >
-                    <span className="flex w-full items-center justify-between gap-3">
-                      <span className="inline-flex size-11 items-center justify-center rounded-lg bg-raised text-steel">
-                        <Icon className="size-5" />
-                      </span>
+                    <span className="flex w-full items-start justify-between gap-3">
+                      <img src={toolArt[tool.id]} alt="" className="tool-art" draggable={false} />
                       <StatusPill status={tool.status} label={tool.status === "live" ? t.live : t.soon} />
                     </span>
                     <span className="font-display text-lg font-semibold tracking-tight">{toolName(lang, tool.id)}</span>
@@ -407,15 +402,12 @@ function StatusPill({ status, label }: { status: ToolStatus; label: string }) {
 
 function ToolDetail({ lang, id, status }: { lang: Lang; id: ToolId; status: ToolStatus }) {
   const t = copy[lang];
-  const Icon = toolIcon[id];
   return (
     <article className="panel mt-4 rounded-xl p-5 sm:p-6">
       <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
         <div className="max-w-2xl">
-          <div className="flex items-center gap-3">
-            <span className="inline-flex size-11 items-center justify-center rounded-lg bg-raised text-steel">
-              <Icon className="size-5" />
-            </span>
+          <div className="flex items-start gap-3">
+            <img src={toolArt[id]} alt="" className="tool-art" draggable={false} />
             <StatusPill status={status} label={status === "live" ? t.live : t.soon} />
           </div>
           <h3 className="mt-4 font-display text-2xl font-semibold tracking-tight">{toolName(lang, id)}</h3>
