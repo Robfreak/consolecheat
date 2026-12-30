@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { ArrowUpRight, BadgePercent, Gift, Mail, Save, Search, UserRound } from "lucide-react";
 import { AVATAR_URL, FREE_URL, normalizeMailbox, TITLE_URL, tools, type ToolId, type ToolStatus } from "@/lib/hub-copy";
 import { LegalNav } from "@/components/legal-nav";
+import { BlueCozy } from "@/components/blue-cozy";
 import { ThemeMenu } from "@/components/theme-menu";
 import { listInbox, readMail, type MailHeader } from "@/lib/mail";
 import { copy, detectLang, isLang, languageOptions, RTL, type Lang } from "@/lib/messages";
@@ -283,6 +284,7 @@ export function HomeHub() {
           <p className="claim panel rounded-xl px-4 py-4 ps-6 text-base font-medium leading-relaxed text-fg">{t.freeClaim}</p>
           <p className="claim panel rounded-xl px-4 py-4 ps-6 text-base font-medium leading-relaxed text-fg">{t.privacyClaim}</p>
         </div>
+        <BlueCozy />
         <p className="mt-4 text-sm text-subtle">{t.unofficial}</p>
 
         <section id="tools" className="mt-14 scroll-mt-28">
