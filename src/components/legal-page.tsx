@@ -30,6 +30,18 @@ function MailText({ text }: { text: string }) {
   ));
 }
 
+function ParagraphText({ text }: { text: string }) {
+  const key = "consolecheat-psn-free-v1";
+  const parts = text.split(key);
+  if (parts.length === 1) return <MailText text={text} />;
+  return parts.map((part, index) => (
+    <span key={index}>
+      <MailText text={part} />
+      {index < parts.length - 1 ? <code className="break-all font-mono text-sm text-fg">{key}</code> : null}
+    </span>
+  ));
+}
+
 export function LegalPage({ docs }: { docs: Record<Lang, TosDoc> }) {
   const [lang, setLang] = useState<Lang>("de");
 
@@ -94,7 +106,7 @@ export function LegalPage({ docs }: { docs: Record<Lang, TosDoc> }) {
               <h2 className="font-display text-2xl font-semibold tracking-tight">{section.heading}</h2>
               {section.paragraphs.map((paragraph) => (
                 <p key={paragraph} className="mt-3 leading-relaxed text-muted">
-                  <MailText text={paragraph} />
+                  <ParagraphText text={paragraph} />
                 </p>
               ))}
             </section>
