@@ -1,25 +1,11 @@
 import { useEffect, useState } from "react";
 
-type Shot = { url: string };
+const BLOCK = "swimsuit,bikini,underwear,lingerie,nude,thighs,gun,rifle,weapon,blood";
 
-const FEEDS = ["hoodie", "sweater", "catgirl", "tea", "rain", "window", "sleeping"] as const;
-const BLOCK = "swimsuit,bikini,underwear,lingerie,nude,thighs";
-
-function endpoint(feed: string, session: string) {
-  const extra = feed === "catgirl" ? "&additionalTags=cute" : "";
-  return `https://api.nekosia.cat/api/v1/images/${feed}?count=1&rating=safe&hideAI=true&blacklistedTags=${BLOCK}${extra}&session=${encodeURIComponent(session)}`;
-}
-
-async function loadOne(feed: string, session: string): Promise<Shot | null> {
-  const response = await fetch(endpoint(feed, session));
-  if (!response.ok) return null;
-  const data = await response.json();
-  const item = Array.isArray(data.images) ? data.images[0] : data.image ? data : null;
-  if (!item?.image || item.rating !== "safe") return null;
-  const url = item.image.compressed?.url || item.image.original?.url;
-  if (typeof url !== "string") return null;
-  return { url };
-}
+type Item = {
+  image?: { compressed?: { url?: string }; original?: { url?: string } };
+  rating?: string;
+};
 
 function useBlue() {
   const [on, setOn] = useState(false);
@@ -34,52 +20,161 @@ function useBlue() {
   return on;
 }
 
+function cutout(url: string) {
+  return new Promise<string | null>((resolve) => {
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    img.onload = () => {
+      const scale = Math.min(1, 720 / img.height, 520 / img.width);
+      const w = Math.max(1, Math.round(img.width * scale));
+      const h = Math.max(1, Math.round(img.height * scale));
+      const canvas = document.createElement("canvas");
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext("2d", { willReadFrequently: true });
+      if (!ctx) return resolve(null);
+      ctx.drawImage(img, 0, 0, w, h);
+      const frame = ctx.getImageData(0, 0, w, h);
+      const d = frame.data;
+      const corners = [0, (w - 1) * 4, (h - 1) * w * 4, ((h - 1) * w + (w - 1)) * 4];
+      let br = 0;
+      let bg = 0;
+      let bb = 0;
+      for (const i of corners) {
+        br += d[i] ?? 0;
+        bg += d[i + 1] ?? 0;
+        bb += d[i + 2] ?? 0;
+      }
+      br /= 4;
+      bg /= 4;
+      bb /= 4;
+      if (br + bg + bb < 700) return resolve(null);
+
+      const thr = 42;
+      const seen = new Uint8Array(w * h);
+      const qx = new Int32Array(w * h);
+      const qy = new Int32Array(w * h);
+      let qs = 0;
+      let qe = 0;
+      const push = (x: number, y: number) => {
+        if (x < 0 || y < 0 || x >= w || y >= h) return;
+        const p = y * w + x;
+        if (seen[p]) return;
+        seen[p] = 1;
+        qx[qe] = x;
+        qy[qe] = y;
+        qe += 1;
+      };
+      for (let x = 0; x < w; x += 1) {
+        push(x, 0);
+        push(x, h - 1);
+      }
+      for (let y = 0; y < h; y += 1) {
+        push(0, y);
+        push(w - 1, y);
+      }
+      while (qs < qe) {
+        const x = qx[qs] ?? 0;
+        const y = qy[qs] ?? 0;
+        qs += 1;
+        const i = (y * w + x) * 4;
+        const dist = Math.abs((d[i] ?? 0) - br) + Math.abs((d[i + 1] ?? 0) - bg) + Math.abs((d[i + 2] ?? 0) - bb);
+        if (dist > thr) continue;
+        d[i + 3] = 0;
+        push(x + 1, y);
+        push(x - 1, y);
+        push(x, y + 1);
+        push(x, y - 1);
+      }
+      for (let y = 1; y < h - 1; y += 1) {
+        for (let x = 1; x < w - 1; x += 1) {
+          const i = (y * w + x) * 4;
+          if ((d[i + 3] ?? 0) === 0) continue;
+          const dist = Math.abs((d[i] ?? 0) - br) + Math.abs((d[i + 1] ?? 0) - bg) + Math.abs((d[i + 2] ?? 0) - bb);
+          if (dist > 92) continue;
+          const left = d[(y * w + x - 1) * 4 + 3] === 0;
+          const right = d[(y * w + x + 1) * 4 + 3] === 0;
+          const up = d[((y - 1) * w + x) * 4 + 3] === 0;
+          const down = d[((y + 1) * w + x) * 4 + 3] === 0;
+          if (left || right || up || down) d[i + 3] = Math.max(0, Math.min(255, Math.round((255 * (dist - thr)) / 50)));
+        }
+      }
+
+      let minX = w;
+      let minY = h;
+      let maxX = 0;
+      let maxY = 0;
+      let opaque = 0;
+      for (let y = 0; y < h; y += 1) {
+        for (let x = 0; x < w; x += 1) {
+          if ((d[(y * w + x) * 4 + 3] ?? 0) > 20) {
+            opaque += 1;
+            if (x < minX) minX = x;
+            if (y < minY) minY = y;
+            if (x > maxX) maxX = x;
+            if (y > maxY) maxY = y;
+          }
+        }
+      }
+      const ratio = opaque / (w * h);
+      if (ratio < 0.08 || ratio > 0.82 || maxX <= minX || maxY <= minY) return resolve(null);
+      ctx.putImageData(frame, 0, 0);
+      const out = document.createElement("canvas");
+      const tw = maxX - minX + 1;
+      const th = maxY - minY + 1;
+      out.width = tw;
+      out.height = th;
+      out.getContext("2d")?.drawImage(canvas, minX, minY, tw, th, 0, 0, tw, th);
+      resolve(out.toDataURL("image/png"));
+    };
+    img.onerror = () => resolve(null);
+    img.src = url;
+  });
+}
+
+async function loadCutouts() {
+  const session = Math.random().toString(36).slice(2, 10);
+  const response = await fetch(
+    `https://api.nekosia.cat/api/v1/images/white-background?count=8&rating=safe&hideAI=true&blacklistedTags=${BLOCK}&session=${session}`,
+  );
+  if (!response.ok) return [];
+  const data = await response.json();
+  const items: Item[] = Array.isArray(data.images) ? data.images : data.image ? [data] : [];
+  const ready: string[] = [];
+  for (const item of items) {
+    if (ready.length >= 2) break;
+    if (item.rating && item.rating !== "safe") continue;
+    const url = item.image?.compressed?.url || item.image?.original?.url;
+    if (!url) continue;
+    const png = await cutout(url);
+    if (png) ready.push(png);
+  }
+  return ready;
+}
+
 export function BlueCozy() {
   const blue = useBlue();
-  const [shots, setShots] = useState<Shot[]>([]);
+  const [shots, setShots] = useState<string[]>([]);
 
   useEffect(() => {
     if (!blue) return;
-    const session = Math.random().toString(36).slice(2, 10);
     let stop = false;
-    let step = 0;
-
-    void Promise.all(["hoodie", "sweater", "catgirl"].map((feed) => loadOne(feed, session).catch(() => null))).then((list) => {
-      if (stop) return;
-      setShots(list.filter((shot): shot is Shot => shot !== null));
-    });
-
-    const timer = window.setInterval(() => {
-      const feed = FEEDS[step % FEEDS.length] ?? "hoodie";
-      const slot = step % 3;
-      step += 1;
-      void loadOne(feed, session)
-        .then((shot) => {
-          if (!shot || stop) return;
-          setShots((current) => {
-            if (current.length === 0) return [shot];
-            const next = current.slice();
-            next[slot] = shot;
-            return next;
-          });
-        })
-        .catch(() => undefined);
-    }, 48000);
-
+    void loadCutouts()
+      .then((list) => {
+        if (!stop) setShots(list);
+      })
+      .catch(() => undefined);
     return () => {
       stop = true;
-      window.clearInterval(timer);
     };
   }, [blue]);
 
   if (!blue || shots.length === 0) return null;
 
   return (
-    <div className="cozy">
-      {shots.map((shot, index) => (
-        <figure key={`${index}-${shot.url}`}>
-          <img src={shot.url} alt="" width={640} height={800} loading="lazy" decoding="async" />
-        </figure>
+    <div className="cozy" aria-hidden="true">
+      {shots.map((url) => (
+        <img key={url.slice(-24)} src={url} alt="" draggable={false} />
       ))}
     </div>
   );

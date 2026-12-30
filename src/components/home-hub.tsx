@@ -275,17 +275,21 @@ export function HomeHub() {
       </header>
 
       <main className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-        <p className="arrive eyebrow text-xs font-medium uppercase text-steel">{t.eyebrow}</p>
-        <h1 className="arrive display-title mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight sm:text-6xl" style={{ animationDelay: "80ms" }}>
-          {t.title}
-        </h1>
-        <p className="arrive mt-5 max-w-2xl text-lg leading-relaxed text-muted" style={{ animationDelay: "160ms" }}>{t.lede}</p>
-        <div className="mt-8 grid gap-3 sm:grid-cols-2">
-          <p className="claim panel rounded-xl px-4 py-4 ps-6 text-base font-medium leading-relaxed text-fg">{t.freeClaim}</p>
-          <p className="claim panel rounded-xl px-4 py-4 ps-6 text-base font-medium leading-relaxed text-fg">{t.privacyClaim}</p>
+        <div className="hero relative">
+          <div className="hero-copy">
+            <p className="arrive eyebrow text-xs font-medium uppercase text-steel">{t.eyebrow}</p>
+            <h1 className="arrive display-title mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight sm:text-6xl" style={{ animationDelay: "80ms" }}>
+              {t.title}
+            </h1>
+            <p className="arrive mt-5 max-w-2xl text-lg leading-relaxed text-muted" style={{ animationDelay: "160ms" }}>{t.lede}</p>
+            <div className="mt-8 grid gap-3 sm:grid-cols-2">
+              <p className="claim panel rounded-xl px-4 py-4 ps-6 text-base font-medium leading-relaxed text-fg">{t.freeClaim}</p>
+              <p className="claim panel rounded-xl px-4 py-4 ps-6 text-base font-medium leading-relaxed text-fg">{t.privacyClaim}</p>
+            </div>
+            <p className="mt-4 text-sm text-subtle">{t.unofficial}</p>
+          </div>
+          <BlueCozy />
         </div>
-        <BlueCozy />
-        <p className="mt-4 text-sm text-subtle">{t.unofficial}</p>
 
         <section id="tools" className="mt-14 scroll-mt-28">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
