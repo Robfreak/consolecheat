@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-type Shot = { url: string; artist: string; profile: string };
+type Shot = { url: string };
 
 const FEEDS = ["hoodie", "sweater", "catgirl", "tea", "rain", "window", "sleeping"] as const;
 const BLOCK = "swimsuit,bikini,underwear,lingerie,nude,thighs";
@@ -18,13 +18,7 @@ async function loadOne(feed: string, session: string): Promise<Shot | null> {
   if (!item?.image || item.rating !== "safe") return null;
   const url = item.image.compressed?.url || item.image.original?.url;
   if (typeof url !== "string") return null;
-  const artist = item.attribution?.artist?.username;
-  const profile = item.attribution?.artist?.profile;
-  return {
-    url,
-    artist: typeof artist === "string" && artist ? artist : "Nekosia",
-    profile: typeof profile === "string" && profile.startsWith("https://") ? profile : "https://nekosia.cat/",
-  };
+  return { url };
 }
 
 function useBlue() {
@@ -85,11 +79,6 @@ export function BlueCozy() {
       {shots.map((shot, index) => (
         <figure key={`${index}-${shot.url}`}>
           <img src={shot.url} alt="" width={640} height={800} loading="lazy" decoding="async" />
-          <figcaption>
-            <a href={shot.profile} target="_blank" rel="noreferrer">
-              {shot.artist}
-            </a>
-          </figcaption>
         </figure>
       ))}
     </div>

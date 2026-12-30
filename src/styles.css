@@ -1063,19 +1063,6 @@ html[data-theme="blue"] .cozy img {
   animation: cozy-drift 16s ease-in-out infinite alternate;
 }
 
-html[data-theme="blue"] .cozy figcaption {
-  padding: 0.45rem 0.75rem 0.6rem;
-  font-size: 0.75rem;
-  color: var(--color-muted);
-}
-
-html[data-theme="blue"] .cozy a {
-  color: var(--color-steel);
-  text-decoration: none;
-}
-
-html[data-theme="blue"] .cozy a:hover { text-decoration: underline; }
-
 @keyframes cozy-float {
   50% { transform: translateY(-5px); }
 }
