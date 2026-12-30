@@ -1530,6 +1530,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Newsletter", [
         "Une newsletter de codes est prévue et pas encore active. Si elle démarre, seules une adresse e-mail et un continent sont enregistrés. Un message n’est envoyé que lorsqu’un nouveau code d’avatar existe pour cette région. La base serait l’art. 6, par. 1, point a, du RGPD. La suppression passe par support@consolecheat.com.",
       ]],
+      ["Recherche d’articles PSN gratuits (psfree.consolecheat.com)", [
+        "Sur psfree.consolecheat.com, tu peux saisir volontairement ton jeton de connexion PlayStation Network (NPSSO) pour savoir quels articles gratuits du PlayStation Store manquent encore à ton compte. Pour cela, le NPSSO est transmis de manière chiffrée (HTTPS) à notre fonction serveur avec ta demande. Celle-ci l’utilise pour se connecter à Sony Interactive Entertainment, récupère ton identifiant en ligne, ta région, la liste des contenus que tu as déjà acquis ainsi que les articles actuellement gratuits du Store, puis te renvoie le résultat.",
+        "Le NPSSO et les données récupérées auprès de Sony sont traités exclusivement en mémoire vive pendant l’exécution de la demande. Ils ne sont ni enregistrés, ni consignés dans des journaux, ni transmis à des tiers autres que Sony. Ils sont supprimés une fois la demande terminée. La fonction serveur est hébergée par Vercel Inc. (États-Unis). Vercel traite alors les données de connexion techniquement nécessaires, comme l’adresse IP, notamment pour prévenir les abus en limitant le nombre de demandes.",
+        "La base juridique est l’art. 6, par. 1, point f, du RGPD. Notre intérêt légitime consiste à te fournir la fonction que tu as demandée et à protéger le service contre les abus.",
+        "Dans le navigateur, l’outil enregistre uniquement tes préférences (langue et apparence) dans le localStorage sous la clé consolecheat-psn-free-v1. Ton NPSSO n’y est pas enregistré. Le bouton « Réinitialiser les préférences » supprime uniquement cette clé.",
+        "Remarque : le NPSSO donne accès à ton compte PSN. Son utilisation peut enfreindre les conditions d’utilisation de Sony. Nous recommandons donc d’utiliser un compte secondaire.",
+      ]],
       ["Hébergeur et polices", [
         "Le site est délivré par l’hébergeur Vercel. L’hébergeur voit des données de connexion techniques, comme l’adresse IP, l’heure et la page ouverte. Cela sert à faire fonctionner et à protéger le site, pas à constituer un profil. La base est l’art. 6, par. 1, point f, du RGPD. Vercel peut traiter ces données aux États-Unis.",
         "Les polices sont chargées depuis Google (fonts.googleapis.com et fonts.gstatic.com). Ton navigateur envoie alors son adresse IP à Google. La base est l’art. 6, par. 1, point f, du RGPD. Google peut traiter ces données aux États-Unis.",
@@ -1562,6 +1569,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Boletín", [
         "Un boletín de códigos está previsto y aún no está activo. Si empieza, solo se guardan un correo y un continente. Un mensaje se envía solo cuando hay un código de avatar nuevo para esa región. La base sería el art. 6, ap. 1, letra a, del RGPD. El borrado se pide en support@consolecheat.com.",
+      ]],
+      ["Buscador de artículos gratuitos de PSN (psfree.consolecheat.com)", [
+        "En psfree.consolecheat.com puedes introducir voluntariamente tu token de inicio de sesión de PlayStation Network (NPSSO) para averiguar qué artículos gratuitos de PlayStation Store aún le faltan a tu cuenta. Para ello, el NPSSO se transmite cifrado (HTTPS) junto con tu solicitud a nuestra función de servidor. Esta inicia sesión con él en Sony Interactive Entertainment, obtiene tu ID en línea, tu región, la lista de contenidos que ya has adquirido y los artículos actualmente gratuitos de la tienda, y te devuelve el resultado.",
+        "El NPSSO y los datos obtenidos de Sony se procesan exclusivamente en la memoria RAM mientras se ejecuta la solicitud. No se guardan, no se registran ni se comparten con terceros distintos de Sony. Se descartan al finalizar la solicitud. La función de servidor se ejecuta en Vercel Inc. (Estados Unidos). Vercel procesa los datos de conexión técnicamente necesarios, como la dirección IP, también para evitar abusos mediante la limitación de solicitudes.",
+        "La base jurídica es el art. 6, ap. 1, letra f, del RGPD. Nuestro interés legítimo consiste en proporcionarte la función que has solicitado y proteger el servicio contra abusos.",
+        "En el navegador, la herramienta solo guarda tus preferencias (idioma y apariencia) en localStorage con la clave consolecheat-psn-free-v1. Tu NPSSO no se guarda ahí. El botón «Restablecer preferencias» elimina únicamente esta clave.",
+        "Aviso: el NPSSO da acceso a tu cuenta de PSN. Su uso puede infringir las condiciones de servicio de Sony. Por eso recomendamos usar una cuenta secundaria.",
       ]],
       ["Alojamiento y fuentes", [
         "El sitio lo entrega el alojamiento Vercel. El alojamiento ve datos técnicos de conexión, como la IP, la hora y la página abierta. Sirven para operar y proteger el sitio, no para un perfil. La base es el art. 6, ap. 1, letra f, del RGPD. Vercel puede tratar estos datos en Estados Unidos.",
@@ -1596,6 +1610,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Newsletter", [
         "Uma newsletter de códigos está prevista e ainda não está ativa. Se começar, só se guardam um e-mail e um continente. Uma mensagem só é enviada quando existir um código de avatar novo para essa região. A base seria o art. 6.º, n.º 1, alínea a, do RGPD. O apagamento faz-se por support@consolecheat.com.",
       ]],
+      ["Localizador de artigos gratuitos da PSN (psfree.consolecheat.com)", [
+        "Em psfree.consolecheat.com, podes introduzir voluntariamente o teu token de início de sessão da PlayStation Network (NPSSO) para descobrir quais os artigos gratuitos da PlayStation Store que ainda faltam na tua conta. Para isso, o NPSSO é transmitido de forma encriptada (HTTPS), juntamente com o teu pedido, para a nossa função de servidor. Esta utiliza-o para iniciar sessão na Sony Interactive Entertainment, obtém o teu ID online, a tua região, a lista dos conteúdos que já adquiriste e os artigos atualmente gratuitos na loja, e devolve-te o resultado.",
+        "O NPSSO e os dados obtidos da Sony são processados exclusivamente na memória RAM enquanto o pedido está em curso. Não são guardados, não são registados em logs nem são transmitidos a terceiros que não a Sony. São descartados após a conclusão do pedido. A função de servidor funciona na Vercel Inc. (Estados Unidos). A Vercel processa os dados de ligação tecnicamente necessários, como o endereço IP, também para evitar abusos através da limitação de pedidos.",
+        "A base jurídica é o art. 6.º, n.º 1, alínea f, do RGPD. O nosso interesse legítimo consiste em disponibilizar-te a função que pediste e proteger o serviço contra abusos.",
+        "No navegador, a ferramenta guarda apenas as tuas preferências (idioma e aparência) no localStorage, com a chave consolecheat-psn-free-v1. O teu NPSSO não fica aí guardado. O botão «Repor preferências» elimina apenas esta chave.",
+        "Aviso: o NPSSO dá acesso à tua conta PSN. A sua utilização pode violar os termos de serviço da Sony. Por isso, recomendamos a utilização de uma conta secundária.",
+      ]],
       ["Alojamento e tipos de letra", [
         "O site é entregue pelo alojamento Vercel. O alojamento vê dados técnicos de ligação, como IP, hora e página aberta. Servem para operar e proteger o site, não para um perfil. A base é o art. 6.º, n.º 1, alínea f, do RGPD. A Vercel pode tratar estes dados nos Estados Unidos.",
         "Os tipos de letra são carregados a partir da Google (fonts.googleapis.com e fonts.gstatic.com). O teu navegador envia então o IP à Google. A base é o art. 6.º, n.º 1, alínea f, do RGPD. A Google pode tratar estes dados nos Estados Unidos.",
@@ -1628,6 +1649,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Newsletter", [
         "Una newsletter dei codici è prevista e non è ancora attiva. Se parte, si salvano solo un indirizzo email e un continente. Un messaggio viene inviato solo quando per quella regione esiste un nuovo codice avatar. La base sarebbe l’art. 6, par. 1, lett. a, del GDPR. La cancellazione passa da support@consolecheat.com.",
+      ]],
+      ["Trova articoli PSN gratuiti (psfree.consolecheat.com)", [
+        "Su psfree.consolecheat.com puoi inserire volontariamente il tuo token di accesso a PlayStation Network (NPSSO) per scoprire quali articoli gratuiti del PlayStation Store mancano ancora al tuo account. A tale scopo, l’NPSSO viene trasmesso in forma crittografata (HTTPS), insieme alla tua richiesta, alla nostra funzione server. Questa lo utilizza per accedere a Sony Interactive Entertainment, recupera il tuo ID online, la tua regione, l’elenco dei contenuti che hai già acquisito e gli articoli attualmente gratuiti dello Store, e ti restituisce il risultato.",
+        "L’NPSSO e i dati recuperati da Sony vengono elaborati esclusivamente nella memoria RAM durante l’esecuzione della richiesta. Non vengono salvati, non vengono registrati nei log e non vengono trasmessi a terzi diversi da Sony. Vengono eliminati al termine della richiesta. La funzione server è ospitata da Vercel Inc. (Stati Uniti). Vercel elabora i dati di connessione tecnicamente necessari, come l’indirizzo IP, anche per prevenire abusi limitando le richieste.",
+        "La base giuridica è l’art. 6, par. 1, lett. f, del GDPR. Il nostro legittimo interesse consiste nel fornirti la funzione che hai richiesto e nel proteggere il servizio dagli abusi.",
+        "Nel browser, lo strumento salva solo le tue preferenze (lingua e aspetto) nel localStorage con la chiave consolecheat-psn-free-v1. Il tuo NPSSO non viene salvato lì. Il pulsante «Ripristina preferenze» elimina esclusivamente questa chiave.",
+        "Nota: l’NPSSO consente di accedere al tuo account PSN. Il suo utilizzo può violare le condizioni di servizio di Sony. Ti consigliamo quindi di utilizzare un account secondario.",
       ]],
       ["Host e caratteri", [
         "Il sito è consegnato dall’host Vercel. L’host vede dati tecnici di connessione, come IP, orario e pagina aperta. Servono a far funzionare e proteggere il sito, non a un profilo. La base è l’art. 6, par. 1, lett. f, del GDPR. Vercel può trattare questi dati negli Stati Uniti.",
@@ -1662,6 +1690,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Nieuwsbrief", [
         "Een code-nieuwsbrief is gepland en nog niet actief. Als die start, worden alleen een e-mailadres en een continent bewaard. Een bericht gaat alleen als er voor die regio een nieuwe avatarcode is. De grondslag zou art. 6 lid 1 onder a AVG zijn. Wissen loopt via support@consolecheat.com.",
       ]],
+      ["Zoeker voor gratis PSN-items (psfree.consolecheat.com)", [
+        "Op psfree.consolecheat.com kun je vrijwillig je aanmeldtoken voor PlayStation Network (NPSSO) invoeren om te ontdekken welke gratis items uit de PlayStation Store nog ontbreken in je account. Hiervoor wordt de NPSSO samen met je verzoek versleuteld (HTTPS) naar onze serverfunctie verzonden. Deze meldt zich daarmee aan bij Sony Interactive Entertainment, haalt je online-ID, je regio, de lijst met inhoud die je al hebt verkregen en de momenteel gratis items in de Store op, en stuurt je het resultaat terug.",
+        "De NPSSO en de bij Sony opgehaalde gegevens worden uitsluitend in het werkgeheugen verwerkt zolang het verzoek wordt uitgevoerd. Ze worden niet opgeslagen, niet in logbestanden vastgelegd en niet doorgegeven aan andere derden dan Sony. Na afloop van het verzoek worden ze verwijderd. De serverfunctie draait bij Vercel Inc. (Verenigde Staten). Daarbij verwerkt Vercel technisch noodzakelijke verbindingsgegevens, zoals het IP-adres, ook om misbruik te voorkomen door het aantal verzoeken te beperken.",
+        "De grondslag is art. 6 lid 1 onder f AVG. Ons gerechtvaardigd belang bestaat erin je de functie te bieden waar je om hebt gevraagd en de dienst tegen misbruik te beschermen.",
+        "In de browser slaat de tool alleen je voorkeuren (taal en uiterlijk) op in localStorage onder de sleutel consolecheat-psn-free-v1. Je NPSSO wordt daar niet opgeslagen. Met de knop ‘Voorkeuren herstellen’ wordt alleen deze sleutel verwijderd.",
+        "Let op: de NPSSO geeft toegang tot je PSN-account. Het gebruik ervan kan in strijd zijn met de servicevoorwaarden van Sony. Daarom raden we aan een tweede account te gebruiken.",
+      ]],
       ["Host en lettertypen", [
         "De site wordt geleverd door host Vercel. De host ziet technische verbindingsgegevens, zoals IP-adres, tijdstip en geopende pagina. Die dienen om de site te laten werken en te beveiligen, niet voor een profiel. De grondslag is art. 6 lid 1 onder f AVG. Vercel kan deze gegevens in de Verenigde Staten verwerken.",
         "Lettertypen worden geladen van Google (fonts.googleapis.com en fonts.gstatic.com). Je browser stuurt dan zijn IP-adres naar Google. De grondslag is art. 6 lid 1 onder f AVG. Google kan deze gegevens in de Verenigde Staten verwerken.",
@@ -1694,6 +1729,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Newsletter", [
         "Newsletter z kodami jest planowany i jeszcze nie działa. Gdy ruszy, zapisuje się tylko adres e-mail i kontynent. Wiadomość idzie tylko wtedy, gdy dla tego regionu jest nowy kod awatara. Podstawą byłby art. 6 ust. 1 lit. a RODO. Usunięcie przez support@consolecheat.com.",
+      ]],
+      ["Wyszukiwarka darmowych elementów PSN (psfree.consolecheat.com)", [
+        "Na stronie psfree.consolecheat.com możesz dobrowolnie wpisać swój token logowania do PlayStation Network (NPSSO), aby sprawdzić, jakich darmowych elementów z PlayStation Store brakuje jeszcze na Twoim koncie. W tym celu token NPSSO jest przesyłany w postaci zaszyfrowanej (HTTPS) wraz z Twoim żądaniem do naszej funkcji serwerowej. Funkcja ta loguje się za jego pomocą do Sony Interactive Entertainment, pobiera Twój identyfikator online, Twój region, listę już nabytych treści oraz aktualnie darmowe elementy ze sklepu i odsyła Ci wynik.",
+        "Token NPSSO i dane pobrane od Sony są przetwarzane wyłącznie w pamięci operacyjnej podczas obsługi żądania. Nie są zapisywane, nie są rejestrowane w logach ani nie są przekazywane podmiotom trzecim innym niż Sony. Po zakończeniu żądania są usuwane. Funkcja serwerowa działa w Vercel Inc. (USA). Vercel przetwarza przy tym technicznie niezbędne dane połączenia, takie jak adres IP, również w celu zapobiegania nadużyciom poprzez ograniczanie liczby żądań.",
+        "Podstawą prawną jest art. 6 ust. 1 lit. f RODO. Naszym prawnie uzasadnionym interesem jest udostępnienie Ci funkcji, o którą prosisz, oraz ochrona usługi przed nadużyciami.",
+        "W przeglądarce narzędzie zapisuje tylko Twoje ustawienia (język i wygląd) w localStorage pod kluczem consolecheat-psn-free-v1. Twój token NPSSO nie jest tam zapisywany. Przycisk „Resetuj ustawienia” usuwa wyłącznie ten klucz.",
+        "Uwaga: token NPSSO zapewnia dostęp do Twojego konta PSN. Jego używanie może naruszać warunki korzystania z usług Sony. Dlatego zalecamy korzystanie z drugiego konta.",
       ]],
       ["Host i czcionki", [
         "Stronę dostarcza host Vercel. Host widzi techniczne dane połączenia, takie jak IP, czas i otwarta strona. Służą do działania i ochrony strony, nie do profilu. Podstawą jest art. 6 ust. 1 lit. f RODO. Vercel może przetwarzać te dane w USA.",
@@ -1728,6 +1770,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Nyhetsbrev", [
         "Ett kodnyhetsbrev är planerat och inte aktivt än. Om det startar sparas bara en e-postadress och en kontinent. Ett meddelande skickas bara när en ny avatarkod finns för den regionen. Grunden skulle vara art. 6.1 a. Radering går via support@consolecheat.com.",
       ]],
+      ["Sökare för gratis PSN-artiklar (psfree.consolecheat.com)", [
+        "På psfree.consolecheat.com kan du frivilligt ange din inloggningstoken för PlayStation Network (NPSSO) för att ta reda på vilka gratisartiklar i PlayStation Store som fortfarande saknas på ditt konto. För detta skickas NPSSO-token tillsammans med din förfrågan krypterat (HTTPS) till vår serverfunktion. Den loggar in med token hos Sony Interactive Entertainment, hämtar ditt online-ID, din region, listan över innehåll som du redan har skaffat samt de artiklar som för närvarande är gratis i butiken och skickar tillbaka resultatet till dig.",
+        "NPSSO-token och uppgifterna som hämtas från Sony behandlas endast i arbetsminnet medan förfrågan behandlas. De varken lagras eller loggas och lämnas inte ut till andra tredje parter än Sony. De kasseras när förfrågan har slutförts. Serverfunktionen körs hos Vercel Inc. (USA). Vercel behandlar då tekniskt nödvändiga anslutningsuppgifter, såsom IP-adressen, även för att förhindra missbruk genom att begränsa antalet förfrågningar.",
+        "Rättslig grund är art. 6.1 f i dataskyddsförordningen. Vårt berättigade intresse är att tillhandahålla den funktion du har begärt och att skydda tjänsten mot missbruk.",
+        "I webbläsaren sparar verktyget endast dina inställningar (språk och utseende) i localStorage under nyckeln consolecheat-psn-free-v1. Din NPSSO-token sparas inte där. Knappen ”Återställ inställningar” tar bort endast denna nyckel.",
+        "Observera: NPSSO-token ger åtkomst till ditt PSN-konto. Användningen kan strida mot Sonys användarvillkor. Vi rekommenderar därför att du använder ett extrakonto.",
+      ]],
       ["Värd och typsnitt", [
         "Sidan levereras av värden Vercel. Värden ser tekniska anslutningsuppgifter, som IP-adress, tid och öppnad sida. De används för att driva och skydda sidan, inte för en profil. Grunden är art. 6.1 f. Vercel kan behandla uppgifterna i USA.",
         "Typsnitt hämtas från Google (fonts.googleapis.com och fonts.gstatic.com). Webbläsaren skickar då sin IP-adress till Google. Grunden är art. 6.1 f. Google kan behandla uppgifterna i USA.",
@@ -1760,6 +1809,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Nyhedsbrev", [
         "Et kodenyhedsbrev er planlagt og endnu ikke aktivt. Hvis det starter, gemmes kun en e-mailadresse og et kontinent. En besked sendes kun, når der er en ny avatarkode til den region. Grundlaget ville være art. 6, stk. 1, litra a. Sletning sker via support@consolecheat.com.",
+      ]],
+      ["Finder til gratis PSN-artikler (psfree.consolecheat.com)", [
+        "På psfree.consolecheat.com kan du frivilligt indtaste dit logintoken til PlayStation Network (NPSSO) for at finde ud af, hvilke gratis artikler i PlayStation Store der stadig mangler på din konto. Til dette formål overføres NPSSO-tokenet krypteret (HTTPS) sammen med din anmodning til vores serverfunktion. Den logger ind med tokenet hos Sony Interactive Entertainment, henter dit online-ID, din region, listen over indhold, du allerede har erhvervet, samt de aktuelt gratis artikler i butikken og sender resultatet tilbage til dig.",
+        "NPSSO-tokenet og de data, der hentes fra Sony, behandles udelukkende i arbejdshukommelsen, mens anmodningen kører. De bliver hverken gemt eller logget og videregives ikke til andre tredjeparter end Sony. De slettes, når anmodningen er afsluttet. Serverfunktionen drives hos Vercel Inc. (USA). Vercel behandler i den forbindelse teknisk nødvendige forbindelsesdata såsom IP-adressen, blandt andet for at forhindre misbrug ved at begrænse antallet af anmodninger.",
+        "Retsgrundlaget er art. 6, stk. 1, litra f, i databeskyttelsesforordningen. Vores legitime interesse består i at give dig den funktion, du har bedt om, og beskytte tjenesten mod misbrug.",
+        "I browseren gemmer værktøjet kun dine indstillinger (sprog og udseende) i localStorage under nøglen consolecheat-psn-free-v1. Dit NPSSO-token gemmes ikke der. Knappen »Nulstil indstillinger« sletter kun denne nøgle.",
+        "Bemærk: NPSSO-tokenet giver adgang til din PSN-konto. Brugen kan være i strid med Sonys servicevilkår. Vi anbefaler derfor, at du bruger en sekundær konto.",
       ]],
       ["Vært og skrifttyper", [
         "Sitet leveres af værten Vercel. Værten ser tekniske forbindelsesdata, som IP-adresse, tidspunkt og åbnet side. De bruges til at drive og beskytte sitet, ikke til en profil. Grundlaget er art. 6, stk. 1, litra f. Vercel kan behandle disse data i USA.",
@@ -1794,6 +1850,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Nyhetsbrev", [
         "Et kodenyhetsbrev er planlagt og ikke aktivt ennå. Hvis det starter, lagres bare en e-postadresse og et kontinent. En melding sendes bare når en ny avatarkode finnes for den regionen. Grunnlaget ville være art. 6 nr. 1 bokstav a. Sletting går via support@consolecheat.com.",
       ]],
+      ["Søk etter gratis PSN-artikler (psfree.consolecheat.com)", [
+        "På psfree.consolecheat.com kan du frivillig skrive inn påloggingstokenet ditt for PlayStation Network (NPSSO) for å finne ut hvilke gratisartikler i PlayStation Store som fortsatt mangler på kontoen din. Til dette sendes NPSSO-tokenet kryptert (HTTPS) sammen med forespørselen din til serverfunksjonen vår. Den logger inn med tokenet hos Sony Interactive Entertainment, henter nett-ID-en din, regionen din, listen over innhold du allerede har anskaffet, og artiklene som for øyeblikket er gratis i butikken, og sender resultatet tilbake til deg.",
+        "NPSSO-tokenet og dataene som hentes fra Sony, behandles utelukkende i arbeidsminnet mens forespørselen kjører. De blir verken lagret eller loggført og deles ikke med andre tredjeparter enn Sony. De slettes når forespørselen er fullført. Serverfunksjonen drives hos Vercel Inc. (USA). Vercel behandler da teknisk nødvendige tilkoblingsdata, for eksempel IP-adressen, blant annet for å forhindre misbruk ved å begrense antall forespørsler.",
+        "Rettslig grunnlag er art. 6 nr. 1 bokstav f i personvernforordningen. Vår berettigede interesse er å gi deg funksjonen du har bedt om, og å beskytte tjenesten mot misbruk.",
+        "I nettleseren lagrer verktøyet bare innstillingene dine (språk og utseende) i localStorage under nøkkelen consolecheat-psn-free-v1. NPSSO-tokenet ditt lagres ikke der. Knappen «Tilbakestill innstillinger» sletter bare denne nøkkelen.",
+        "Merk: NPSSO-tokenet gir tilgang til PSN-kontoen din. Bruken kan være i strid med Sonys tjenestevilkår. Vi anbefaler derfor at du bruker en sekundær konto.",
+      ]],
       ["Vert og skrifter", [
         "Nettstedet leveres av verten Vercel. Verten ser tekniske tilkoblingsdata, som IP-adresse, tidspunkt og åpnet side. De brukes til å drive og beskytte nettstedet, ikke til en profil. Grunnlaget er art. 6 nr. 1 bokstav f. Vercel kan behandle disse dataene i USA.",
         "Skrifter lastes fra Google (fonts.googleapis.com og fonts.gstatic.com). Nettleseren sender da IP-adressen sin til Google. Grunnlaget er art. 6 nr. 1 bokstav f. Google kan behandle disse dataene i USA.",
@@ -1826,6 +1889,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Uutiskirje", [
         "Koodiuutiskirje on suunnitteilla eikä vielä käytössä. Jos se alkaa, tallennetaan vain sähköpostiosoite ja maanosa. Viesti lähtee vain, kun kyseiselle alueelle on uusi avatar-koodi. Peruste olisi 6 artiklan 1 kohdan a alakohta. Poisto osoitteesta support@consolecheat.com.",
+      ]],
+      ["Ilmaisten PSN-tuotteiden haku (psfree.consolecheat.com)", [
+        "Voit syöttää sivustolla psfree.consolecheat.com vapaaehtoisesti PlayStation Network -kirjautumistunnukkeesi (NPSSO) selvittääksesi, mitkä PlayStation Storen ilmaiset tuotteet puuttuvat vielä tililtäsi. Tätä varten NPSSO lähetetään pyyntösi yhteydessä salattuna (HTTPS) palvelintoiminnollemme. Se kirjautuu sen avulla Sony Interactive Entertainmentin palveluun, hakee verkkotunnuksesi, alueesi, luettelon jo hankkimastasi sisällöstä sekä kaupan tällä hetkellä ilmaiset tuotteet ja lähettää tuloksen takaisin sinulle.",
+        "NPSSO-tunnuketta ja Sonylta haettuja tietoja käsitellään yksinomaan työmuistissa pyynnön käsittelyn ajan. Niitä ei tallenneta eikä kirjata lokeihin, eikä niitä luovuteta muille kolmansille osapuolille kuin Sonylle. Ne poistetaan pyynnön valmistuttua. Palvelintoiminto toimii Vercel Inc:n palvelussa (Yhdysvallat). Vercel käsittelee tällöin teknisesti välttämättömiä yhteystietoja, kuten IP-osoitetta, myös väärinkäytön estämiseksi rajoittamalla pyyntöjen määrää.",
+        "Oikeusperuste on tietosuoja-asetuksen 6 artiklan 1 kohdan f alakohta. Oikeutettu etumme on tarjota sinulle pyytämäsi toiminto ja suojata palvelua väärinkäytöltä.",
+        "Selaimessa työkalu tallentaa vain asetuksesi (kielen ja ulkoasun) localStorage-tallennustilaan avaimella consolecheat-psn-free-v1. NPSSO-tunnustasi ei tallenneta sinne. ”Palauta asetukset” -painike poistaa vain tämän avaimen.",
+        "Huomautus: NPSSO antaa pääsyn PSN-tilillesi. Sen käyttö voi rikkoa Sonyn käyttöehtoja. Suosittelemme siksi toisen tilin käyttämistä.",
       ]],
       ["Palvelin ja fontit", [
         "Sivuston toimittaa palvelin Vercel. Palvelin näkee teknisiä yhteystietoja, kuten IP-osoitteen, ajan ja avatun sivun. Niitä käytetään sivuston pyörittämiseen ja suojaamiseen, ei profiiliin. Peruste on 6 artiklan 1 kohdan f alakohta. Vercel voi käsitellä näitä tietoja Yhdysvalloissa.",
@@ -1860,6 +1930,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Newsletter", [
         "Newsletter s kódy je plánovaný a ještě není aktivní. Až začne, uloží se jen e-mail a kontinent. Zpráva odejde jen tehdy, když je pro tento region nový kód avataru. Základem by byl čl. 6 odst. 1 písm. a GDPR. Smazání přes support@consolecheat.com.",
       ]],
+      ["Vyhledávač bezplatných položek PSN (psfree.consolecheat.com)", [
+        "Na psfree.consolecheat.com můžeš dobrovolně zadat svůj přihlašovací token PlayStation Network (NPSSO) a zjistit tak, které bezplatné položky z PlayStation Store ještě na tvém účtu chybí. Za tímto účelem se NPSSO spolu s tvým požadavkem zašifrovaně (HTTPS) přenese naší serverové funkci. Ta se s ním přihlásí ke společnosti Sony Interactive Entertainment, načte tvé online ID, tvůj region, seznam obsahu, který už je na tvém účtu, a aktuálně bezplatné položky v obchodě a odešle ti výsledek.",
+        "NPSSO a údaje načtené od Sony se zpracovávají výhradně v operační paměti po dobu zpracování požadavku. Neukládají se, nezaznamenávají se do protokolů ani se nepředávají jiným třetím stranám než Sony. Po dokončení požadavku se zahodí. Serverová funkce běží u Vercel Inc. (USA). Vercel přitom zpracovává technicky nezbytné údaje o připojení, jako je IP adresa, mimo jiné aby omezováním počtu požadavků zabránil zneužití.",
+        "Právním základem je čl. 6 odst. 1 písm. f GDPR. Naším oprávněným zájmem je poskytnout ti funkci, o kterou žádáš, a chránit službu před zneužitím.",
+        "V prohlížeči nástroj ukládá pouze tvé nastavení (jazyk a vzhled) do localStorage pod klíčem consolecheat-psn-free-v1. Tvůj NPSSO se tam neukládá. Tlačítko „Obnovit nastavení“ odstraní pouze tento klíč.",
+        "Upozornění: NPSSO poskytuje přístup k tvému účtu PSN. Jeho používání může porušovat podmínky služby Sony. Doporučujeme proto používat druhý účet.",
+      ]],
       ["Hosting a písma", [
         "Stránku dodává hostitel Vercel. Hostitel vidí technické údaje o spojení, třeba IP, čas a otevřenou stránku. Slouží k provozu a zabezpečení, ne k profilu. Základem je čl. 6 odst. 1 písm. f GDPR. Vercel může tyto údaje zpracovávat v USA.",
         "Písma se načítají od Googlu (fonts.googleapis.com a fonts.gstatic.com). Prohlížeč přitom pošle svou IP Googlu. Základem je čl. 6 odst. 1 písm. f GDPR. Google může tyto údaje zpracovávat v USA.",
@@ -1892,6 +1969,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Newsletter", [
         "Newsletter s kódmi je plánovaný a ešte nie je aktívny. Keď začne, uloží sa len e-mail a kontinent. Správa odíde len vtedy, keď je pre tento región nový kód avataru. Základom by bol čl. 6 ods. 1 písm. a GDPR. Vymazanie cez support@consolecheat.com.",
+      ]],
+      ["Vyhľadávač bezplatných položiek PSN (psfree.consolecheat.com)", [
+        "Na psfree.consolecheat.com môžeš dobrovoľne zadať svoj prihlasovací token PlayStation Network (NPSSO), čím zistíš, ktoré bezplatné položky z PlayStation Store ešte na tvojom účte chýbajú. Na tento účel sa NPSSO spolu s tvojou požiadavkou prenesie zašifrovane (HTTPS) našej serverovej funkcii. Tá sa ním prihlási do Sony Interactive Entertainment, načíta tvoje online ID, tvoj región, zoznam obsahu, ktorý už máš, a aktuálne bezplatné položky v obchode a pošle ti výsledok.",
+        "NPSSO a údaje načítané od Sony sa spracúvajú výlučne v operačnej pamäti počas spracovania požiadavky. Neukladajú sa, nezaznamenávajú sa do protokolov ani sa neposkytujú iným tretím stranám ako Sony. Po dokončení požiadavky sa odstránia. Serverová funkcia beží u Vercel Inc. (USA). Vercel pritom spracúva technicky nevyhnutné údaje o pripojení, ako je IP adresa, aj preto, aby obmedzením počtu požiadaviek zabránil zneužitiu.",
+        "Právnym základom je čl. 6 ods. 1 písm. f GDPR. Naším oprávneným záujmom je poskytnúť ti funkciu, o ktorú žiadaš, a chrániť službu pred zneužitím.",
+        "V prehliadači nástroj ukladá iba tvoje nastavenia (jazyk a vzhľad) do localStorage pod kľúčom consolecheat-psn-free-v1. Tvoj NPSSO sa tam neukladá. Tlačidlo „Obnoviť nastavenia“ odstráni iba tento kľúč.",
+        "Upozornenie: NPSSO poskytuje prístup k tvojmu účtu PSN. Jeho používanie môže porušovať podmienky služby Sony. Preto odporúčame používať druhý účet.",
       ]],
       ["Hosting a písma", [
         "Stránku dodáva hostiteľ Vercel. Hostiteľ vidí technické údaje o spojení, napríklad IP, čas a otvorenú stránku. Slúžia na prevádzku a zabezpečenie, nie na profil. Základom je čl. 6 ods. 1 písm. f GDPR. Vercel môže tieto údaje spracúvať v USA.",
@@ -1926,6 +2010,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Hírlevél", [
         "A kódos hírlevél tervezett, és még nincs meg. Ha elindul, csak e-mail-cím és kontinens kerül tárolásra. Üzenet csak akkor megy, ha arra a régióra van új avatarkód. A jogalap a 6. cikk (1) a) pontja lenne. Törlés a support@consolecheat.com címen.",
       ]],
+      ["Ingyenes PSN-tartalomkereső (psfree.consolecheat.com)", [
+        "A psfree.consolecheat.com oldalon önkéntesen megadhatod a PlayStation Network-bejelentkezési tokenedet (NPSSO), hogy megtudd, a PlayStation Store mely ingyenes elemei hiányoznak még a fiókodból. Ehhez az NPSSO a kéréseddel együtt titkosítva (HTTPS) kerül továbbításra a szerverfunkciónkhoz. Ez az NPSSO segítségével bejelentkezik a Sony Interactive Entertainment rendszerébe, lekéri az online azonosítódat, a régiódat, a már megszerzett tartalmaid listáját és az áruház aktuálisan ingyenes elemeit, majd visszaküldi neked az eredményt.",
+        "Az NPSSO és a Sonytól lekért adatok feldolgozása kizárólag a memóriában történik, amíg a kérés fut. Ezeket nem tároljuk, nem naplózzuk, és a Sonyn kívül más harmadik félnek nem adjuk tovább. A kérés befejezése után törlődnek. A szerverfunkció a Vercel Inc. (Egyesült Államok) szolgáltatásában fut. A Vercel ennek során technikailag szükséges kapcsolati adatokat kezel, például az IP-címet, azért is, hogy a kérések számának korlátozásával megakadályozza a visszaéléseket.",
+        "A jogalap a GDPR 6. cikk (1) bekezdés f) pontja. Jogos érdekünk, hogy biztosítsuk neked a kért funkciót, és megvédjük a szolgáltatást a visszaélésektől.",
+        "A böngészőben az eszköz csak a beállításaidat (nyelv és megjelenés) menti a localStorage-ba a(z) consolecheat-psn-free-v1 kulccsal. Az NPSSO-dat nem menti oda. A „Beállítások visszaállítása” gomb kizárólag ezt a kulcsot törli.",
+        "Megjegyzés: Az NPSSO hozzáférést ad a PSN-fiókodhoz. A használata sértheti a Sony szolgáltatási feltételeit. Ezért egy második fiók használatát javasoljuk.",
+      ]],
       ["Tárhely és betűk", [
         "Az oldalt a Vercel tárhely adja ki. A tárhely technikai kapcsolati adatokat lát, például IP-címet, időpontot és a megnyitott oldalt. Ezek az üzemhez és a védelemhez kellenek, nem profilhoz. A jogalap a 6. cikk (1) f) pontja. A Vercel ezeket az adatokat az Egyesült Államokban is kezelheti.",
         "A betűket a Google tölti (fonts.googleapis.com és fonts.gstatic.com). A böngésződ ekkor elküldi az IP-címét a Google-nak. A jogalap a 6. cikk (1) f) pontja. A Google ezeket az adatokat az Egyesült Államokban is kezelheti.",
@@ -1958,6 +2049,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Newsletter", [
         "Un newsletter de coduri este planificat și nu este încă activ. Dacă pornește, se păstrează doar o adresă de e-mail și un continent. Un mesaj este trimis doar când există un cod nou de avatar pentru acea regiune. Temeiul ar fi art. 6 alin. 1 lit. a. Ștergerea se face prin support@consolecheat.com.",
+      ]],
+      ["Căutare articole PSN gratuite (psfree.consolecheat.com)", [
+        "Pe psfree.consolecheat.com poți introduce voluntar tokenul tău de autentificare PlayStation Network (NPSSO) pentru a afla ce articole gratuite din PlayStation Store încă lipsesc din contul tău. În acest scop, NPSSO este transmis criptat (HTTPS), împreună cu solicitarea ta, către funcția noastră de server. Aceasta se autentifică folosindu-l la Sony Interactive Entertainment, preia ID-ul tău online, regiunea ta, lista conținutului pe care l-ai achiziționat deja și articolele gratuite în prezent din magazin și îți trimite rezultatul.",
+        "NPSSO și datele preluate de la Sony sunt prelucrate exclusiv în memoria RAM pe durata solicitării. Acestea nu sunt stocate, nu sunt înregistrate în jurnale și nu sunt transmise altor terți în afară de Sony. Sunt eliminate după finalizarea solicitării. Funcția de server rulează la Vercel Inc. (Statele Unite). Vercel prelucrează în acest proces datele de conexiune necesare din punct de vedere tehnic, precum adresa IP, inclusiv pentru a preveni abuzurile prin limitarea solicitărilor.",
+        "Temeiul juridic este art. 6 alin. 1 lit. f din RGPD. Interesul nostru legitim constă în a-ți pune la dispoziție funcția pe care ai solicitat-o și în a proteja serviciul împotriva abuzurilor.",
+        "În browser, instrumentul salvează doar preferințele tale (limba și aspectul) în localStorage, sub cheia consolecheat-psn-free-v1. NPSSO-ul tău nu este salvat acolo. Butonul „Resetează preferințele” șterge numai această cheie.",
+        "Notă: NPSSO oferă acces la contul tău PSN. Utilizarea sa poate încălca termenii de serviciu ai Sony. De aceea, recomandăm folosirea unui cont secundar.",
       ]],
       ["Gazdă și fonturi", [
         "Site-ul este livrat de gazda Vercel. Gazda vede date tehnice de conexiune, cum ar fi IP, ora și pagina deschisă. Ele servesc la funcționare și protecție, nu la un profil. Temeiul este art. 6 alin. 1 lit. f. Vercel poate prelucra aceste date în Statele Unite.",
@@ -1992,6 +2090,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Бюлетин", [
         "Бюлетин с кодове е планиран и още не е активен. Ако започне, пазят се само имейл и континент. Съобщение се праща само когато за този регион има нов код за аватар. Основанието би било чл. 6, ал. 1, б. а. Изтриването минава през support@consolecheat.com.",
       ]],
+      ["Търсене на безплатни артикули в PSN (psfree.consolecheat.com)", [
+        "В psfree.consolecheat.com можеш доброволно да въведеш своя токен за вход в PlayStation Network (NPSSO), за да разбереш кои безплатни артикули от PlayStation Store все още липсват в акаунта ти. За целта NPSSO се изпраща криптирано (HTTPS) заедно със заявката ти към нашата сървърна функция. Тя влиза с него в Sony Interactive Entertainment, извлича твоя онлайн идентификатор, твоя регион, списъка с вече придобитото от теб съдържание и артикулите, които в момента са безплатни в магазина, и ти изпраща резултата.",
+        "NPSSO и данните, извлечени от Sony, се обработват единствено в оперативната памет, докато заявката се изпълнява. Те не се записват, не се регистрират в дневници и не се предават на трети страни, различни от Sony. След приключване на заявката те се изтриват. Сървърната функция работи във Vercel Inc. (САЩ). При това Vercel обработва технически необходими данни за връзката, като IP адреса, включително за предотвратяване на злоупотреби чрез ограничаване на заявките.",
+        "Правно основание е чл. 6, ал. 1, б. е от ОРЗД. Нашият легитимен интерес е да ти предоставим поисканата функция и да защитим услугата от злоупотреби.",
+        "В браузъра инструментът запазва само настройките ти (език и изглед) в localStorage под ключа consolecheat-psn-free-v1. Твоят NPSSO не се запазва там. Бутонът „Нулиране на настройките“ изтрива само този ключ.",
+        "Забележка: NPSSO дава достъп до акаунта ти в PSN. Използването му може да нарушава условията за ползване на Sony. Затова препоръчваме да използваш втори акаунт.",
+      ]],
       ["Хост и шрифтове", [
         "Сайтът се доставя от хоста Vercel. Хостът вижда технически данни за връзката, като IP, час и отворена страница. Те служат за работа и защита, не за профил. Основанието е чл. 6, ал. 1, б. е. Vercel може да обработва тези данни в САЩ.",
         "Шрифтовете се зареждат от Google (fonts.googleapis.com и fonts.gstatic.com). Браузърът тогава праща IP адреса си на Google. Основанието е чл. 6, ал. 1, б. е. Google може да обработва тези данни в САЩ.",
@@ -2024,6 +2129,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Newsletter", [
         "Newsletter s kodovima je planiran i još nije aktivan. Ako krene, spremaju se samo e-mail i kontinent. Poruka ide samo kad za tu regiju postoji novi kod avatara. Osnova bi bila čl. 6. st. 1. t. a. Brisanje ide preko support@consolecheat.com.",
+      ]],
+      ["Pronalaženje besplatnih artikala na PSN-u (psfree.consolecheat.com)", [
+        "Na psfree.consolecheat.com možeš dobrovoljno unijeti svoj token za prijavu na PlayStation Network (NPSSO) i saznati koji besplatni artikli iz PlayStation Storea još nedostaju na tvojem računu. U tu se svrhu NPSSO zajedno s tvojim zahtjevom šifrirano (HTTPS) prenosi našoj poslužiteljskoj funkciji. Ona se njime prijavljuje u Sony Interactive Entertainment, dohvaća tvoj mrežni ID, tvoju regiju, popis sadržaja koji je već na tvojem računu i trenutačno besplatne artikle u trgovini te ti vraća rezultat.",
+        "NPSSO i podaci dohvaćeni od Sonyja obrađuju se isključivo u radnoj memoriji dok traje zahtjev. Ne pohranjuju se, ne bilježe se u zapisnike i ne prosljeđuju se trećim stranama osim Sonyju. Nakon završetka zahtjeva se odbacuju. Poslužiteljska funkcija radi kod Vercel Inc. (SAD). Vercel pritom obrađuje tehnički potrebne podatke o vezi, kao što je IP adresa, i radi sprječavanja zlouporabe ograničavanjem broja zahtjeva.",
+        "Pravna osnova je čl. 6. st. 1. t. f GDPR-a. Naš legitimni interes je pružiti ti funkciju koju tražiš i zaštititi uslugu od zlouporabe.",
+        "U pregledniku alat sprema samo tvoje postavke (jezik i izgled) u localStorage pod ključem consolecheat-psn-free-v1. Tvoj NPSSO ne sprema se ondje. Gumb „Vrati zadane postavke” briše samo taj ključ.",
+        "Napomena: NPSSO omogućuje pristup tvojem računu PSN. Njegovo korištenje može kršiti Sonyjeve uvjete korištenja. Zato preporučujemo korištenje drugog računa.",
       ]],
       ["Host i fontovi", [
         "Stranicu isporučuje host Vercel. Host vidi tehničke podatke o vezi, poput IP-a, vremena i otvorene stranice. Služe radu i zaštiti, ne profilu. Osnova je čl. 6. st. 1. t. f. Vercel te podatke može obrađivati u SAD-u.",
@@ -2058,6 +2170,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Newsletter", [
         "Ένα newsletter κωδικών έχει προβλεφθεί και δεν είναι ακόμη ενεργό. Αν ξεκινήσει, αποθηκεύονται μόνο email και ήπειρος. Μήνυμα στέλνεται μόνο όταν υπάρχει νέος κωδικός avatar για αυτή την περιοχή. Η βάση θα ήταν το άρθρο 6 παρ. 1 στοιχ. α. Η διαγραφή γίνεται μέσω support@consolecheat.com.",
       ]],
+      ["Εύρεση δωρεάν αντικειμένων PSN (psfree.consolecheat.com)", [
+        "Στο psfree.consolecheat.com μπορείς να εισαγάγεις προαιρετικά το διακριτικό σύνδεσής σου στο PlayStation Network (NPSSO), για να μάθεις ποια δωρεάν αντικείμενα του PlayStation Store λείπουν ακόμη από τον λογαριασμό σου. Για τον σκοπό αυτό, το NPSSO μεταδίδεται κρυπτογραφημένα (HTTPS) μαζί με το αίτημά σου στη λειτουργία διακομιστή μας. Αυτή συνδέεται με το NPSSO στη Sony Interactive Entertainment, ανακτά το διαδικτυακό σου ID, την περιοχή σου, τη λίστα του περιεχομένου που έχεις ήδη αποκτήσει και τα αντικείμενα που είναι διαθέσιμα δωρεάν στο Store αυτή τη στιγμή, και σου επιστρέφει το αποτέλεσμα.",
+        "Το NPSSO και τα δεδομένα που ανακτώνται από τη Sony υποβάλλονται σε επεξεργασία αποκλειστικά στην κύρια μνήμη κατά τη διάρκεια του αιτήματος. Δεν αποθηκεύονται, δεν καταγράφονται σε αρχεία καταγραφής και δεν διαβιβάζονται σε τρίτους εκτός της Sony. Διαγράφονται μετά την ολοκλήρωση του αιτήματος. Η λειτουργία διακομιστή εκτελείται στην Vercel Inc. (ΗΠΑ). Η Vercel επεξεργάζεται τα τεχνικά απαραίτητα δεδομένα σύνδεσης, όπως τη διεύθυνση IP, μεταξύ άλλων για την αποτροπή κατάχρησης μέσω του περιορισμού των αιτημάτων.",
+        "Η νομική βάση είναι το άρθρο 6 παρ. 1 στοιχ. στ του ΓΚΠΔ. Το έννομο συμφέρον μας είναι να σου παρέχουμε τη λειτουργία που ζήτησες και να προστατεύουμε την υπηρεσία από κατάχρηση.",
+        "Στον browser, το εργαλείο αποθηκεύει μόνο τις προτιμήσεις σου (γλώσσα και εμφάνιση) στο localStorage με το κλειδί consolecheat-psn-free-v1. Το NPSSO σου δεν αποθηκεύεται εκεί. Το κουμπί «Επαναφορά προτιμήσεων» διαγράφει μόνο αυτό το κλειδί.",
+        "Σημείωση: Το NPSSO παρέχει πρόσβαση στον λογαριασμό σου PSN. Η χρήση του ενδέχεται να παραβιάζει τους όρους χρήσης της Sony. Γι’ αυτό προτείνουμε τη χρήση δευτερεύοντος λογαριασμού.",
+      ]],
       ["Φιλοξενία και γραμματοσειρές", [
         "Το site το παραδίδει ο host Vercel. Ο host βλέπει τεχνικά δεδομένα σύνδεσης, όπως IP, ώρα και ανοιχτή σελίδα. Χρησιμεύουν στη λειτουργία και την προστασία, όχι σε προφίλ. Η βάση είναι το άρθρο 6 παρ. 1 στοιχ. στ. Η Vercel μπορεί να επεξεργάζεται αυτά τα δεδομένα στις ΗΠΑ.",
         "Οι γραμματοσειρές φορτώνονται από την Google (fonts.googleapis.com και fonts.gstatic.com). Ο browser στέλνει τότε την IP του στην Google. Η βάση είναι το άρθρο 6 παρ. 1 στοιχ. στ. Η Google μπορεί να επεξεργάζεται αυτά τα δεδομένα στις ΗΠΑ.",
@@ -2090,6 +2209,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Bülten", [
         "Bir kod bülteni planlanmıştır ve henüz aktif değildir. Başlarsa yalnızca e-posta ve kıta saklanır. İleti yalnızca o bölge için yeni bir avatar kodu olduğunda gider. Dayanak madde 6 fıkra 1 bent a olur. Silme support@consolecheat.com üzerinden yapılır.",
+      ]],
+      ["Ücretsiz PSN ürünleri bulucu (psfree.consolecheat.com)", [
+        "psfree.consolecheat.com adresinde, PlayStation Store’daki hangi ücretsiz ürünlerin hesabında henüz bulunmadığını öğrenmek için PlayStation Network oturum açma belirtecini (NPSSO) isteğe bağlı olarak girebilirsin. Bunun için NPSSO, isteğinle birlikte şifrelenmiş olarak (HTTPS) sunucu işlevimize iletilir. Bu işlev, NPSSO ile Sony Interactive Entertainment’ta oturum açar; çevrim içi kimliğini, bölgeni, daha önce edindiğin içeriklerin listesini ve mağazadaki güncel ücretsiz ürünleri alır ve sonucu sana gönderir.",
+        "NPSSO ve Sony’den alınan veriler, istek sürdüğü sürece yalnızca bellekte işlenir. Bunlar kaydedilmez, günlüklere yazılmaz ve Sony dışında başka üçüncü taraflara aktarılmaz. İstek tamamlandıktan sonra silinir. Sunucu işlevi Vercel Inc. (ABD) üzerinde çalışır. Vercel bu sırada IP adresi gibi teknik olarak gerekli bağlantı verilerini işler; bu veriler, istekleri sınırlayarak kötüye kullanımı önlemek için de kullanılır.",
+        "Hukuki dayanak GDPR madde 6 fıkra 1 bent f’dir. Meşru menfaatimiz, talep ettiğin işlevi sana sunmak ve hizmeti kötüye kullanıma karşı korumaktır.",
+        "Araç, tarayıcıda yalnızca tercihlerini (dil ve görünüm) localStorage içinde consolecheat-psn-free-v1 anahtarıyla saklar. NPSSO’n burada saklanmaz. “Tercihleri sıfırla” düğmesi yalnızca bu anahtarı siler.",
+        "Not: NPSSO, PSN hesabına erişim sağlar. Kullanımı Sony’nin hizmet koşullarını ihlal edebilir. Bu nedenle ikinci bir hesap kullanmanı öneririz.",
       ]],
       ["Barındırma ve yazı tipleri", [
         "Siteyi barındırıcı Vercel sunar. Barındırıcı IP, zaman ve açılan sayfa gibi teknik bağlantı verilerini görür. Bunlar siteyi çalıştırmak ve korumak içindir, profil için değil. Dayanak madde 6 fıkra 1 bent f’dir. Vercel bu verileri ABD’de işleyebilir.",
@@ -2124,6 +2250,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Рассылка", [
         "Рассылка кодов запланирована и ещё не работает. Если она начнётся, сохраняются только адрес почты и континент. Письмо уходит только когда для этого региона есть новый код аватара. Основанием была бы ст. 6 ч. 1 п. a. Удаление через support@consolecheat.com.",
       ]],
+      ["Поиск бесплатных материалов PSN (psfree.consolecheat.com)", [
+        "На psfree.consolecheat.com ты можешь добровольно ввести свой токен входа в PlayStation Network (NPSSO), чтобы узнать, каких бесплатных материалов из PlayStation Store ещё нет в твоей учётной записи. Для этого NPSSO вместе с твоим запросом передаётся нашей серверной функции в зашифрованном виде (HTTPS). Она выполняет с его помощью вход в Sony Interactive Entertainment, получает твой сетевой идентификатор, твой регион, список уже приобретённого тобой контента и материалы, которые сейчас доступны в магазине бесплатно, и отправляет тебе результат.",
+        "NPSSO и данные, полученные от Sony, обрабатываются исключительно в оперативной памяти во время выполнения запроса. Они не сохраняются, не записываются в журналы и не передаются третьим лицам, кроме Sony. После завершения запроса они удаляются. Серверная функция работает в Vercel Inc. (США). При этом Vercel обрабатывает технически необходимые данные о соединении, такие как IP-адрес, в том числе для предотвращения злоупотреблений путём ограничения числа запросов.",
+        "Правовое основание — ст. 6 ч. 1 п. f GDPR. Наш законный интерес заключается в предоставлении тебе запрошенной функции и защите сервиса от злоупотреблений.",
+        "В браузере инструмент сохраняет только твои настройки (язык и оформление) в localStorage под ключом consolecheat-psn-free-v1. Твой NPSSO там не сохраняется. Кнопка «Сбросить настройки» удаляет только этот ключ.",
+        "Примечание: NPSSO предоставляет доступ к твоей учётной записи PSN. Его использование может нарушать условия использования Sony. Поэтому мы рекомендуем использовать дополнительную учётную запись.",
+      ]],
       ["Хостинг и шрифты", [
         "Сайт отдаёт хостинг Vercel. Хостинг видит технические данные соединения, например IP, время и открытую страницу. Они нужны для работы и защиты, не для профиля. Основание — ст. 6 ч. 1 п. f. Vercel может обрабатывать эти данные в США.",
         "Шрифты загружаются с Google (fonts.googleapis.com и fonts.gstatic.com). Браузер при этом отправляет свой IP в Google. Основание — ст. 6 ч. 1 п. f. Google может обрабатывать эти данные в США.",
@@ -2156,6 +2289,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Розсилка", [
         "Розсилка кодів запланована і ще не працює. Якщо вона почнеться, зберігаються лише адреса пошти і континент. Лист іде лише коли для цього регіону є новий код аватара. Підставою була б ст. 6 ч. 1 п. a. Видалення через support@consolecheat.com.",
+      ]],
+      ["Пошук безкоштовних матеріалів PSN (psfree.consolecheat.com)", [
+        "На psfree.consolecheat.com ти можеш добровільно ввести свій токен входу в PlayStation Network (NPSSO), щоб дізнатися, яких безкоштовних матеріалів із PlayStation Store ще немає у твоєму обліковому записі. Для цього NPSSO разом із твоїм запитом передається в зашифрованому вигляді (HTTPS) нашій серверній функції. Вона виконує за його допомогою вхід у Sony Interactive Entertainment, отримує твій мережевий ідентифікатор, твій регіон, список уже придбаного тобою вмісту та матеріали, які зараз доступні в магазині безкоштовно, і надсилає тобі результат.",
+        "NPSSO та дані, отримані від Sony, обробляються виключно в оперативній пам’яті під час виконання запиту. Вони не зберігаються, не записуються в журнали й не передаються третім особам, крім Sony. Після завершення запиту вони видаляються. Серверна функція працює у Vercel Inc. (США). При цьому Vercel обробляє технічно необхідні дані з’єднання, як-от IP-адресу, зокрема для запобігання зловживанням шляхом обмеження кількості запитів.",
+        "Правова підстава — ст. 6 ч. 1 п. f GDPR. Наш законний інтерес полягає в наданні тобі запитаної функції та захисті сервісу від зловживань.",
+        "У браузері інструмент зберігає лише твої налаштування (мову й оформлення) в localStorage під ключем consolecheat-psn-free-v1. Твій NPSSO там не зберігається. Кнопка «Скинути налаштування» видаляє лише цей ключ.",
+        "Примітка: NPSSO надає доступ до твого облікового запису PSN. Його використання може порушувати умови користування Sony. Тому ми рекомендуємо використовувати додатковий обліковий запис.",
       ]],
       ["Хостинг і шрифти", [
         "Сайт віддає хостинг Vercel. Хостинг бачить технічні дані з’єднання, наприклад IP, час і відкриту сторінку. Вони потрібні для роботи і захисту, не для профілю. Підстава — ст. 6 ч. 1 п. f. Vercel може обробляти ці дані в США.",
@@ -2190,6 +2330,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["النشرة", [
         "نشرة الأكواد مخططة وليست نشطة بعد. إذا بدأت، يُحفظ فقط بريد وقارة. تُرسل رسالة فقط عندما يتوفر كود أفاتار جديد لتلك المنطقة. الأساس سيكون المادة 6 فقرة 1 حرف أ. الحذف عبر support@consolecheat.com.",
       ]],
+      ["البحث عن عناصر PSN المجانية (psfree.consolecheat.com)", [
+        "يمكنك على psfree.consolecheat.com إدخال رمز تسجيل الدخول إلى PlayStation Network ‏(NPSSO) طوعًا لمعرفة العناصر المجانية في PlayStation Store التي لا تزال غير موجودة في حسابك. ولهذا الغرض، يُرسَل NPSSO مع طلبك مشفّرًا (HTTPS) إلى وظيفة الخادم لدينا. تستخدم هذه الوظيفة الرمز لتسجيل الدخول إلى Sony Interactive Entertainment، وتسترجع معرّفك على الإنترنت ومنطقتك وقائمة المحتوى الذي حصلت عليه بالفعل وعناصر المتجر المجانية حاليًا، ثم ترسل إليك النتيجة.",
+        "تتم معالجة NPSSO والبيانات المسترجعة من Sony في الذاكرة المؤقتة فقط أثناء تنفيذ الطلب. لا يتم تخزينها ولا تسجيلها في سجلات ولا مشاركتها مع أي أطراف ثالثة غير Sony. ويتم حذفها بعد اكتمال الطلب. تعمل وظيفة الخادم لدى Vercel Inc. (الولايات المتحدة). وتعالج Vercel أثناء ذلك بيانات الاتصال الضرورية تقنيًا، مثل عنوان IP، ومن ذلك أيضًا منع إساءة الاستخدام عن طريق تقييد عدد الطلبات.",
+        "الأساس القانوني هو المادة 6 فقرة 1 حرف و من اللائحة العامة لحماية البيانات (GDPR). تتمثل مصلحتنا المشروعة في توفير الوظيفة التي طلبتها لك وحماية الخدمة من إساءة الاستخدام.",
+        "في المتصفح، لا تحفظ الأداة سوى تفضيلاتك (اللغة والمظهر) في localStorage تحت المفتاح consolecheat-psn-free-v1. لا يتم حفظ NPSSO الخاص بك هناك. يحذف زر «إعادة تعيين التفضيلات» هذا المفتاح فقط.",
+        "ملاحظة: يتيح NPSSO الوصول إلى حسابك في PSN. قد يخالف استخدامه شروط الخدمة الخاصة بـ Sony. لذلك نوصي باستخدام حساب ثانوي.",
+      ]],
       ["الاستضافة والخطوط", [
         "يسلّم الموقع مضيف Vercel. يرى المضيف بيانات اتصال تقنية، مثل عنوان IP والوقت والصفحة المفتوحة. تُستخدم للتشغيل والحماية، لا لملف شخصي. الأساس المادة 6 فقرة 1 حرف و. قد تعالج Vercel هذه البيانات في الولايات المتحدة.",
         "تُحمَّل الخطوط من Google ‏(fonts.googleapis.com وfonts.gstatic.com). يرسل متصفحك عندها عنوان IP إلى Google. الأساس المادة 6 فقرة 1 حرف و. قد تعالج Google هذه البيانات في الولايات المتحدة.",
@@ -2222,6 +2369,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["ניוזלטר", [
         "ניוזלטר לקודים מתוכנן ועדיין לא פעיל. אם יתחיל, נשמרים רק דוא״ל ויבשת. הודעה נשלחת רק כאשר יש קוד אווטאר חדש לאזור הזה. הבסיס יהיה סעיף 6(1)(א). מחיקה דרך support@consolecheat.com.",
+      ]],
+      ["איתור פריטים חינמיים ב-PSN ‏(psfree.consolecheat.com)", [
+        "באתר psfree.consolecheat.com אתה יכול להזין מרצונך את אסימון הכניסה שלך ל-PlayStation Network ‏(NPSSO), כדי לגלות אילו פריטים חינמיים ב-PlayStation Store עדיין חסרים בחשבון שלך. לשם כך, ה-NPSSO מועבר יחד עם הבקשה שלך בצורה מוצפנת (HTTPS) לפונקציית השרת שלנו. הפונקציה מתחברת באמצעותו ל-Sony Interactive Entertainment, מאחזרת את המזהה המקוון שלך, את האזור שלך, את רשימת התוכן שכבר רכשת ואת הפריטים החינמיים כעת בחנות, ושולחת אליך את התוצאה.",
+        "ה-NPSSO והנתונים שאוחזרו מ-Sony מעובדים אך ורק בזיכרון העבודה בזמן שהבקשה פועלת. הם אינם נשמרים, אינם נרשמים ביומנים ואינם מועברים לצדדים שלישיים מלבד Sony. הם נמחקים עם השלמת הבקשה. פונקציית השרת פועלת אצל Vercel Inc. (ארצות הברית). במסגרת זו, Vercel מעבדת נתוני חיבור הנחוצים מבחינה טכנית, כגון כתובת ה-IP, בין היתר כדי למנוע שימוש לרעה באמצעות הגבלת מספר הבקשות.",
+        "הבסיס המשפטי הוא סעיף 6(1)(ו) ל-GDPR. האינטרס הלגיטימי שלנו הוא לספק לך את הפונקציה שביקשת ולהגן על השירות מפני שימוש לרעה.",
+        "בדפדפן, הכלי שומר רק את ההעדפות שלך (שפה ועיצוב) ב-localStorage תחת המפתח consolecheat-psn-free-v1. ה-NPSSO שלך אינו נשמר שם. הלחצן „איפוס העדפות” מוחק רק את המפתח הזה.",
+        "שים לב: ה-NPSSO מעניק גישה לחשבון ה-PSN שלך. השימוש בו עלול להפר את תנאי השימוש של Sony. לכן אנו ממליצים להשתמש בחשבון משני.",
       ]],
       ["אחסון וגופנים", [
         "האתר מסופק על ידי המארח Vercel. המארח רואה נתוני חיבור טכניים, כמו IP, זמן והעמוד שנפתח. הם משמשים להפעלה ולהגנה, לא לפרופיל. הבסיס הוא סעיף 6(1)(ו). Vercel עשויה לעבד את הנתונים בארצות הברית.",
@@ -2256,6 +2410,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["案内メール", [
         "コード案内は予定しており、まだ始まっていません。始まるときは、メールアドレスと大陸だけを保存します。その地域に新しいアバターコードがあるときだけ送ります。根拠は第6条1項aになります。削除は support@consolecheat.com へ。",
       ]],
+      ["PSN 無料アイテム検索 (psfree.consolecheat.com)", [
+        "psfree.consolecheat.com では、PlayStation Network のログイン用トークン（NPSSO）を任意で入力し、PlayStation Store の無料アイテムのうち、自分のアカウントにまだないものを調べることができます。このため、NPSSO はリクエストとともに暗号化（HTTPS）されて当サイトのサーバー関数に送信されます。サーバー関数はこのトークンを使って Sony Interactive Entertainment にログインし、あなたのオンライン ID、地域、すでに取得したコンテンツの一覧、現在ストアで無料のアイテムを取得して、結果を返します。",
+        "NPSSO と Sony から取得したデータは、リクエストの処理中にメモリ上でのみ処理されます。保存やログへの記録は行わず、Sony 以外の第三者にも提供しません。リクエストの完了後、これらは破棄されます。サーバー関数は Vercel Inc.（米国）上で動作します。その際、Vercel は IP アドレスなどの技術的に必要な接続データを処理します。これは、リクエスト回数を制限して不正利用を防ぐためにも使用されます。",
+        "法的根拠は GDPR 第6条1項fです。当サイトの正当な利益は、あなたが要求した機能を提供すること、およびサービスを不正利用から保護することです。",
+        "ブラウザ内では、このツールは設定（言語と外観）のみを consolecheat-psn-free-v1 というキーで localStorage に保存します。あなたの NPSSO はそこには保存されません。「設定をリセット」ボタンを押すと、このキーのみが削除されます。",
+        "注意：NPSSO を使うと、あなたの PSN アカウントにアクセスできます。使用が Sony の利用規約に違反する可能性があります。そのため、別のサブアカウントを使用することをお勧めします。",
+      ]],
       ["ホストと文字", [
         "サイトはホストの Vercel が届けます。ホストは IP、時刻、開いたページなどの接続データを見ます。サイトの提供と保護のためで、プロフィールのためではありません。根拠は第6条1項fです。Vercel はこのデータを米国で扱うことがあります。",
         "文字は Google（fonts.googleapis.com と fonts.gstatic.com）から読み込みます。ブラウザはそのとき IP を Google に送ります。根拠は第6条1項fです。Google はこのデータを米国で扱うことがあります。",
@@ -2288,6 +2449,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["소식", [
         "코드 소식은 예정되어 있고 아직 시작하지 않았습니다. 시작하면 이메일과 대륙만 저장합니다. 그 지역에 새 아바타 코드가 있을 때만 보냅니다. 근거는 제6조 1항 a가 됩니다. 삭제는 support@consolecheat.com 으로 합니다.",
+      ]],
+      ["PSN 무료 아이템 찾기 (psfree.consolecheat.com)", [
+        "psfree.consolecheat.com에서 PlayStation Network 로그인 토큰(NPSSO)을 자발적으로 입력하여 PlayStation Store의 무료 아이템 중 아직 자신의 계정에 없는 것이 무엇인지 확인할 수 있습니다. 이를 위해 NPSSO는 요청과 함께 암호화되어(HTTPS) 당사의 서버 함수로 전송됩니다. 서버 함수는 이 토큰으로 Sony Interactive Entertainment에 로그인하여 온라인 ID, 지역, 이미 획득한 콘텐츠 목록 및 현재 스토어에서 무료로 제공되는 아이템을 가져온 후 결과를 돌려보냅니다.",
+        "NPSSO와 Sony에서 가져온 데이터는 요청이 처리되는 동안 메모리에서만 처리됩니다. 이 데이터는 저장되거나 로그에 기록되지 않으며 Sony 이외의 제3자에게 전달되지 않습니다. 요청이 완료되면 삭제됩니다. 서버 함수는 Vercel Inc.(미국)에서 운영됩니다. 이때 Vercel은 IP 주소와 같이 기술적으로 필요한 연결 데이터를 처리하며, 이 데이터는 요청 수를 제한하여 남용을 방지하는 데에도 사용됩니다.",
+        "법적 근거는 GDPR 제6조 1항 f입니다. 당사의 정당한 이익은 이용자가 요청한 기능을 제공하고 서비스를 남용으로부터 보호하는 것입니다.",
+        "브라우저에서 이 도구는 설정(언어 및 테마)만 localStorage에 consolecheat-psn-free-v1 키로 저장합니다. NPSSO는 여기에 저장되지 않습니다. ‘설정 초기화’ 버튼을 누르면 이 키만 삭제됩니다.",
+        "참고: NPSSO는 PSN 계정에 대한 접근 권한을 제공합니다. 사용이 Sony의 서비스 약관을 위반할 수 있습니다. 따라서 보조 계정을 사용할 것을 권장합니다.",
       ]],
       ["호스트와 글꼴", [
         "사이트는 호스트 Vercel이 전달합니다. 호스트는 IP, 시각, 연 페이지 같은 접속 데이터를 봅니다. 사이트를 운영하고 보호하기 위한 것이지 프로필을 위한 것이 아닙니다. 근거는 제6조 1항 f입니다. Vercel은 이 데이터를 미국에서 처리할 수 있습니다.",
@@ -2322,6 +2490,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["邮件通知", [
         "兑换码邮件已计划，尚未开始。开始后只保存邮箱和一个洲。只有该地区出现新的头像兑换码时才发信。依据将是第6条第1款a项。删除请发到 support@consolecheat.com。",
       ]],
+      ["PSN 免费内容查找器 (psfree.consolecheat.com)", [
+        "在 psfree.consolecheat.com 上，你可以自愿输入你的 PlayStation Network 登录令牌（NPSSO），以查找 PlayStation Store 中你的账户尚未拥有的免费内容。为此，NPSSO 会随你的请求一起通过加密连接（HTTPS）传输到我们的服务器函数。该函数使用 NPSSO 登录 Sony Interactive Entertainment，获取你的在线 ID、你所在的地区、你已获得的内容列表以及商店当前的免费内容，并将结果返回给你。",
+        "NPSSO 和从 Sony 获取的数据仅在请求运行期间于内存中处理。这些数据不会被存储，不会被记录到日志，也不会提供给 Sony 以外的任何第三方。请求完成后，这些数据即被丢弃。该服务器函数运行于 Vercel Inc.（美国）。在此过程中，Vercel 会处理技术上必要的连接数据，例如 IP 地址，这些数据也用于通过限制请求次数来防止滥用。",
+        "法律依据是 GDPR 第6条第1款f项。我们的正当利益在于为你提供你所请求的功能，并保护该服务免受滥用。",
+        "在浏览器中，该工具仅将你的设置（语言和外观）以 consolecheat-psn-free-v1 为键名保存在 localStorage 中。你的 NPSSO 不会保存在那里。点击“重置设置”按钮只会删除这一个键。",
+        "提示：NPSSO 可让持有者访问你的 PSN 账户。使用它可能违反 Sony 的服务条款。因此，我们建议使用备用账户。",
+      ]],
       ["托管和字体", [
         "本站由托管方 Vercel 提供。托管方会看到技术性连接数据，例如 IP、时间和打开的页面。这些用于运行和保护网站，不用于建立档案。依据是第6条第1款f项。Vercel 可能在美国处理这些数据。",
         "字体从 Google 加载（fonts.googleapis.com 和 fonts.gstatic.com）。此时浏览器会把 IP 发给 Google。依据是第6条第1款f项。Google 可能在美国处理这些数据。",
@@ -2354,6 +2529,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["郵件通知", [
         "兌換碼郵件已計畫，尚未開始。開始後只保存郵箱和一個洲。只有該地區出現新的頭像兌換碼時才發信。依據將是第6條第1款a項。刪除請寄到 support@consolecheat.com。",
+      ]],
+      ["PSN 免費內容搜尋器 (psfree.consolecheat.com)", [
+        "在 psfree.consolecheat.com 上，你可以自願輸入你的 PlayStation Network 登入權杖（NPSSO），以查詢 PlayStation Store 中你的帳戶尚未擁有的免費內容。為此，NPSSO 會隨你的請求一起透過加密連線（HTTPS）傳輸到我們的伺服器函式。該函式使用 NPSSO 登入 Sony Interactive Entertainment，取得你的線上 ID、你所在的地區、你已取得的內容清單以及商店目前的免費內容，並將結果傳回給你。",
+        "NPSSO 和從 Sony 取得的資料僅在請求執行期間於記憶體中處理。這些資料不會被儲存，不會被記錄到日誌，也不會提供給 Sony 以外的任何第三方。請求完成後，這些資料即被捨棄。該伺服器函式運行於 Vercel Inc.（美國）。在此過程中，Vercel 會處理技術上必要的連線資料，例如 IP 位址，這些資料也用於透過限制請求次數來防止濫用。",
+        "法律依據是 GDPR 第6條第1款f項。我們的正當利益在於為你提供你所請求的功能，並保護該服務免受濫用。",
+        "在瀏覽器中，該工具僅將你的設定（語言和外觀）以 consolecheat-psn-free-v1 為鍵名儲存在 localStorage 中。你的 NPSSO 不會儲存在那裡。點擊「重設設定」按鈕只會刪除這一個鍵。",
+        "提示：NPSSO 可讓持有者存取你的 PSN 帳戶。使用它可能違反 Sony 的服務條款。因此，我們建議使用第二個帳戶。",
       ]],
       ["託管和字型", [
         "本站由託管方 Vercel 提供。託管方會看到技術性連線資料，例如 IP、時間和打開的頁面。這些用於運行和保護網站，不用於建立檔案。依據是第6條第1款f項。Vercel 可能在美國處理這些資料。",
@@ -2388,6 +2570,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["จดหมายข่าว", [
         "จดหมายโค้ดอยู่ในแผนและยังไม่เริ่ม ถ้าเริ่ม จะเก็บแค่อีเมลกับทวีป จะส่งก็ต่อเมื่อภูมิภาคนั้นมีโค้ดอวตารใหม่ ฐานจะเป็นมาตรา 6 (1) (a) การลบทำผ่าน support@consolecheat.com",
       ]],
+      ["เครื่องมือค้นหารายการฟรีของ PSN (psfree.consolecheat.com)", [
+        "บน psfree.consolecheat.com คุณสามารถป้อนโทเค็นสำหรับลงชื่อเข้าใช้ PlayStation Network (NPSSO) ได้โดยสมัครใจ เพื่อดูว่ารายการฟรีใดใน PlayStation Store ที่บัญชีของคุณยังไม่มี เมื่อทำเช่นนี้ NPSSO จะถูกส่งพร้อมคำขอของคุณไปยังฟังก์ชันเซิร์ฟเวอร์ของเราแบบเข้ารหัส (HTTPS) ฟังก์ชันดังกล่าวใช้ NPSSO เพื่อลงชื่อเข้าใช้ Sony Interactive Entertainment ดึง ID ออนไลน์ ภูมิภาค รายชื่อเนื้อหาที่คุณได้รับแล้ว และรายการที่แจกฟรีในสโตร์ในขณะนี้ แล้วส่งผลลัพธ์กลับมาให้คุณ",
+        "NPSSO และข้อมูลที่ดึงมาจาก Sony จะถูกประมวลผลในหน่วยความจำเท่านั้นในระหว่างที่คำขอกำลังทำงาน ข้อมูลเหล่านี้จะไม่ถูกจัดเก็บ ไม่ถูกบันทึกลงในล็อก และไม่ถูกส่งต่อให้บุคคลที่สามอื่นใดนอกเหนือจาก Sony เมื่อคำขอเสร็จสิ้น ข้อมูลเหล่านี้จะถูกลบทิ้ง ฟังก์ชันเซิร์ฟเวอร์ทำงานบน Vercel Inc. (สหรัฐฯ) โดย Vercel จะประมวลผลข้อมูลการเชื่อมต่อที่จำเป็นทางเทคนิค เช่น ที่อยู่ IP ซึ่งใช้เพื่อป้องกันการใช้งานในทางที่ผิดด้วยการจำกัดจำนวนคำขอด้วย",
+        "ฐานทางกฎหมายคือมาตรา 6 (1) (f) ของ GDPR ประโยชน์โดยชอบด้วยกฎหมายของเราคือการให้บริการฟังก์ชันที่คุณร้องขอและปกป้องบริการจากการใช้งานในทางที่ผิด",
+        "ในเบราว์เซอร์ เครื่องมือนี้จะบันทึกเฉพาะการตั้งค่าของคุณ (ภาษาและธีม) ไว้ใน localStorage ภายใต้คีย์ consolecheat-psn-free-v1 โดยจะไม่บันทึก NPSSO ของคุณไว้ที่นั่น ปุ่ม “รีเซ็ตการตั้งค่า” จะลบเฉพาะคีย์นี้เท่านั้น",
+        "หมายเหตุ: NPSSO ให้สิทธิ์เข้าถึงบัญชี PSN ของคุณ การใช้งานอาจละเมิดข้อกำหนดการใช้บริการของ Sony เราจึงแนะนำให้ใช้บัญชีสำรอง",
+      ]],
       ["โฮสต์และฟอนต์", [
         "ไซต์ส่งโดยโฮสต์ Vercel โฮสต์เห็นข้อมูลการเชื่อมต่อทางเทคนิค เช่น IP เวลา และหน้าที่เปิด ใช้เพื่อให้ไซต์ทำงานและปลอดภัย ไม่ใช่เพื่อโปรไฟล์ ฐานคือมาตรา 6 (1) (f) Vercel อาจประมวลผลข้อมูลนี้ในสหรัฐฯ",
         "ฟอนต์โหลดจาก Google (fonts.googleapis.com และ fonts.gstatic.com) เบราว์เซอร์จะส่ง IP ไปยัง Google ฐานคือมาตรา 6 (1) (f) Google อาจประมวลผลข้อมูลนี้ในสหรัฐฯ",
@@ -2420,6 +2609,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Newsletter", [
         "Newsletter kode direncanakan dan belum aktif. Jika mulai, yang disimpan hanya email dan benua. Pesan dikirim hanya ketika ada kode avatar baru untuk wilayah itu. Dasarnya akan menjadi Pasal 6 ayat 1 huruf a. Penghapusan lewat support@consolecheat.com.",
+      ]],
+      ["Pencari item PSN gratis (psfree.consolecheat.com)", [
+        "Di psfree.consolecheat.com, kamu dapat secara sukarela memasukkan token masuk PlayStation Network (NPSSO) milikmu untuk mengetahui item gratis di PlayStation Store yang belum ada di akunmu. Untuk itu, NPSSO dikirim bersama permintaanmu secara terenkripsi (HTTPS) ke fungsi server kami. Fungsi ini menggunakannya untuk masuk ke Sony Interactive Entertainment, mengambil ID online kamu, wilayahmu, daftar konten yang sudah kamu peroleh, serta item toko yang saat ini gratis, lalu mengirimkan hasilnya kembali kepadamu.",
+        "NPSSO dan data yang diambil dari Sony diproses hanya di dalam memori selama permintaan berlangsung. Data tersebut tidak disimpan, tidak dicatat dalam log, dan tidak diteruskan kepada pihak ketiga selain Sony. Data tersebut dibuang setelah permintaan selesai. Fungsi server berjalan di Vercel Inc. (Amerika Serikat). Dalam proses ini, Vercel memproses data koneksi yang diperlukan secara teknis, seperti alamat IP, termasuk untuk mencegah penyalahgunaan dengan membatasi permintaan.",
+        "Dasar hukumnya adalah Pasal 6 ayat 1 huruf f GDPR. Kepentingan sah kami adalah menyediakan fungsi yang kamu minta dan melindungi layanan dari penyalahgunaan.",
+        "Di browser, alat ini hanya menyimpan preferensimu (bahasa dan tampilan) di localStorage dengan kunci consolecheat-psn-free-v1. NPSSO kamu tidak disimpan di sana. Tombol “Reset preferensi” hanya menghapus kunci ini.",
+        "Catatan: NPSSO memberikan akses ke akun PSN kamu. Penggunaannya dapat melanggar ketentuan layanan Sony. Oleh karena itu, kami menyarankan penggunaan akun kedua.",
       ]],
       ["Host dan huruf", [
         "Situs disediakan oleh host Vercel. Host melihat data koneksi teknis, seperti IP, waktu, dan halaman yang dibuka. Itu untuk menjalankan dan melindungi situs, bukan untuk profil. Dasarnya Pasal 6 ayat 1 huruf f. Vercel dapat memproses data ini di Amerika Serikat.",
@@ -2454,6 +2650,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ["Surat berita", [
         "Surat berita kod dirancang dan belum aktif. Jika bermula, yang disimpan hanya e-mel dan benua. Mesej dihantar hanya apabila ada kod avatar baharu untuk rantau itu. Asasnya akan menjadi Perkara 6(1)(a). Pemadaman melalui support@consolecheat.com.",
       ]],
+      ["Pencari item PSN percuma (psfree.consolecheat.com)", [
+        "Di psfree.consolecheat.com, anda boleh memasukkan token log masuk PlayStation Network (NPSSO) anda secara sukarela untuk mengetahui item percuma di PlayStation Store yang masih tiada dalam akaun anda. Untuk tujuan ini, NPSSO dihantar bersama permintaan anda secara disulitkan (HTTPS) ke fungsi pelayan kami. Fungsi ini menggunakannya untuk log masuk ke Sony Interactive Entertainment, mendapatkan ID dalam talian anda, wilayah anda, senarai kandungan yang telah anda peroleh serta item kedai yang percuma pada masa ini, dan menghantar hasilnya kembali kepada anda.",
+        "NPSSO dan data yang diperoleh daripada Sony diproses dalam memori sahaja semasa permintaan sedang dijalankan. Data tersebut tidak disimpan, tidak dicatat dalam log dan tidak diberikan kepada pihak ketiga selain Sony. Data tersebut dipadamkan selepas permintaan selesai. Fungsi pelayan dijalankan di Vercel Inc. (Amerika Syarikat). Dalam proses ini, Vercel memproses data sambungan yang diperlukan secara teknikal, seperti alamat IP, termasuk untuk mencegah penyalahgunaan dengan mengehadkan permintaan.",
+        "Asas undang-undangnya ialah Perkara 6(1)(f) GDPR. Kepentingan sah kami adalah untuk menyediakan fungsi yang anda minta dan melindungi perkhidmatan daripada penyalahgunaan.",
+        "Dalam pelayar, alat ini hanya menyimpan tetapan anda (bahasa dan penampilan) dalam localStorage di bawah kunci consolecheat-psn-free-v1. NPSSO anda tidak disimpan di sana. Butang “Set semula tetapan” hanya memadamkan kunci ini.",
+        "Nota: NPSSO memberikan akses kepada akaun PSN anda. Penggunaannya mungkin melanggar syarat perkhidmatan Sony. Oleh itu, kami mengesyorkan penggunaan akaun kedua.",
+      ]],
       ["Hos dan fon", [
         "Laman disampaikan oleh hos Vercel. Hos melihat data sambungan teknikal, seperti IP, masa dan halaman yang dibuka. Ia untuk menjalankan dan melindungi laman, bukan untuk profil. Asasnya Perkara 6(1)(f). Vercel boleh memproses data ini di Amerika Syarikat.",
         "Fon dimuatkan dari Google (fonts.googleapis.com dan fonts.gstatic.com). Pelayar anda kemudian menghantar IP kepada Google. Asasnya Perkara 6(1)(f). Google boleh memproses data ini di Amerika Syarikat.",
@@ -2486,6 +2689,13 @@ export const privacyDocs: Record<Lang, TosDoc> = {
       ]],
       ["Thư mã", [
         "Thư mã đã được dự kiến và chưa hoạt động. Nếu bắt đầu, chỉ lưu email và một châu lục. Thư chỉ được gửi khi vùng đó có mã avatar mới. Cơ sở sẽ là Điều 6 khoản 1 điểm a. Việc xóa qua support@consolecheat.com.",
+      ]],
+      ["Công cụ tìm vật phẩm PSN miễn phí (psfree.consolecheat.com)", [
+        "Trên psfree.consolecheat.com, bạn có thể tự nguyện nhập mã thông báo đăng nhập PlayStation Network (NPSSO) của mình để tìm hiểu những vật phẩm miễn phí nào trong PlayStation Store mà tài khoản của bạn chưa có. Để thực hiện việc này, NPSSO được truyền cùng với yêu cầu của bạn đến hàm máy chủ của chúng tôi qua kết nối được mã hóa (HTTPS). Hàm này sử dụng NPSSO để đăng nhập vào Sony Interactive Entertainment, truy xuất ID trực tuyến của bạn, khu vực của bạn, danh sách nội dung bạn đã sở hữu và các vật phẩm hiện đang miễn phí trong cửa hàng, rồi gửi kết quả về cho bạn.",
+        "NPSSO và dữ liệu truy xuất từ Sony chỉ được xử lý trong bộ nhớ trong khi yêu cầu đang chạy. Chúng không được lưu trữ, không được ghi vào nhật ký và không được chuyển cho bên thứ ba nào khác ngoài Sony. Chúng bị xóa sau khi yêu cầu hoàn tất. Hàm máy chủ chạy trên Vercel Inc. (Hoa Kỳ). Trong quá trình này, Vercel xử lý dữ liệu kết nối cần thiết về mặt kỹ thuật, chẳng hạn như địa chỉ IP, bao gồm cả để ngăn chặn lạm dụng bằng cách giới hạn số lượng yêu cầu.",
+        "Cơ sở pháp lý là Điều 6 khoản 1 điểm f GDPR. Lợi ích hợp pháp của chúng tôi là cung cấp cho bạn chức năng mà bạn yêu cầu và bảo vệ dịch vụ khỏi bị lạm dụng.",
+        "Trong trình duyệt, công cụ chỉ lưu tùy chọn của bạn (ngôn ngữ và giao diện) trong localStorage với khóa consolecheat-psn-free-v1. NPSSO của bạn không được lưu ở đó. Nút “Đặt lại tùy chọn” chỉ xóa đúng khóa này.",
+        "Lưu ý: NPSSO cấp quyền truy cập vào tài khoản PSN của bạn. Việc sử dụng nó có thể vi phạm điều khoản dịch vụ của Sony. Vì vậy, chúng tôi khuyên bạn nên sử dụng một tài khoản phụ.",
       ]],
       ["Máy chủ và phông chữ", [
         "Trang do máy chủ Vercel cung cấp. Máy chủ thấy dữ liệu kết nối kỹ thuật, như IP, thời điểm và trang được mở. Việc đó để chạy và bảo vệ trang, không để lập hồ sơ. Cơ sở là Điều 6 khoản 1 điểm f. Vercel có thể xử lý dữ liệu này tại Hoa Kỳ.",
